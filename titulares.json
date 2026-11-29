@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T19:58:14.576888+00:00",
+ "actualizado": "2026-11-29T01:14:55.677209+00:00",
  "fuentes": {
   "Puerto Deseado": [
    {
@@ -45,6 +45,18 @@
     "fecha": "2026-11-27T19:44:50+00:00"
    },
    {
+    "title": "🔷Mayra Alvarez - Lic. en Educación - YouTube",
+    "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9TME04MnFNaGtXTGhLU0hFMmF4aTFHQWlEXzRtTjZkRU9SbHdoeDJCTmgzVzBYYUl5SmdKYUtKc2ZJUQ?oc=5",
+    "fuente": "YouTube",
+    "fecha": "2026-11-27T19:06:09+00:00"
+   },
+   {
+    "title": "Prefectura Declares Joseph Duhamel Abandoned in Puerto Madryn - Data Portuaria",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR1I1MnpwUlpLdHd3aG52c29uUHFPZmJjMENrVUFtX05qd19yeHFqcHBJNEJVM1hPdlJtUkNhSTBsZEQtSkdOUDNZeVlnRXFBbXE5MWVNQnQ0R1hsdk5TYmJkQUhaZS0tOHBqeWxfRW5ybUUxRzZPUFhxdnFCX0NUdU5IemtCeDFac21BRFBuYlBONkpFRndxcy1jcGwzVC0wc3p2SWUxaGxJVWJ2QV9N?oc=5",
+    "fuente": "Data Portuaria",
+    "fecha": "2026-11-27T19:03:39+00:00"
+   },
+   {
     "title": "🔷 Diego Kuhnle - Vecino. - YouTube",
     "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1pT0ZtWUVyX2RBaS0zLVVfTGtGQnc2NkpnbDZlMkg1SGFqOEg4WVI5VEJUQ2xOdjU1VFlnM3c4VXRZQQ?oc=5",
     "fuente": "YouTube",
@@ -79,6 +91,12 @@
     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNM1FnNmY2TjI1bmVzRGd5SGZ2Tm5POFlQc3hSME1fbWNNZ0tpTmJldGpsVGxmUG9sVzR3VmktLVZDenZGN1hwMi1wU29jbGVyOUU0ZlV4Xy1GS19jU1owX3hfRndmVWc5TTVGbDY0T2czOXBnTWhCRGZTTmFmTEFzZml5T0VVelpBZDFwZWRwbzBNQjVpdWdKZ201dXM3U2FmZW9YLVhYQkx5WHdfdGpvYUxxMjhhWUcxS1FROXV5ckx1eXVWd1MyaDVXU1JPSWF4OTVfdmhwODM4OEl2ZGVn?oc=5",
     "fuente": "La Opinión Austral",
     "fecha": "2026-11-27T13:05:03+00:00"
+   },
+   {
+    "title": "Puerto Santa Cruz: recuperaron una vivienda que será destinada a médicos que quieran radicarse en la localidad - Winfo Santa Cruz",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQazBKTDdHQTlhMEpUekxlYm4ycGt4Y3VlU1BFUDB0WDRPdWRwM3k5SnpWWTdfTGViQkpoazVycGRTNTEzdnNQTGhtUGNKOU9yU1NZWXY4akxueTJVVDNZOG4tTFZIT3A3a1h0TTMtS1RuNzRKZ2Q3YkJEVWJYdnRtUVNiZE5ZYjVnX1pZeFFRVnhyX2o2dnJodXVSanpwU3pXUUF5cUI4OUNGTS10NjJHdlBPdU50Z3JTWjZlN3BwVmdibU5haE1zbnU2WVczY21QWEgwYXRSOA?oc=5",
+    "fuente": "Winfo Santa Cruz",
+    "fecha": "2026-11-27T12:40:35+00:00"
    },
    {
     "title": "María Eugenia Ortiz: “La gente va menos a comprar, se ve poco consumo” - Tiempo Sur",
@@ -121,32 +139,98 @@
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYmhzSEFqWFFZVy1paVlqTHE1ZTFBZWtsaHZxTjJIbTZ1T21WdXBHSjBuenZiMDlBVVFJaDJYb2JQRlZBUXU0S2hWblVKNEFLanVDVk0tWUxBVzF3cVdWbldwQzhSNnB6ZTZyOHo0Z2NUOU96bW92U0JrUVdfaHlXRExReWwtVU5pLWRxTFJyUQ?oc=5",
     "fuente": "Revista Puerto",
     "fecha": "2026-11-26T07:08:41+00:00"
-   },
-   {
-    "title": "Dos jóvenes de Río Gallegos viajaron a Puerto Deseado con I Yenu Jono - Diario Nuevo Día",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYTJMUVBPNlo4aFRIQWhPU0FhY1hOaHo4ZzFsbjYtTWFHVmlFLURiWDE1clRtMVp4Xzk1N2FkNTB3RklobFU2SXlpZ1JfVE5Wdk8zeGNJenROcTdTcGppUXlWRld5TDJqcUhBNzFDNGZZYTNIaVZ1TUNuNUpaeHJZaWdGN1pBTlZSZHVtQ0dYQU1HajJFcURqN0JXT25raGZUWXFJLXFMam5Vc2treGFvNEZkUXZmcjYyZTI4?oc=5",
-    "fuente": "Diario Nuevo Día",
-    "fecha": "2026-11-26T00:08:04+00:00"
    }
   ],
   "Santa Cruz": [
+   {
+    "title": "Farías destacó el potencial productivo y el valor histórico de la estancia recuperada en Santa Cruz - La Opinión Austral",
+    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxONEF1enI4U1g1R3VkRFVMVUdzMlFxc3p6SjBfWko2cUJUUGozUWxYZGhMUmVQcXh1OFZ5TVl2b2RNQ0tCUXp6bHkyOEpUdEp2QTJkVlRLNUU5SjF5V3JDSzZNalMxSXJMdTJPa0NvWFhndmxIdW1mb1hneWZWODUybWh4SWpGRVZqazA4eHk2NGFKSUFGWnBIN19maTR1SGw5aWZiQnZ5N19zc3VEc211RVNSaXBQdXdyWkFtZTBXbWUyVklhcVJuUEhUU1Ztcm5zRnNZcU54RTZuY1lQZ3JOQzhZVWlPZzBiREl0RUUyVC1EUWZOTVE?oc=5",
+    "fuente": "La Opinión Austral",
+    "fecha": "2026-11-29T00:33:05+00:00"
+   },
+   {
+    "title": "Santa Cruz busca convertir la Estancia Alquinta en un centro de producción agropecuaria y capacitación para jóvenes - La Vanguardia Noticias - Caleta Olivia",
+    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQcUZJb2Z0cTBjT3BKd2tpajRTSi1pSzVlLVp2MFhBUXVfN1JCdDMyWUpkVjVDOXl5cGQtVHN1TERnNjV0UEZWTTZOVUtPN1YyTlZmeDdHcnFSdzM5dEtmb2tITGlVc2lwZl9mbURhMEp1eVJnbVlWbURtemtKVjdkdFgtcE5tUzR3S0dhbHVQZXlpazRMV254U1RmVy1ZcTliYUJBcHlBMkFVV3BXNExuc1pxYkF6VzZma0FEakdIZndFS0V1OV9mY0NNa3JNeFlBQ1JFaW5JYTF2aHB5Zng0QkNtdjVPbC1VWGhxeG0zN3hXYjB4NEVyLWppOA?oc=5",
+    "fuente": "La Vanguardia Noticias - Caleta Olivia",
+    "fecha": "2026-11-29T00:06:22+00:00"
+   },
+   {
+    "title": "Boggio y Elmiger acompañaron a 28 de Noviembre en su 67° aniversario - Tiempo Sur",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbEhrRVJkY3dmalZ4ZmllZ3U1ZmVBZzAySEtxOFNtOWp0WnBtTVBNQmhzZWlVUlJNc1BZMjFFNTlITHFBVzk3TDFkMWNtOVJTbkppZmRPYVhzZGJsOFh1aE0yRVlLMlBNYUo0MzhWRUNWQUdVMnZPVjBBLTJiTWExMk40T1dzaUdXVWQ3enFMNlktTUFNQm9rVDB2V0hJMWp1Y2JFZ3hkSUQ4UzdFaWfSAbMBQVVfeXFMUEdKLThUb1FQbHgwaVVtWWlYdFZBZHpqVkU0alExMlozQndaVkQ1R1k5RjNUOWVXbWRQaGtBbm1tbDBGMlR1N0xEWDB3TnhJSmF4R0c2OUJyQTZ2Uk1LOXdaQ3R5d3FkdVU0bUtuYVY0dkg5NmMyVi1ER2JHeVpuUk81dHI3NE9tZ01BbUlPcFR1OWJ6cGZjcnNTbXZscEtteEltQmNhVGM2aS1IYi1pdUZ4MGs?oc=5",
+    "fuente": "Tiempo Sur",
+    "fecha": "2026-11-28T23:56:00+00:00"
+   },
+   {
+    "title": "Vidal: “52 mil hectáreas que antes eran para la corrupción K, ahora tienen que producir para Santa Cruz” - La Opinión Austral",
+    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZU1LYUJfRWhzYzhYVzFkSUlFVnVCWThhaEJ0V3pUUUphSFIzVjM3SEM5dDVCd3NuQjRFLVJmMjZsRUpFODNaZE1kZUpVN2NiN3Joa21pVndOUmVRNWZLX0ZYNXBwckRlMDJVaHpVZmlERXNmSXVzLXk2WnRVMG41MU5Sc09FZ1pwa1A1WWV3Sk1vQ2U3NVhPemJScXJpVVBxSlg4Q015TXVuTTh6eXNxbnlwdUtMTUFhN1JJYkFpcFloU2pmVEJ5d3pyQVd5bS1jM2FPbHZSZWFFTmE3NG9mY3hjaHEzOWJzM2lIX1F1ZVVqcFkydFV3?oc=5",
+    "fuente": "La Opinión Austral",
+    "fecha": "2026-11-28T23:47:11+00:00"
+   },
+   {
+    "title": "Desde la estancia Alquinta, Vidal pidió aportar pruebas a la Fiscalía - patagonianexo",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTGhTSDhlWGh5WmpELUNPVjhVZGlRTlhVZGszb0xRRllOTkxCOUVreTJYdFBycXo0WGloWHp2R1MzcXlFdUxmRXVfSEVfWmg2UjAzSWZJV1JXWXZRYnpmTTQ4al9UWXFuS3ZlSllDQUtkQlhva09ybldRZ2doWDBzRXNtc3hQSWdWTnl4eVFqX0ItQ0ZtOGZ1QXdwdFpCM0JyTmsxVGtFWXkxMW9mUXM5X180Zw?oc=5",
+    "fuente": "patagonianexo",
+    "fecha": "2026-11-28T23:37:00+00:00"
+   },
+   {
+    "title": "POR EL DÍA DE LA PROVINCIALIZACIÓN DE SANTA CRUZ EL CONGRESO SE VISTE DE AZUL - Senado de la Nación Argentina",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMYjRCMFBPSjM5dHB1OHdNdzJQejVVWmhvWmNUWkxvM0xoendacHVpajJFMjR3VERRM2p5VFkyQWZHODlkaXdoblpnbXBqcXRsWllFWGNZcG1PMkU?oc=5",
+    "fuente": "Senado de la Nación Argentina",
+    "fecha": "2026-11-28T23:16:11+00:00"
+   },
+   {
+    "title": "Miguel O’Byrne: “Alquinta tiene un potencial que no tiene otro establecimiento” - La Opinión Austral",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMkZoSktrSFdJcDdTbjFGdXotR3Ixc3NWbllOYlVRRGlTaTNydkdGVm1ZRDZLU1FKbmRrYmxnQ3BuSFN4T3kxTmtiQzI3eERtYVQxNS1acjUwWlRjZDA4MjNqX1UtSVQzNkZURzU3NGxGTC1zeU8wQlpQRVpiNXJURUEtdU41dFlreVdMeWNBSU03M0ZLSzg0YUVYT0F4ektib1dscWVaNnp2eVgxM0NwQW9WY19ETGJFSTBBa0MyeVNxRmZWWVV0Q0lmRmZkQUFFdlpZckln?oc=5",
+    "fuente": "La Opinión Austral",
+    "fecha": "2026-11-28T22:48:19+00:00"
+   },
+   {
+    "title": "Vidal pidió denunciar a quienes encubren actividades ilícitas en Santa Cruz - Tiempo Sur",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVzFld1RHYzR3eVE2cVFVZEtGeGJwa0tGLVZhMHhCLTFTY190R2ZCbkZZUUgtNlRxd2tKUTR6UGxvYmI0cEhRNDdoNTNBdC05Rl9QdXpHRE5pc3JRMG9xbDJBd1JGZXJ6OTFQLUhWdkR0YzAtQXFPRWlFakFyNFFSc1dCUHhGOGJvbGU4RDRRamEzNEpZR1YtcXIwaGhsTVRKY283Wmgta25QYVBHNmxvTmlua9IBuAFBVV95cUxOMXAwSHhiLTc2YUdrMTc1ZTJNbkgwWGJsUEFqek1IRTNBYVd2dkZKUjZWOGJTa290OXNsNUN2ejRTa3o1Vi0wVG9vblVhVXR3SlRVRXdraklqeW05Xy1tZG9lN1ZvY1lhRk8wX3VtN2dzY045S3loLUJOd0M2Vng3Zm1BejFnRlZ0Um1Salh0NW1oZGJhNUxUc0lmODNVeTR2djl2c3BHUWdLbC1xejB5UTJKWFEtUU1G?oc=5",
+    "fuente": "Tiempo Sur",
+    "fecha": "2026-11-28T22:42:00+00:00"
+   },
+   {
+    "title": "Laguna Azul: invertirán $130 millones para fortalecer la infraestructura turística y poner en valor la reserva natural - patagonianexo",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSjhyNmRLRzJMVVJ5dm1TZkhuTktVQVl3TmtOTnZKV2FHQnFiYW1oV2hxRUJfUDAyUUtCUkMwXzFfOUV0LTBtNWVYaC0tdGY2ZVFicXdLTmx4UjhQU0pkaXRFdTk0cXJIbEIyV081VjFIMHlTSkFET1JvNFE1ZVpqeTc2QmhHamVfaXhKdmFPbVd1RTNwd3g0TUVkeDZuNTNFekxTZV9xN0VOdG44RWxrX1VJS2JvU0ZhNmsxaWlOY1VtRGc?oc=5",
+    "fuente": "patagonianexo",
+    "fecha": "2026-11-28T22:16:00+00:00"
+   },
+   {
+    "title": "Cristina: de la militancia en Santa Cruz a dos presidencias y el estado actual de sus causas por corrupción - LA17",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPT0VCODVZcmxZX3ZUV1V1UDFoWm84ME1uTDgtSnZLLXNKaTU0YUZDeVp6ZHZtZUpETndWbXBqYURFaEZmU1J1aXFxQ3FYNFBKSEhZRVRNS2c3UWZsellHcWxpUjRyZzl3V2lET3ZaY1RVQmt4SVRxQmpnVThmWVlHYV9fSWV6d2RIb3JsbFdhM3Z4X2xTdGxpanJhb05EX0ZxekhDdlRMUE9YUlRjemUzSlhlVHU1enRnMndidHhIYWR6Ym9DRXo0TTRlemhjNFE?oc=5",
+    "fuente": "LA17",
+    "fecha": "2026-11-28T21:08:00+00:00"
+   },
+   {
+    "title": "Nadia Ricci \"Nos merecemos tener un espacio acorde y digno de este lugar\" - Santa Cruz",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQUpHaHJLWEJsRGtXeGI0UEFPWjRpWEpKM0piMmo2NTNNN0s4QjlQYmpNUVBWOGktd3MwaXA1N3NfZEQ5dG80cU53VThhV05kZzdsVG1iMmtabnhGRFBtUGVoNGNud1FDUldjc1hsekU3c0p4VlZPdk13cGdxVjItRlhMSjRLZnRuaGRJclkwZnpBUUVmMkxvc2NXV0JUdXpUQ3pMYnNfUUppZlhfYUtqQU5lNzdKa2dZck1GMFRQZFlic1BlTFE?oc=5",
+    "fuente": "Santa Cruz",
+    "fecha": "2026-11-28T20:30:25+00:00"
+   },
+   {
+    "title": "Tres títulos nacionales para la Asociación Santacruceña: las campeonas fueron recibidas por autoridades provinciales - Santa Cruz",
+    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNUGViT2dLUWd5Y1liNnk2dmFQNFB5c25YS3ota282M3JEclRYT0l1OExjV25nUHhSVUxDMndlOGIzUlUtbVN4Zy1nc1dvd2NoaW1RSmhGQlFVVnE4YmxkRGlJLUpHSy1MQ1pOVW52ZEZNQmNsVFV2V3pfeEV2SjhmTkFkN19aQkE4UE9vaFBZM3JsSG1JSW5lMWpEZ3FTM0ZaWF81dkdvYlhEXzdrUUtpdXVuOTRyakstek1IMDhwNGQ1YzVwc2psb1NBZ3BQaHlyTUVCajRkNERCNWs2aG0zLUI2bTRMeVg0QlAyYnA5VWVUbnVLVFBHb0huQlBHaGFoQWdLa1g1NURidw?oc=5",
+    "fuente": "Santa Cruz",
+    "fecha": "2026-11-28T20:19:59+00:00"
+   },
+   {
+    "title": "La Justicia frena un hotel de lujo de USD 100 millones frente al Glaciar Perito Moreno - LA17",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSzVRZjFTcGZkdnNMUmEtZ1NKYi02Uzdkc0d4Q3pjUkE4MDhCemtEQW5pZTVNMTBHamg0bGhTX0k4alQ5X3hqRlNQVWZTajhlZnlJUldhd1Vkd3psWVdRbFV6TDhBLTBvaER4dGJjQ21mTVV6X1ZwblBibk81cU5DNVJKT2IxYy1iSUZWb2ltN2tvdDJPcGpqQlR4OHpHRFh4MlhXWDJYTkNLM3l1OFUweHV1elRFWnVtMkpXRg?oc=5",
+    "fuente": "LA17",
+    "fecha": "2026-11-28T20:00:00+00:00"
+   },
+   {
+    "title": "El negocio ruinoso de Claudio Vidal. Santa Cruz financiará dos estancias de Lázaro Báez sin ganancias ni garantía de recuperar la plata. ¿Dónde está y de quién es el negocio? - OPI Santa Cruz",
+    "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNeVhlNThXUWd3UFJGOVlNdEl4N2w2c3g4VG5LZ0JpcWYzdG9IckM2Q2ZZZy1NSU9uZlpiRzg4Uy00VloxVmNMdG5YYU5kQzRUbG0ybEZKM1NMYW5DYjRwQktXaEF3MXlEam5mWlBBOVN5cUdMVFdvQXVDd1RhYUgxTW9IdXBreTZaUVgyWXBEOTkzTUo3QUdGa19wSTBETHR3Zk9QTk9ZU3U3LTZyWVgxVnJjaExZaXUyTy1DOXFfVTJTbnhUTktpSnlaZDdjanNCNU5DdVgwS1JLSlZycDB6OGhhRUpwSnN3X1VVUVZ5YWIzY0p2clgwbF8yem1LLVJPc0c4bkkzanFCOENBS0h6XzJoMWdMWW9FeTc3WmY5UU5XbmRXUGR4clRDT3I4ZC1MV2FKcXIzb3FnQdIBwgJBVV95cUxPTWFCaDBPbmtfUi1ibUlMdERCN2FQZGpjTS13Z1M0MG5RNEZ2SjQ4Zlp3QUZTYWkydU52bV9BeGxKWmh6YTgyZWtDdjRmcmozdGhJNnNyS1o5LVNfWFFLSHJhZVJMODlHenJuaHU1LVNrMjdBRllZXzdlZVNiSHpDUVo4OHJrRnpDMFBUSFZ5X2JaTGdLemUyT0kwdFpnejVtbGFkb1hTOHhFUUdzbXo5UDF3NWpEUExWd0xXbUFfYUNCRTJsM1BqY0tKS0tzMnZGWDlmVzBibXQxTkdqR2EtZkI1OEZoTEdXZmtPTXh0VWE3QkRQVzVNdWhvWm14X2pVX3htNFRVamQ1aGVwRGpFT0lYSVE0eEFVemxNcE55U3RDRFlpa1VjVk0xVlFGSDA0OWcwNWZlU01ESzRIMTROejF3?oc=5",
+    "fuente": "OPI Santa Cruz",
+    "fecha": "2026-11-28T19:02:00+00:00"
+   },
    {
     "title": "Adrián Suárez: “Esta plata de la corrupción va a volver a darle una utilidad a todos los santacruceños” - Santa Cruz",
     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVE5WQVFMUDBQcUtmbjB5azJKWXZPbm93MTdtLS1tNEhCSV8zV3JmWEhwTUk1QXdZU191ak5JMWc2Z2lpSzZveENVYTBTTVdidEFYbEFiUkVyaTFLSTJEbnVoWU1PS0JSMXZHQi1HWkVoNjctSUQ2LS0xaG1WLVp0TS11cmNHZllVWmZ3enRDWS10TWhFRFJ0RkJTYmowYWNLd0tPTHZRNjJwM2E3eVJxMWtUSmJIMnVtcDZJb2lnaGtsRy1EUmt3cWZjZEJMTk50eThhZFZaYUp1aUVfc0t1RGRKOEFkX09TU1UxSVlR?oc=5",
     "fuente": "Santa Cruz",
     "fecha": "2026-11-28T18:58:31+00:00"
-   },
-   {
-    "title": "Farías destacó el potencial productivo y el valor histórico de la estancia recuperada en Santa Cruz - Santa Cruz",
-    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPV2o2aktleklwOG04RGU4cFRJZ041MTU0TUlVX1FPZmxhc3E0b05XQVZURDU2SW83QzZBWGlSREdYdUdFY2E4cFg5SWFtYnR5OFFNMWk4cWRfU0NtazFnaXcxNXN0b0V3aUYtbGlTdHJ4WHh6UmJHWnJpdzVZMjVyb3F6cHpqVW1MWGVRQklDRHk3Z0JxaFd2cV9BQ1VPd1l2dTl0STcxS0EtdTU2UnFaYzZwTmNOZXFGMjRwWk1hU1dqaEtibmtMa1ZBZklIb0Z1S21pUW03QllVV3p4eERkSnpQNGhMc2hKU3NacQ?oc=5",
-    "fuente": "Santa Cruz",
-    "fecha": "2026-11-28T18:50:04+00:00"
-   },
-   {
-    "title": "El Consejo Agrario Provincial avanza en la recuperación productiva y educativa de Estancia Alquinta - Santa Cruz",
-    "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQMm9rM2Q1MlJmVVpZVHlsQTUxeE1RZnZkLS1ralFFMnlNcmhIYmEyUEN4VWNJdGZlMUcwMUl6eXhMWlJQZmdQa0hxaEJVZHg5MS10WXVDR3gyaGtnTGViYk8xdHh3ZHRZRS0yLUplZ3NmR3AxR0NsZllPeFdoc04tSEQ5MHpEMHNJLUxuWDM2MzJLdHNoNlVvbTdVREh0ZG9iSnZ4VW5uZ25iaXRuWTFuR2xlNFlpWEgxZGc0aWNEbm5MeFhaMkd1UEJkVTJoMzJlVUZkTHVEQmVDaEZZeG8yaDRNTXl0MmQzWXlSZnNrZVJ1MGhVTk1Vdm82TC1kZGptYVJHYkhyZVBfS0JPeWsyd2RnZ1g?oc=5",
-    "fuente": "Santa Cruz",
-    "fecha": "2026-11-28T18:38:33+00:00"
    },
    {
     "title": "Santa Cruz tomó posesión de estancia Alquinta y evalúa constituirse podría ser querellante en el caso Lázaro Báez: - Señal Calafate",
@@ -197,6 +281,12 @@
     "fecha": "2026-11-28T16:10:00+00:00"
    },
    {
+    "title": "Siembra a gran escala y plan para recuperar la ganadería ovina - Tiempo Sur",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU3lnVE9iS1A5ZnFUWUVCdnFmQmpXcU5xRDQ2dEVVZV9KTGJzVXJMN2tHLXJ4RXdNQVRuNTRBSFQ0b1ZldmZHcndWbUVEQXhXVjVSUzZrVmtyQ0czRDJzYmZLb0UxMDM2TjNra0ZqUXlrZFliYnJmWmlET05VSzFTZ3FvaFY5UnhEMllqYUpqZW4xc0NtcDRXem9qX1FITncteWfSAacBQVVfeXFMUDljTjhYNDRqV1NneE10ay11WDIzRDd6YXZMY2ZpRDB6eEluenVkRTFBRmpSM2lLYjhkeDBVMjJQZGVaenJNaGtzRXdhQTJlVkpVUHV0YTRFbkdlRDBud3lHZy1HeTFsdDNubk1kSXp5b0RlejNERTQxemV2dE9zbGo5ZnJSYS1fQXBUa3hwamROSVJQd3ZLMjhSdGpfeWxVQUk0RkdpOVE?oc=5",
+    "fuente": "Tiempo Sur",
+    "fecha": "2026-11-28T15:54:00+00:00"
+   },
+   {
     "title": "Claudio Vidal mostró las estancias de Lázaro Báez que administrará Santa Cruz: “Vuelven a los santacruceños” - La Opinión Austral",
     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOZ1RwWVh3WTlpQVRUM0gycExVT3NRdlZsX2VkT3pRbDFZcXB5VFZXRlVWSk5fWklQa1VqUnUwQVQ2TTJJZGR4dHZTSUdGTV9YbFBjZ3NhZTIzd0RFVWtOZDhibWhiWXM5VE5zN3BNRFJBZ0pyLUh2Um9DR0ZNVVNENEk3clMtemExRGEwdi1nWWgtY0N3M2p5YWcwU3ZtZ1FYeWJ2Uzg5eEx6VjVQa3BvVVFqakVrM3AtYmNlRTBOUHpMSVp4ZWdIVlA2Z0VTRE03b3djUDFLOVNqTnMtdXhmX04zNE1KQzlwOGFwbFpSVGtoLXpzc21wLWtHYWNKQQ?oc=5",
     "fuente": "La Opinión Austral",
@@ -231,158 +321,146 @@
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSWctOEFjd3k1d0NURGtyRF9pa1BYVExteXp0TmhhMmpybjh5a2Joa21rd0R6QlByRDRNSnNGb1pDUlZ0SUJnZ1dlQ1VsczZnUU5BQXQxNTBHbHY0M0pOeDU0OU4wYnVUMmR0cWNGZWFIREtOVDNXNC1XTmFEQWtrQ1VfX0NVNTVqbVR6Z1h4SkRrX1Ryc0VQaUF4clYwNk01bmprNmVCU2JsYjVEOFhnZlZmUjBXdExMWWlrZHBQalBieFZh0gHMAUFVX3lxTE9YcnhuSXRLODZsQWJNcnBPSGpxYUpRN0lpbEl2WVdsd0szZDc2YTdfYzBFajBxOFBwcVRuR0hncHFiYS1WVGt6YkZWX0lHZWsyTWVESXJ4UE5iUmYtdTFlY0lFbzdJYnVFUnpIRW92U29wRHRwbEc5ZEhlU2RzR1BqTDZxYVY2ZUI4WXNGVzdxTC1pQ1NqMkN0dTdYTHFwM3Y2bHZnVHlNQVdTUlF2UDBvSnp5UjJGRm5CbkcxUEkxd3RiaW9ybnNnSFRxVA?oc=5",
     "fuente": "OPI Santa Cruz",
     "fecha": "2026-11-28T14:06:23+00:00"
-   },
-   {
-    "title": "Claudio Vidal tras los pasos de Lázaro Báez. Ahora las estancias; la apuesta obsesiva de Vidal por los bienes de la corrupción, en medio de la urgencia por deuda - OPI Santa Cruz",
-    "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOVDRfWVg4bHJueW9PSzZEUWl2TUppcl9ORXZjcVhuclZMRElqNlZvaXI5WU5YZ0pXUmVwX0l4U3hrVDZsbUt6aTA4VE9aY3k5czdIQXBRY0NfNzF4Vk9HazM2T0NwWVZwUU9lb0Q5U1NTTkkxMzlUSUJNN2ttNEx3T1BrMFBCX2JoTUI5OE1VYW9pbXJJbmtfenMtWU5RdGgzOUJEbnFPM2FCcUpTdWhET09xTnh3bmRPVE9CdkxJVFdrczlDQ0xvY0NGLUViWldZajVKWVhaZFFDZWIxWHpKTElfdFluNjl1VzNZQm5CR045UEc3V3FJNW84VmtNbmtJV0hHZlRmdG1zSVVEWXktNndmcE1Vd2R2UEVKTjNwcVhLM2k5N3U0RmpDMFczV1V0R2fSAbICQVVfeXFMTlQ0X1lYOGxybnlvT0s2RFFpdk1KaXJfTkV2Y3FYbnJWTERJajZWb2lyOVlOWGdKV1JlcF9JeFN4a1Q2bG1LemkwOFRPWmN5OXM3SEFwUWNDXzcxeFZPR2szNk9DcFlWcFFPZW9EOVNTU05JMTM5VElCTTdrbTRMd09QazBQQl9iaE1COThNVWFvaW1ySW5rX3pzLVlOUXRoMzlCRG5xTzNhQnFKU3VoRE9PcU54d25kT1RPQnZMSVRXa3M5Q0NMb2NDRi1FYlpXWWo1SllYWmRRQ2ViMVh6SkxJX3RZbjY5dVczWUJuQkdOOVBHN1dxSTVvOFZrTW5rSVdIR2ZUZnRtc0lVRFl5LTZ3ZnBNVXdkdlBFSk4zcHFYSzNpOTd1NEZqQzBXM1dVdEdn?oc=5",
-    "fuente": "OPI Santa Cruz",
-    "fecha": "2026-11-28T13:50:05+00:00"
-   },
-   {
-    "title": "La reserva Laguna Azul festejó sus 21 años - Tiempo Sur",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWmcxVThqbmYyT0dCRDU1VHJkS2w2VkU1RXZqeWtTX3h1MDJZLTFHU3VtUTBkYUJZNVdsRlZIckw0VVRDc05xV3hQajBUcndTTU52TzRCa1Vlakp0VXVVNncxLXByNkZWSElsd19tUXB1ZktXQzZMVXJyZnFING0xZFRVSG5CTnpOeXpQNNIBkgFBVV95cUxOOEpCS3E4c0RxdXhhWlA1NXcxdFBvbExoMWZJSWRlNW5SbUFFY3VJcDJvYnZhMUgxVTMwbFVYTFE1cFhWTTZYT2NLTGxWTW1MZHEtUUQyV2FFeGptZlF2LVFtd3ZWNjNzalIxYzdBTkl4NUJsTFg0azRjQmtuNUZlcnNnZHFocDVKU25PbkpaMHVtZw?oc=5",
-    "fuente": "Tiempo Sur",
-    "fecha": "2026-11-28T13:41:00+00:00"
-   },
-   {
-    "title": "Estafas, acoso y deepfakes: cómo sería la Defensoría Digital de Santa Cruz - Diario Nuevo Día",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY29PYWpfaDdrU2NJLUwzSFI4c2FCY0xpWlJXSENrR1lpakh0bXRoQjdNNU4yRGlsQi1KOU5pb19tUGc4ekp0cGw3U281M3lVeDZTZjVEdDBTaVpvckZ2X1Z6MDVSN216QjNjWXdKay1VcnBRX2RMUnFPSWNnNno2MVpERXZlSi1JU0VKMm0yYTI5SUc0U25DX0FBOEo0bWtzRE9XV3RSbjJxa2haNmZCRWVnS3MzYUFSNE5sZl9hbw?oc=5",
-    "fuente": "Diario Nuevo Día",
-    "fecha": "2026-11-28T13:37:32+00:00"
-   },
-   {
-    "title": "Marisol Espino: “Queremos que la gente venga y tenga un baño, agua caliente o un espacio para refrescarse” - Santa Cruz",
-    "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOVFd1bGJHNjByREhCQTdZVlVqNDQwZVFTMW1MdGxKWjBoWTFuaGUxN3JtNWprNW1FT1ZkS083dy1PV19lQnR4azB2aGRzTGJNZ25WZk5xUlh5MmhEOXV3R2dlT19ZZGZodVNBbWJ6SU5HTFhyTVBmeHZyaUswSWNwTFR5OHZjMnlFeEFvaFpqTFpVRnRyWXVNMV93eG1ucUwySy1nWnlIWVo3VlB0S2RTNU9zdVFvMTZfVzFQMnVoc19fTjJ1OXR1VFFWdDBfcldoM3YyZEpIZ000ZHZOa3I5UDZ6NTdQMy1Ja1k5dWpHcm9udHdiZFZJbHVFNlc3X2h0aHppdFBRTFpsWXBZMGJ0QU1sSzJ1aEE2?oc=5",
-    "fuente": "Santa Cruz",
-    "fecha": "2026-11-28T13:28:16+00:00"
-   },
-   {
-    "title": "Laguna Azul celebró sus 21 años con una multitud y un anuncio clave para su futuro - Diario Nuevo Día",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYjdvQ0lseDd2anpJYUF0akU1VnBYMXBJSDBxYUJmblMyVGs3c0lrVnhRTDF4U3hzYU9xblhmTkpYZGNZa0RRUjVlZWtPVjhtVTBlLVAzTkxuTTZHVDJ1UGdTOUxNZnJqeGlBQ3E1NkpDRkl1Mm0ycFR4UkpqUTRwMGV6SVRvSndFMFd1S01wdkpVNm5xbFJxMU03VUxfMl9uVkNZVlJIR2ZDNktlSG1fYUt2WU52R3VzejVHODR1dUVoR2wyWHBnYTZFYVc?oc=5",
-    "fuente": "Diario Nuevo Día",
-    "fecha": "2026-11-28T13:19:56+00:00"
-   },
-   {
-    "title": "Megaoperativo contra el abuso infantil: ya hay imputados y la atención se concentra en Santa Cruz - Diario Nuevo Día",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcFNVM0ZVVXM0ek1pYnlldzBKU291N3ZnOG9wR2ZqbWZqa2tRbFBBQ255TS1wbjRMV2RhZ2p6NTNmbUg5Yk14VTMtRTc0OFpJdkY3dVlXTnhEcW5ra1pWLVRHOUVPSTNMLWJYZXFlU2JESWxyM0dudmNGeTQ4U281OE9xM01Jamg3ZmhQeHJyOElkcFBSMG85MXVMdVRhME8yWjQ5YnJSbnZYb1B6Y0ZhRzVuS1BVTlJ4NW4wVEdCbEh0dFVGQjVRODIzZnF1bVAyVXhlN2ZpeHo?oc=5",
-    "fuente": "Diario Nuevo Día",
-    "fecha": "2026-11-28T13:00:10+00:00"
-   },
-   {
-    "title": "Con una convocatoria multitudinaria, la reserva festejó sus 21 años bajo el cielo patagónico - Santa Cruz",
-    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNNEx5MUhvWnZiUER2TEtSY3JBVE9MbEh2MEJXZGJrRXd4NUdMelprelFfY0t1TEExd0hwMmYxaGdsbnRoS3QtcFBGOEdaTmw0d0o1SnJZTWJaTEdXQnhsYjM1TUsxLUZOTk1NLVdNNnRpM0NUaFlTbmV5b0ZhM29vNGJnV2xZUXZLOFJNeUYxYnRPNnpTOFZIdndYWTFtSGlIbUxOdEwtTzVneFBzSUluTXd6QVQ1NEZ5MmYteF9OSWtYdEI5ZzZqUXBQTjlDcFlMSkhpMWJwejJVeV80NU5QRDJJZWtzeUptaUFCeWdTNDlBUWtmQlFNVlljM3VnMk9KaE93czhrSEp2UQ?oc=5",
-    "fuente": "Santa Cruz",
-    "fecha": "2026-11-28T12:19:30+00:00"
-   },
-   {
-    "title": "Provincia acompaña a la comunidad de 28 de Noviembre con obras que se hacen realidad - Santa Cruz",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbjlBOEplSWt3QXBTQll4YWJmT2VvQldKX1pVWmFVVVo3b3hkbDVKU19oRlBzcXNJYTJHdXhCWlZ1Uk9FUFE4bE9BcXJ1czhINDloNjVTNFExN2NRN0VFN0piUURZcE5Rekh5cGYzRjU5VjJ2Z0V3ZFZmeVFQMFNKSkJPLXR4NXFkWEdTOE1BQmJpc0ppcENNMHFmZjFTbUxBbnFaMjhmV01tbW1oa1djbUljVVpVWVhuTzQ3ZThDdXR5SkdaN01yVW5qRXhoNWljdmhnWHJMTDE?oc=5",
-    "fuente": "Santa Cruz",
-    "fecha": "2026-11-28T12:17:21+00:00"
-   },
-   {
-    "title": "La administración de estancias de Lázaro Báez las realizará el Gobernador hasta 2028 - LA17",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTUJGeDBZNXVCV2pKUmYwRTYydHlLc2lWdXVTUnlqQ1EwT2o2bmZ0T3V4Um42VmN2SS0tRXVlQ3VEWlA4ZGoxanVpNkZPemhvVkpjVTh5ZzNZYnVRZEotZ0tqeGdteEV1WTVwbjBmcUZRMEJUVXFYR1ZwcTB1T2VDT081QzMwZlJKUllWNUpqRHBGY2ZBN25wWW9hQ3RHUDJPanlJS0RWOG5LbWdIdXl6d0dPTWE1V3Ja?oc=5",
-    "fuente": "LA17",
-    "fecha": "2026-11-28T12:10:00+00:00"
-   },
-   {
-    "title": "Santa Cruz suma sus primeros rescatistas certificados por la brigada internacional Topos - patagonianexo",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOV2t5Ul9LMDA2UDJKNUlPdU9kT2pOMXRBT3BVZElGRmg5WDFNY3Y2WXZmUDNIZy1xUWFDNzBPRXRQTzdUdjBVX0dfTGVKdGJPX0gzc3lTWVFyYnRfM3VycHJNRjFhMWVHQk0zZllLaFNOamNNRUVkSW9hdjhPQVVXTk5LbTZaOG1sTkhUY3BDZ1hyTVhKa1NWWVNweXU2X2lNd0pjZjJPZTZWNlZzaFh6OGdZaTJzVndCbDR3NDJiUHAzdTg?oc=5",
-    "fuente": "patagonianexo",
-    "fecha": "2026-11-28T11:50:00+00:00"
-   },
-   {
-    "title": "Con gran convocatoria finalizó la Expo Técnica 2026 en Río Gallegos - Santa Cruz",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQ2ZLbnczTVgwYjNncWpaLTNleEY1UmtYVTNqWW5KWHdXOTRXdkpraFVucmVJYWlIVEwxTTF3eDFHTTQwektiZ3Q3WHFCZzB6Yi1ZdWNDb3RpMnF2TDNncERXYUdNOHEzSkZ4TGpNRHZ1d3NUbGVMeGJ2VEs4WHk4Zktrc2VEVlQwMXc3M1JkUWV4N1p1VXdmb0FsV0s2b3M5WFBTT1JLTVBMcUhkanJzQzhaNGFxNFFTWnVIRXFNbw?oc=5",
-    "fuente": "Santa Cruz",
-    "fecha": "2026-11-28T11:13:52+00:00"
-   },
-   {
-    "title": "Santa Cruz administrará dos estancias de Báez: qué podrá hacer y qué condiciones impuso la Justicia - Ahora Calafate",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVFRseUNuT0pZNVJBNjlQdFhsOXNZOTRKZVVVM2JqODRTc3I5b1NqRzFLaGZTcG8yd3Y1OEM3UFZaZEQ0WHA3MGtDV3VNWU02OVdTWHZ4UWNwMmU5b2NiUy14UkZ6c0JjQ2lYbEVZZ0FkbmE5RmYxamhLNGI3UjVHREk3SHRWcjhwNVgzYWNqTWpLTTN3d1A0TU1VR1ZDY0hUSnc4NEFJSXl6b3laQ3Zqb3hGZnptWF9zREHSAboBQVVfeXFMTVRUbHlDbk9KWTVSQTY5UHRYbDlzWTk0SmVVVTNiajg0U3NyOW9TakcxS2hmU3BvMnd2NThDN1BWWmRENFhwNzBrQ1d1TVlNNjlXU1h2eFFjcDJlOW9jYlMteFJGenNCY0NpWGxFWWdBZG5hOUZmMWpoSzRiN1I1R0RJN0h0VnI4cDVYM2Fjak1qS00zd3dQNE1NVUdWQ2NIVEp3ODRBSUl5em95WkN2am94RmZ6bVhfc0RB?oc=5",
-    "fuente": "Ahora Calafate",
-    "fecha": "2026-11-28T03:52:00+00:00"
-   },
-   {
-    "title": "Santa Cruz recibió a sus tres selecciones de hockey tras consagrarse campeonas nacionales - Diario Nuevo Día",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMk11WTE0blMyd25tSDh4UTJsSkh1R1JHT1haYUN5TWlBUVFSV3pneWgzXzEtei1VZDVGUURqamRmMVpHV1lYeFlLUk8tamNvVjF0Ti1kQUw0NTlZZ19HTU9KWkpVQlZjQzFyY21hdHg0NE92X1BlZEcxNDFZWVh0X0FaMlMycDJNd09HRGs0MUJJb0FTd0dhVWxTbDREVDJPMG1IaWduUThNeFFJYlN6dWEwN3dXM0RpR0dhVUI5MVlEWEZYVHhHM1NwVVF1blhZNWxzYlVn?oc=5",
-    "fuente": "Diario Nuevo Día",
-    "fecha": "2026-11-28T02:04:50+00:00"
    }
   ],
   "País": [
    {
-    "title": "Estudiantes vs. Palmeiras, por la final de la Copa Libertadores, en vivo - La Nación",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOX1Q3MXVaT2hNNEpzam9la1N0aFJGcDBOdmxoZTdFdEJzU0pWbWJqaDBTbzJxYm5uVXdGQUlOdDNRakpwMUdNdVlqb3dvMnFXcW1RUGVzdUNQcHl5Tk43RDI2Qk1yYzJfbTZ1eXNqX1RXc0FULURFSUY0eGxGUGp0eG8xdXdYQlo2S2hWckFLR2l4eWF1RFBhSjQyc3Y5Tjh2OGNCdGdzOUtpandMendnN054YUxUSmRUcU9LdzAxX011aHJVNlE0OWJXUnQteUdTN0N3Z0x5YnN4T0VjZHhlcg?oc=5",
-    "fuente": "La Nación",
-    "fecha": "2026-11-28T19:50:00+00:00"
-   },
-   {
-    "title": "F1 EN VIVO: la clasificación del Gran Premio de Qatar de F1 2026 - Motorsport.com Latinoamérica | F1, MotoGP, Nascar, Rally",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZHhxM1VUenJjdW1mSWNmTHNaWFlCUVI0enZ6NW5YdV9raFkzeUpJUi1WWm9zS0d6TnBvTnJtUmhSRnFtMmxMUzNOT2doX1Zyb19oV1VmNTJvTzVQVTRHc2dLamczTjdvOVZUTjY1UE1yVktOR2VRNmJ5Z3Q0empfLVYweHJoaXRWbHdhYXlB?oc=5",
-    "fuente": "Motorsport.com Latinoamérica | F1, MotoGP, Nascar, Rally",
-    "fecha": "2026-11-28T18:57:58+00:00"
-   },
-   {
-    "title": "Netanyahu ofrece al líder de la oposición el primer turno al frente de un gobierno de unidad en Israel - La Nación",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVWZ5c1BsX0VTM1EzOGJyVzVMbHpBZFFsMUNEeWFpdzU5ckRIeHJPZ3BVYWxab2RZVTJya0ZIUF93M0NTWkNyVWNSekRlOWM2T0ZSYlgxUnNkSFhCRXM1TFZtN3NUd19VWUVmMVZSenE5NUE1bTQ0V1NYLWlYd1AzRXlleGNlaE9UMWxuTG5MT3FKTGVuZTJ5Qnd3alpjRG9VX2FUSGRER0lIb0lsRk4yajdDYjRUSzRYYlZUcFlOZmthVVg3N1dGMkxHcVJyakRqY3JSbEhIRTdmOFdJU2c?oc=5",
-    "fuente": "La Nación",
-    "fecha": "2026-11-28T18:38:00+00:00"
-   },
-   {
-    "title": "¡EN VIVO! El minuto a minuto de Franco Colapinto en la clasificación del GP de Qatar 2026 - ESPN Argentina",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVExnNnQ1SlVFU0l2YTJPZnJqaWkxdkZpdlNEOUFqS1hITl9aR3pUckxsZTI2dm9VeXRWV3laQXo3SS1aeVFpNEtscE4tcTloWGxDaXJUMWNTb0Z3a2RYR0tkandLSkRCQXhEU3FwTnlUUVpGbmdsWHA4S2Z0UDdMY2dKdEhGZGhEU0Qtd3IwSTZlTXpVb1RQemZCbUNuTkVZN003d05feUZLSDVxYWRvMjQtMA?oc=5",
-    "fuente": "ESPN Argentina",
-    "fecha": "2026-11-28T17:20:00+00:00"
-   },
-   {
-    "title": "Instituto vs. River, por el Torneo Clausura: formaciones, TV, horario y más - TyC Sports",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcWZMUk1nN2c3U3pjdy1RY2xTd1kwcWQwQWk3MGVxRHVIVEFrUE1pazJ1VVdkNjJPOG9uR2Jod3NxMFJ5UWtGUGVTMVREM1JaaDVVN25wN2pJeG5MYmtKdUxRVDBtNFJfdExnZWx5UmZJSUFINEZNd0djUVNMRUVTZzlzMTZIUUhwSE1sRzVTNWpaSE8zSVk4V1VSWmRJaTFtLUMtYVYxSXdUc2pwS3hxcHNWYjdwUWUySjhOWlFZUE1veVVIc1JweXV3?oc=5",
+    "title": "Instituto vs. River, por el Torneo Clausura: formaciones, TV, horario y previa EN VIVO - TyC Sports",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON21DdmVwZ1B4LVl4NDBZQW9RUmp5dUJna2FEb0l2VzlOS0FIRjZBcC1sVkFLc2lfNXV2Wm8ya29SdHp6SndGNzRoRHRGSUtsTFdGNGd4SzVGMzdRLWZxZ0ZuSGxvM2M1cXJzODB5a3JPZENsdUlNWjZiZk5PQXltdTRfM2JWMVdFR0Q5SWZFcWotN0s3U0RmVk1HQkVIRUplakpCMVB6UnU1T0lId0FOUDk2ZHU?oc=5",
     "fuente": "TyC Sports",
-    "fecha": "2026-11-28T17:00:03+00:00"
+    "fecha": "2026-11-29T00:22:32+00:00"
    },
    {
-    "title": "Otro cachetazo para el Manchester United de Pochettino: fue goleado 4-0 en Old Trafford y sigue en zona de descenso de la Premier League - Infobae",
-    "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPWHR3bWR6MmRtRGk0UjBxV0FmVEgwdG9wcWl5Vk41UkVoRlpSeFhwek0zRmFIRWI2cWpvblFNdzJtX2Z1VDJPbGJmOC1idW1LZHdyUGVPdmJzd2Y2U0xfMkFXYU54QXBqOXVEdThBNFZzdThUOG5iTFhUN21TMmtmclVqYktnQmNRMXdnd0RoTjhLZnFIc2pZVEM2Yk5KQkxPN2JBTlQ4TGphVVp4S1N6TGNMVWt6TWhWOUVmVmNNOEhaTlhQZnYwVGg2Q3RldkJYazJoa3ZadExnWURfcUhnRHNCUmtXcVIzNExOSjlHWW05R1VXeVpSODdwLW9JdjlCcWRGV1BOTWljNGVj0gGnAkFVX3lxTFAxYlM5TzNxRmxUZ3pDMDFCXzdiNFJkcFFHbWR1ZUQ1WWFybGxvZHcycS1tTXRrRVlSV0NCbUIyOXNKR0xEcHI1bnVvT3FwV1A2NXRhdFVCeWV3TlBWSXBpTmVpLU9uODdaZDRIQTFmeEozbjNqUG0ybzhxTXFkcTUxUXI0T0Z2SDRnOERRQ2RubzUzd09HRGc0LXY3ZDFyZVVVSG56TXZyQnRpRU1BM25Fcl9yS09ITmhySEJwM0JjRlJnQk0yXzVEYjdnbVhYTHpXZm0xRlBiS0Z2ZUpqMnh4UVhVTHJ1cnB4cHh5SVo3ejk5RkhmOXRRMFZyZXBHMHVDYWNZLUlaQS12blIydF81QXdkUGJhMlZINTZyU3RMZ0QxOGhqRzA?oc=5",
+    "title": "Ana Paula Dutil desmintió los rumores de reconciliación con Emanuel Ortega: “No inventen” - La Nación",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObjlaX2FnMk5BT0lhdXpVUF82NzZ4TkU4MnRXcExqRjRVLXNjTDRYdS1NZnJmQndfN2lLM1Q5WW9wSXBLeW1yNXpfa1hCTGxPWURUbm5xZ0hIVXBicXJyd2dQbGdXcG5BZlVFdk1NM21xbWttekw2a1pZRzN6eHJvbUJ6MHJzeUwzM015Q2lnTGxKZWE5VU1GWm1nTldrUzlFclhuRHZKM3M5LXJ1V21mT1I5Z1o3Zm9HYmFjTktVS0ltM1RrWWF2NXNiTnAzcVdfZnMwZzNYUWpRQmR5Z1J2ZnpnaDZjaXZq?oc=5",
+    "fuente": "La Nación",
+    "fecha": "2026-11-28T23:48:00+00:00"
+   },
+   {
+    "title": "Vélez vs Independiente hoy en vivo por el Torneo Clausura: el partido, minuto a minuto - Página|12",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbDJZZjVWR0w2dDQxSDl5c0ppaElIY2RvWnU4Zi14WmZyT0RQZEdkYk5TU2gtTUJxTEN2ekFzN0M5LXN5bjVlLUFqNEd4MlNaenJBS05XOWdsSjBaYlFBZlppTW1ReUZRQ2o1eFl3Y1g4TXBIOWRrSE1VUXZuN2tTZXlvYV94X3VWb3JkcEpwSHpiNmJTRWtZY0hNTHdfQWtwVXRxN18tcnhHQjVfeUZKOFVIUUJORVlOdFBN?oc=5",
+    "fuente": "Página|12",
+    "fecha": "2026-11-28T22:59:54+00:00"
+   },
+   {
+    "title": "Hadad se bajó de la carrera presidencial por la suspensión de las PASO: “Cambiaron las reglas de juego” - La Nación",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxON1RDR1o0dkxFQzNsUkZLaUVkeFk5TzROdHB0U1ZxYlhhT3JILWJfT002eU9rSDNQbjFITktQY1lUX0ZZZGNZeVNGRmdlck8xLW1LbUVGLU9jX1M1RDRETnA2dXVudjVhbmVQMmJISENXRV9DNkZQZTNrV1c1QTV1VHhteFpvQl9ScElIN3FDemFKMnplcmctZFV6dXNFM0twTV8zV0MzN0IyalY1bXF0YUFBTUZfdnRYbEhXZDFFX1RjV04wR0xqc19DLWRtN3F2d2M5cmpqOEpmSjg0VWpaREtrX0c?oc=5",
+    "fuente": "La Nación",
+    "fecha": "2026-11-28T22:41:00+00:00"
+   },
+   {
+    "title": "El uno x uno de la derrota de Estudiantes en la final de la Libertadores :: Olé - ole.com.ar - Olé",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSUQzcGRjS183eGE0bDBMZGIyVHJpbzNielJCdmhtdXJsSGI1RTlrRnNiWElUMzBZYU1CQ09wNEpsRjFLWWExdnRmTEdGZUN2WG92dzBMZTJpUmFjdUdNWmNsY0NpRDhZSHFfNW41OFRmTE1LbFA2c3F5UENUUHhWRjczak0wRUNDcHF5ak5jbUphLWppaWsyRw?oc=5",
+    "fuente": "Olé",
+    "fecha": "2026-11-28T22:20:41+00:00"
+   },
+   {
+    "title": "Virtua Cop 3 recibe un Port Nativo de PC para Windows y Linux con Ultrawide, 60 FPS y Light Guns - Guía y Video - PC Master Race Latinoamérica",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FNUp1ZTJxNS00UDFSM2ZhZWdTc2xRNWR2SDRwQzdXOHJkOHN4enV2a2pxRlRkU0FaMFFScDlMd2pnNzkyRnJQM0h4Q05WMFhFN1JQMFJTSFpfVnY0NlR1NmxFeWF6YUdMSkQ2YkVmSTFJMEc3ZVNqQWpobWYxQQ?oc=5",
+    "fuente": "PC Master Race Latinoamérica",
+    "fecha": "2026-11-28T22:14:57+00:00"
+   },
+   {
+    "title": "¿Cuándo se juega la Recopa Sudamericana 2027 entre Boca y Palmeiras? :: Olé - ole.com.ar - Olé",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQWtuV1hvTi15eUJaWmpNNUstOTBfV3o5b3EyVHkxMVRCcmFiOHk4STV5NTZIVENxT1FjWld3S1VLV0ZDYW5va3pmdTlPZ3JzU05Jb085TWdoeE1CMzhMVmZFMER6QS04bDlaRzR5YWo5ZjZTbk1Vc1lIVUtHVXhQampTSFB0SW9uT3NPWWhWU2N4blY4ZF8yYzlnYWJQQWc1ZVQ1WHBsSjhuQy1fT1k2REN0MUtiVTFSUnpQdjJFcEk1ZTVmVlE?oc=5",
+    "fuente": "Olé",
+    "fecha": "2026-11-28T22:11:40+00:00"
+   },
+   {
+    "title": "El fundador de Binance reconoció que la \"complaciencia\" de los líderes de la empresa facilitó el ataque por USD 6.300 millones - Infobae",
+    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOdzdhQlZkMlFlYk95RUZkbElzT1lKb2dXQlZjMmVDQW5LaURUUWlLbEc2al9IamtQS0FydmFFc194ek9GR2g3ZzFtaUhld1Q0UV80MGtFR01IekNFeTZ4TGZTYXh6VWdfVEVCR3BENkNXNldxZThQdDhMUXJZRTdhVkF3QVZodUZDVUhvOGlWNDlPY0hMRkVlSFVKWDRPdEtZMlZEX3k3SWJIQzBiODVoeFdfdWpkWlZtTDNDcEtDZHF0Y3B0MFJ0ampXY2tUV1lkekQ4TlR6eUVFdVk1T1pKMlBraEh6VlNFeUVUMVM4bmNQVXAxVXJxMmplYUHSAZcCQVVfeXFMTmJ0ZmoxX21wTWtlZTBjY2tvLXJlRFJHYUZMV1BXaHFBTUVRbkhRcG4xd1N3V3BIZzV4YjEtLUp4akxLbmZDeFllMXJXblpFcGlhbWhQa0d3ZHBUUXFrLXJtaUJJRFlFZE5lZ0c2bF9oVWUtYUNsckdwaTVDQTVXcmI0V3RmYWd0TXBuMTdEY0ZaVmlzbk9OenNuM0VVdHcwcW5RM2twZTh3SG5OSFdlcmw1M1U5bkFuWHVmai1IenRhSVhraWtoalRNYnNxQk9aMFB6cWkyZXdpZ0kzWVo0Qkgyc1p6QTRvM3hyaTRQNVd3VGtuaFMwQWwxV1MwYWhwei1SR1hxc3QwM2tMdDVCTThsZ1JEcnh3?oc=5",
     "fuente": "Infobae",
-    "fecha": "2026-11-28T16:55:00+00:00"
+    "fecha": "2026-11-28T21:51:00+00:00"
    },
    {
-    "title": "Los Pumas 7s vencieron a Australia, llegaron invictos a las semifinales y buscan su primer título en Dubái - La Nación",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQV0tSSzFmNXd2LWNuZkFoTk84ZmVRbndjdU9idWVEbXZsUDVtS2JnbkdoVGpJWmt1aXRha1cxTmtweEhHMkFsZFVfVldvSWNXOVR2emJ6cUY3WFl0ZDZKOW5aYnNXYmR6S3o1enRjQmlkclltYVZya1RYLUJhOUhOVGczOFZJQ2J0cl9xSmdPMFlhbXI2Vjd2UGVtLXdra2NXTWpYeHQ4VmlpU0RSMEkzb2gtRWdPWjlsZVVtMldMcDNsX2hvdGt4c0txS0dWOTJTT3dQNG5JRGVoZ3M?oc=5",
+    "title": "Ramón Sosa selló una gran jugada y adelantó a Palmeiras ante Estudiantes en la final de la Libertadores - ESPN Argentina",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQaF9HMmxoVzEzdzF2V3RnMlJvWlpHTEdqTlFBVmRBc2RfUnRwdXJMekRvMnlaUHRFOHZheld2Nkd3eHc4WWtseEdPcXNGbUNYRGpHT1VQdThVeUk3aFZFRTBxb050VTVpem96Wl9icEVOczJmNlMtM29uVWMzaEJSU21ibjM2dElRbmdqTEJVMXRfbDZsOWMwY2E1blFubHFsQ0Y2ZHhjc3RUTTlTN1hwTzdnaHd5VVhqMlI3VHpBeTlZcEoyWFB5aWNVQTRyLVo4V0EtUnNrLVNTUENKeEx3ZjlEQQ?oc=5",
+    "fuente": "ESPN Argentina",
+    "fecha": "2026-11-28T21:27:00+00:00"
+   },
+   {
+    "title": "Oro del BCRA: cinco mentiras y lo que el Gobierno sigue ocultando - Página|12",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbXJPaVBCVlhCUnRNOUY5Q1Fqb0RfcWo1dEVUOWh3M0NpTzh1VFZGcldZSUlwZnlNR0s1UGktYTkxc1pnRmVXc1FhSF9yUDkyQXZjaDd3WkhLWHFNVm9RaXBlUGMtdDcwbURBb2VuU2tpdnVEQTQ0d0VxZnloNjIxNmVSeTVYbW5ULXAxYVNQWkxaTjZPdnJYcEZ4UmpINFVibHRjd2pGcw?oc=5",
+    "fuente": "Página|12",
+    "fecha": "2026-11-28T21:15:00+00:00"
+   },
+   {
+    "title": "La oposición retuvo la capital de Taiwán en una elección marcada por la presión de Pekín - La Nación",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRUxZRGFUd0p6ckRTSmFOakE0ZlhRb3BqZHNoSFQ1M0N1V25jeFVaaWtfYzJYYW83cjYxOFZpNm1Ibllualpad2I1MDlObTJaWnpoMGdFOGlYLTlqMFBVbUFVN1dzb2MzS19QTWhQSzEtS3YtZ2VPUDFNbmRzczRNQ2xRdUJ5OXBsLTJsSFl6OF9GZE05TUU0cER6WnlfNk5yMGV1MHAyZkRXb2k0Z1paci1nTmxEM1RoQjdIenBJangyUVpBSlFTcWlENDQtVVNwNEtHNw?oc=5",
     "fuente": "La Nación",
-    "fecha": "2026-11-28T16:50:00+00:00"
+    "fecha": "2026-11-28T21:10:00+00:00"
    },
    {
-    "title": "Entre Milei y Lula, Sánchez internacionalizó una campaña que mira toda Europa - La Nación",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRHRLZTZTbDQ5aEw1UWYzRTdRN2F1OWV3N1BSOXB6Y0dMel9wamN5NFJndExPZC1qaEE4TmV4S08wS3NPZGdwRUkzS0pnSmIyallBYk5MTVd3cUxvdS1wZVk1dTYteXdQbFlzbkFmdkQ3WmFtZ1NDcEVtSUpxQ0F4RmtyQWpQLUwyRXE0SmV1THZlY3lQOXZpeUp3RnZ4RThnekp2dnVXbVJfbU80MDFId0R0YlU5SWVlR2JFTzJOTG5ZeVJn?oc=5",
+    "title": "Entrevista a María Corina Machado: “Estamos listos para asumir el poder” - La Nación",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRkxTdzBVcjAyang0aXFjMVY3Y0NuQm1uWUNQQjdsVkdVTmd6endDMzZqczhMbVJaeDFBcWl0cHU1MzVLRFBoS3JEemFLcm1ubldNVG1GcHA1MF9uVmxBdjlkV25vS2ZYdGNsaVBwakU3SWJUMTl3d3JDaFFzWXFtaHpjUWswUG1WX0lOLTgxdGhGTkJTb0lYVXFTaTNQYUExOGtxTHl4amhMOUo1ZHdLWGpxekMtT1pLeDhj?oc=5",
     "fuente": "La Nación",
-    "fecha": "2026-11-28T16:21:45+00:00"
+    "fecha": "2026-11-28T20:51:00+00:00"
    },
    {
-    "title": "El Tribunal del Mar rechaza el reclamo de Argentina para frenar Sea Lion, el proyecto petrolero británico en las islas Malvinas/Falklands - BBC",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tRTBMekJwOWV5elhZaFJGODdpUFIyelc5QnUtWkUtMUQ1LVo2d25Ddmw4d1pIVFY5LXEwSFdwTk9vY2VJa0k0a3B6NVM4SlBQTlp6ODNTVXFpSE9K0gFiQVVfeXFMUHJDVmozZHFubWlXVm1NMXoxU21nSWZKdm11NjRqMXpzUU9Uc3oxWWlVOG81NU1xcXFXQkxmV1otX3p3NDRZdDY5NUdDSlNYVWVCTXFDeWduTXctVHlwRWpmN0E?oc=5",
+    "title": "Araceli González contó cómo sigue Fabián Mazzei tras una delicada cirugía y compartió una foto desde la clínica - TN",
+    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNVDVTbW5SQzcxMUFlemxMQ1dNOWIxaXhqaUFkMi1HRXFRX1pjbE15UUtPWmYxX3ZuNmtLcng1Z01kX0dYcWlFUW9ZN3h3dHZqSjlWYWhtMlY4MGRBa0RZSGpsdnBxUWpVaDdrd2tnVlpWUTRycHh4Z0pjMmpGaEFsN2pPMi0xbldjUFh0bVFhR3hxY29iank3ZE16Y3NpODJsUjZSSmtDN09XMHJpaEFMMTAtOEk3S3cwYnJ3UUdmV1RDSU5VOVROaG1oZTdFQjdzUXdtME93bDhkRmJWQnRSTWJuVUFTWWZ6bnFaalBKR0F4M25oWkHSAYoCQVVfeXFMT3VOZDlwYzM0MzFaY25lVmk2YjByTnFubnYwXzJBQl85OG82RGRoTUdVX1FXbm5Zc2F2VkdBUzd3ZWxha0JNLVAtRVVqYmJTNTc4X1FFc21KcjlmcW9IaVZxaTRQeEh1RkJkWjJrSVpRT3dTcDR1Zk1FeVVTMTBzaENKSkpkRHdKWDlfS1ZxRzMxWXdIM0dycVNsUmR5Zm5kb0xKZTJudXNjLTE0ajkzOVFmN2owWkFtb0JfZFV0UHk5bXkzbTF3d3ctVHhMYjZIaHFfakZVNXNVblUyZ2w3dWpFenR0NUtpajJvdEV1Nktrdm1mUFMwR1ZPWFBQbXQxRWRhSWtSTFA3VUE?oc=5",
+    "fuente": "TN",
+    "fecha": "2026-11-28T19:53:25+00:00"
+   },
+   {
+    "title": "\"Estoy aquí para hablar de Palestina, si la noticia soy yo no habré tenido éxito\": Francesca Albanese llega a México tras serle negado el ingreso a Costa Rica - BBC",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RVXpFUVNNT3ItX3dEbU9qLW1PVXRPcDJxX1pnV1VnUVlIVVFHVVctOXlXZDZ5NUJ2Sk5IeTlVbi1UVEJ4ODRPQWg0cGw5dmJidVZsTXRycndoU1FP0gFiQVVfeXFMTnc1T2ZHR29NWGpPaHo0Q0Z0dTV5Y1kxQkxpSDBEVUJFZDdaVmhIM3djcVhBUUZ4Q0dxa1pUNS1fSTRYYS1JVTVBZ0ZxaXBUZHR5WndRYVA4X0hsUV9EQmZWQWc?oc=5",
     "fuente": "BBC",
-    "fecha": "2026-11-28T16:02:56+00:00"
+    "fecha": "2026-11-28T19:34:50+00:00"
    },
    {
-    "title": "Fabián Mazzei fue operado de urgencia: qué le pasó y cuál es su estado de salud - Clarin.com",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOFdYaGszbFVhSE5qczVwU2taNmxrcVRmcnZDY0diUDNRNTlmUWNLM3VJcVhXZU5NYmprMXZUNWo1c0d2VTBJZ1QwTW5mbkc4T3ZlQWJ3OG83eHBwdE9rOEpLOWdQQTlJWkpGMTBKN1BubjU3NWlESkdrRGYyYThaaFo4RmQ4Vjc2WTJYVzhiRmc3UV9TRUp0UHZn0gGfAUFVX3lxTE1iUVVVS1NQUmVVYnBVNElrRktjZEZMUGU2THhTMmZNc0hoWl9lUW9sRndBVVAtM0xzamZ2UUh1ejlfNjNNT0NMZ29CM2dPS2ZteGNqNVlBUU1mRGEtRld1N21taTNEaXBVY2RXczJmbFQtVTJ4VkdYcm1pODJWSnA3ckJsY2J1Mk11N1hXSWtPRXh3QVAzZkhTRG95dko1VQ?oc=5",
-    "fuente": "Clarin.com",
-    "fecha": "2026-11-28T15:34:42+00:00"
+    "title": "Sismo de magnitud 5 en Los Ángeles: qué se sabe de los daños y el alerta de tsunami - El Litoral",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObGFPVmd6TGZhbzdrRzIweko4aWtIeG42amJpNWlDWHI4MXZqWXB6RmtGMG5hRDJSeS1qSzFFRHZIeGZUdGxqdFhXSFI0SmpBZWMxQ3IyNl9OdkdNckpvbm56WFg3eFpkV2VlZG9vVDJwMHVEaGJ0and0cUpYWnV0UUxTVjNvc21sb1hjSkk2N2l3cTdFYnlmZnkwMVRLZjhkQWRMRk56UFVBZlprbzRvRzhIRkhtWVF1QjRvTjh5RldIS2ZfM0hNZnVyYTFvaVVIWTV0Ug?oc=5",
+    "fuente": "El Litoral",
+    "fecha": "2026-11-28T18:52:38+00:00"
    },
    {
-    "title": "Elecciones en España 2026, EN VIVO: \"El país se merece un presidente como tú\", el apoyo de De la Espriella a Abascal - Clarin.com",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOGFyVU1kQll0MXFKeDhOMnM1MG1NajdIOTdMcnd5U1FVMXdCQ25uNGdwYTY4MUY3bkVOTWZxeXhZaGhSeHN6UVVNWHljTTBQWXpYVHByYS1GRXVTbDJFWHNrR3gtdy1yME95TFN2SVdwZU56UFhWTFFYb2hrc01BM0tsY1ZzNEZTUWJoWlJxc3FPalB1M0tIaFltMkJrdU82UGFnVHNwRUN5WnhZOWNZX0VFc19VbGdkZGxWZUhR?oc=5",
-    "fuente": "Clarin.com",
-    "fecha": "2026-11-28T15:19:05+00:00"
+    "title": "Difícil clasificación de F1 para Colapinto y Alpine en Qatar - Campeones",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUGlDMEFLTVp3SGRKZXRtY3hvc200Znl5cEswU2NxNnhYWkpaeFF5UTJmYzBrQVpSOUhVTEtyZzNGbUVxNlZmZ1h5bzUyT0lkTm5HS1lYY3VodDhzcGxKUW9xYVZLYjl0U2VGNWVTS3FXejJ5UEN1YUhKc2RDQW5ZOVJCcG5OZGhaLVJLSENjOA?oc=5",
+    "fuente": "Campeones",
+    "fecha": "2026-11-28T18:46:49+00:00"
    },
    {
-    "title": "Se cayó un helicóptero militar en Perú y hay ocho muertos: una de las víctimas es un piloto que había trasladado al papa León XIV - Clarin.com",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVm1ra1JJWktoNWFvSnd5VzYtT2d1c08tbW9RZTd1dkJ1al9ub3MtZWE3aXBRbWRjY2NiVmpMWVExWjA4M05vTHVETFVzYUMtd3R3Yy1lcXZOOHNSbkkyX050Ry1UcG96UUd5V25DZjhOSkNJVm5kQkFFeExxcFpWNEVoc0VoSUxhRmJEbzNwX1B6dXlXNHoxWjdCT0xVQ3Q3UDNNeWkweXpBcnNxYnNKZW9hZ05Qb25rM2JOT2dudElLc2s?oc=5",
+    "title": "Cuándo juegan y cómo ver a Los Pumas 7's en las semifinales por el Oro en Dubái - ESPN Chile",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZXNxZWdqel9vVkNHMUVNbmgySm9BTE8zNGxqVjlHM1lHdVA1T2hNNFBQblZ4dlh5Tk1XTkN2ZVJsZ01PZU9Ba2xiNmFnSjZaV0VHTFRMMmhoMnh1QWNEaFZydmNxREtwLUNvSTFKWHR1OWt0SnBYejg4RS1lRTA0TEpmNmRxSTJNRkYzT0M5M1RFRHRtTUZWZG5uU0h4MDE1SVZtSlh5cmI3V2JhRGpfVWVCQkxPbzRXLVZtYnhCelZYNEZmMjRLOV9GT0Nfb2JkbURuTg?oc=5",
+    "fuente": "ESPN Chile",
+    "fecha": "2026-11-28T18:34:58+00:00"
+   },
+   {
+    "title": "Pedro Sánchez se juega su futuro en una elección decisiva que podría marcar un giro hacia la derecha en España - Clarin.com",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOazFPaWJoNzBtYTVQR051cG9MVUR3V091SWYtTkNPcE5rN0FSWWZQWmo0N3RWUWZ6M1dDMzE2TnJ3eWNTRHU3dE1pdnZoajRNUmJORXhZN0tQanN1bjFPWUl5RFk5enlHc0N5Q2huaURQUHpCbkZ4dHY3THcta3hNd2Q4MFVtamlpQVAtVXQ3X29SbGh3UTE2LTdoM0tuTGlmZVRsYW92ci11b1ZBdl9FWWtIZ0lzbzZHZ3JNUUFSWmlKbzg?oc=5",
     "fuente": "Clarin.com",
-    "fecha": "2026-11-28T12:52:45+00:00"
+    "fecha": "2026-11-28T18:19:02+00:00"
+   },
+   {
+    "title": "Vacunación gratuita contra el dengue en Córdoba: uno por uno, los 19 puntos habilitados - Cba24n",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbGxfTXVYRlN0R3Q1NzZYMC1xd3B3TEU0TXhWX3d4QW5BWW5FRjZxdGJQVDQ1RXN5TGlZR1JLaEpCUWNTOG00V3dGdVRLN2lBd3pvdWtzUGYwV201VkRaSEgySFI0VzJLMW9qSHZ0Sm5tU3RQdVZOYVQ0UE9KbF85dWVrZ0lHWmdDVGZ1ZDVNQ2xZSnJldzhNaGN4NWN2STVteGhsdzh0U0JPZVN3SXJqVE1fY29wcTlGcFhwNGJxWjdDakZxV3ZuLXRRS1hiMFc1NHhVZWhWaGpUZWFha3d3OA?oc=5",
+    "fuente": "Cba24n",
+    "fecha": "2026-11-28T18:11:12+00:00"
+   },
+   {
+    "title": "Luis Ventura habló tras ser internado por un pico de presión: \"Me comí una paliza que no era normal para un cuerpo\" - Clarin.com",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdGhWQTZYZkJrc2FJNkh4enh2eU5YUFhZR25sbnF4cFh2MWNHSDJMejU2N1hrTUNKaUpuQ1FNNUVEQVQyU0JUaEJ5UURoUjZZanl0UEs5VXJCWFFCODdzNy1nOU10TU1wbEw0aDJ5YzBoX25idmZwV1l3M0l6TzJBNlZPMmV3SVctN1ctcU02M25peEg5bVI1X2doLXpUQzF2eU50VlcxYXpBZVhXTHYxUUpUMNIBuAFBVV95cUxQa19GbTlkb2lfVVJZeEVDZ0RkLXpkSGYzdlBoZDgxZUN3aG5ZdGFtaG5QejE3RzlpZFpFQ1lreTJUelh2eE1nak1WZmVEdzFRb0ZFVm1XdjFkczZ0NGdlYkMtMGxMcjVjV0liUXI1LUJkZjJqY2RtcW5GbE1vUUhRV3hYSE56Z1g0NUdUMEhVb3d6VTBWWU5CcndXRzU3VFl5dEhuUGg1cm81UEpUN3pnTnoyUS1wb3Z2?oc=5",
+    "fuente": "Clarin.com",
+    "fecha": "2026-11-28T16:30:10+00:00"
+   },
+   {
+    "title": "El Tribunal del Mar rechaza el pedido de Argentina para frenar la explotación petrolera británica en Malvinas - EL PAÍS",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQT1dlR014NU8ta1VtRUZ2dEoxSmdjcklyTTNySWtoWGNZRXZMWHYzY0NkVGowUW9nRmNDWkZVWS0yQlhvMTc2Q25WNGhkMHB4YWFYS0VmX2dHVHZ2Tm5GT19DaXkzNnNSWTgwMzRfbmsyOUxnekpjcHdpUDIzVkJXYmVJZ2IyUXlxbFF6d3otNDlhX1J3V1YyM0hUTVltYUJzWTNvZkM5NWI1Q2dNZGYzTGp1SXVxQm9tQnFRVmxMSkUxUXNwUUc2c2Nvc0RObkIwTmNkalFaZEVEYk95dWhmTDNRQ1g4ejN4d0E?oc=5",
+    "fuente": "EL PAÍS",
+    "fecha": "2026-11-28T16:00:36+00:00"
+   },
+   {
+    "title": "Tini Stoessel hizo topless en las redes: la reacción de Rodrigo De Paul - TN",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcXowZzhPeDFpZ0FQOUxKNmltOXNoYmc2djRNR0ZILVhjYWxsUFNBSTBhVnBBQ2I2c1VEYjkwTi13ZlVrVmlsUkllazdONGl0ZEczbzF5a2FoUU9sZkNLYURFRHZXTHFBalhRcEw2WWdIOE8tSk5BMHppSXd5Sm90Qkd3R1F5ajdqejVKbWdrX3EzVnpWNTRwMkJWaWZkeGhadF9COUFkQUd2bF95YzNqWGRMa9IBxwFBVV95cUxPM0lPb01TUDVHRHFhakpuYU84ZEFRS1NQR3N6dmJzTWhrMy1nWEJiZHRTcGlLVW9zcHg3QnBDb1pFMWhRZ1RNWnFQeE1Sc213akV1TXVOdHFVaW1HOF9pNmM1U0t0LXpEcVRlblNhY2Qxb1h3T1JfVkZrUlpmalJEOUhFMGlaTlZTLW5BcGpXOVp5UnZZS1A4c2VaRFktRHVFUElYemp2UU5yZGM4RHFla2xCMU9aTktlcTYwU2E3Vl9qNjl5eXY0?oc=5",
+    "fuente": "TN",
+    "fecha": "2026-11-28T15:24:23+00:00"
+   },
+   {
+    "title": "El juez analiza los elementos secuestrados en el allanamiento a la segunda mansión atribuida a Pablo Toviggino - Clarin.com",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUlRGOGNxREtCS2tQY1dHQzdFYTBmWWZQYjVyelc1MVp3dExQeUJsYnNWZDdtTVloVFJCbjl4eDEySFZTQ1VhenlVbWJFbHFzVEFjdWlnckh6cmZKeTlqeDNTWnowYkFPWEMzVjJNQ1gtVXN5UU91MmZfbzdSQi05RThhSGJTWkdNd1k5MDdKcUxPQ2xIR0lhT0lWYmsyM0lXeWNsbVduRFhwOUdtTFJZNGUxSk15WHVFdUI0UndNMEJBVmhkcGhBRU5CajZvRHVuSUZwLWl2MnYxNTBrX0FvZnpBVFQzektpX2c?oc=5",
+    "fuente": "Clarin.com",
+    "fecha": "2026-11-28T14:43:46+00:00"
    },
    {
     "title": "Identifican una proteína que conecta el reloj biológico con la inmunidad vegetal - La Nación",
@@ -391,22 +469,10 @@
     "fecha": "2026-11-28T09:56:00+00:00"
    },
    {
-    "title": "Todo lo que debe saber para seguir la jornada electoral del 29N en España - DW.com",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWGV3UTZJOGpXLXVIbi1iVXJlbG5lLTBpVlRxbUdpV2Exa09RUnpxeU5sc3dJSkVUeFQxTXkteFUyVWlvSG1OUzFaN0V6d1ljMjF5eC1RZ0hzR3pzUWw2ZW1GSWNVS2xsdHl5MkZ4WllEaXVlcDRmQ0NvLWVlYXM4a2pXM2F2U2cwMm1oVFNmQ29tcFhvaVHSAZYBQVVfeXFMUDgxSmJJeEtMbHpFcHl3MWdUalFtZ2hmNlhvMzJHVGZzUERULUl3WWUtYTJUX05DeGJMNVBRRG9NdHJOVENZQ2wwZ2xaMlJDNFpBY1NhRjBidm0wMGNYSE1SanZYamRpVi10Zjl0Z1pvVWtpcFpmRXZ5bWt2bHZZTFpiTUViaFNpYkIxdDZQdGhueDZwVXhR?oc=5",
-    "fuente": "DW.com",
-    "fecha": "2026-11-28T08:17:28+00:00"
-   },
-   {
     "title": "La NASA reveló imágenes inéditas de la Tierra tomadas por dos satélites que se dirigen a Marte - La Nación",
     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdGRfQlF6OEhaYnJfT3FxbzNDcTg1Vl8zYkJxMmNOdjVkUEtQc2d5NFRlYUQ0dDRJSWp2OWNSZVp0QUFTVmdjay1xLWlORl9adi1KcjFXUHZwVnFIaUVnNENXWWN0bnY3eGhpY1N1V0VhV0hNQkNBZllGMUxBY1k1NnNnV21VOEx4cEZpdnpwRm8xX2JZaGl0ejlvUkFONGtLWVVyd1kyMVhDV1lGZG1fTjZmUy01SklzSWx5T1J4bUNCNjZKeUxLdjVtQm4zaVUxSGR4MUhfSXROWkNZ?oc=5",
     "fuente": "La Nación",
     "fecha": "2026-11-28T06:56:00+00:00"
-   },
-   {
-    "title": "Las acciones argentinas tuvieron una fuerte recuperación y el riesgo país cayó más de 100 puntos en una semana muy volátil - Infobae",
-    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZHNLS1d1cGFuSGMtaG5KMy12eXpWci1PbFRWVEU1a0dSUnNzUy1aNFVKNUNxeTRMMUY0dE53aThaQ0hUV0tnYmxyaG5UZHVscG5UQ0g0NklseDAzVEFwckVPZWRzOC04UjZadmJLcHNGLUs5MnBBTldYVEpiR29Uc1BBZ1VQSXQzOXFrNlkzU2pGQXYxSzJyS0VvU285WjR4NFcwM0xQeU50VVo2SHRpcmN2SS1xV1hiY2U5MUlfYWtndVpTMW9LaVRpcndPZWZHTUsydlhFMlQzaEhkdnEzR0htNUJIVXNsZlpNYlZGM3ZOaTI3Zm5IcmdSd9IBlgJBVV95cUxOVTl1a0s5T0xQd3UyZTdzVm1UN1NzTzhZLXVTN3JBWU8xdEh1OWlQZHF0QVhDeGtheFREZzVSc3VOOUU4NnUxWW5BbklsSndNQUxaNVhUSFF4TmhyV1ltMGlYOHFjOTA1dmZvUW56VWZFaTY1Rk1IUXNLTmNaR2tDRFlIM3VYVHV4NVBrWlJ6d3Q5ci1PeFJYWlo4MERaMnl3TGJobzlkYWg2cUNEX0x6eDhDeVNCVDA3QWlzYkdLYUtaMmFFM0JVR1pBUFlOWUI4d1Y5cjM3TzhDdjExa256cUNSQ01lRmtnQV9Fd0ZUREZ4dHhET3RsNkNKMkVKNGxpRkNFSXFpdFVsTzJEenJ4MElNekVZZw?oc=5",
-    "fuente": "Infobae",
-    "fecha": "2026-11-28T06:23:00+00:00"
    },
    {
     "title": "Una IA argentina detecta señales tempranas de deterioro cognitivo a través del uso del mouse de la computadora - Infobae",
@@ -421,22 +487,10 @@
     "fecha": "2026-11-28T01:39:07+00:00"
    },
    {
-    "title": "La irónica respuesta del canciller Quirno a Pichetto tras el pedido de interpelación: \"Parece estar nervioso el diputado\" - Clarin.com",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOV1BCTk1lLWxIWlR6dDgzekphckNSOXFfS24ycHpMYjZOdXBOZzg0ZjYyYW9hUzh5aFFtOG55YnJkYWtmZjFLSE9rZ1JOUy13LXd4S2ZzMFhjOVlqQ3RuSnBqN0g5ejU5c0w4Z3pVUnRqQ1VsN1ZpYXNRQk0yeW9GcnBPQUVWWExNNmlLdTJOMGFpc0EtR0JnVWRmQllnMTR0cTJZX3l3RlVCbHRDMGZnRTJUQ2NHbDZvdGdNeUVGNnRRLW9BNFM5djFaNWRYeWJOSWc4SWVn?oc=5",
-    "fuente": "Clarin.com",
-    "fecha": "2026-11-27T23:38:01+00:00"
-   },
-   {
-    "title": "Lemoine dijo que el Gobierno aceptó la ley de ludopatía para conseguir apoyo al Presupuesto y la reforma del BCRA - Página|12",
-    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOclpjcHRjZm9WMk9rWjVLem5majRtQm4tcTJYVWZVSFVBTW9fOFVZd3U3b283TGZpcDhPa3Q3eXNKRW8tamFyTXdDMDBGbHhxU2F6OG95cHZncGVEQXVESFR4blNyOW9HekExLWlKRjdjX3JaVjlFN2h1WTloN2pET1dKaEJERzB2ODdJTzFRNHI1bTRuMXNBTXZrSWExSGhqTnJrV2FQRHk2MmJNWmxVZ1dyNDFhSXBXVVFVWlpJTk5TcWRGUWpYSHVRQ2NXVllqUlRuWXB6VUhoS0ROWHQ4WDlIb2NfN0hY?oc=5",
-    "fuente": "Página|12",
-    "fecha": "2026-11-27T22:02:12+00:00"
-   },
-   {
-    "title": "No afloja la demanda de dólares: en octubre 1.700.000 personas compraron U$S 3.500 millones - Clarin.com",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWW9JT1lSNThlWlo0NUFXTlBoem5VUHMxb2FscU5FSzhMWWNuaGduX1FVNEhGQUdpUTBmZWM3SXVxR0VvbHNvTzh2WGRBNWMzN2hQY1dBdzdKVTd2RWZVbjEzc1JuamNrT2tBNzRfc0FybkdCc0xsOGNyUkFYYW9HZnlUekdZRzZMNm1ZcEdoMUllUHZFU3Rlc1UtLWVPb0l5YmM5U3pYR2JyVmNiY1JOWnZKeUdoR0dBUlZudzNqZm8wdw?oc=5",
-    "fuente": "Clarin.com",
-    "fecha": "2026-11-27T21:01:42+00:00"
+    "title": "En octubre la compra de dólar ahorro trepó hasta los USD 3.500 millones y se acelera la fuga - La Política Online",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNd2VNdEdsTXkxaGg2bzJzMlJ0NUlQVFFzVDU0d1N5b280QkVWSUpGV3hSN3Yxdm04QUpFalAwZkI1QXpaOFVwNGROTk1aQjFTNnk2S255c2hsU0NyQi1TcVp5bkctaFQwMmd5RHpkSmF4NERjc3l1Z1BfWHBRa085aks1SkpEX0lzWl9NZllQcWV2ZGpIWU9FWkIydHdxWG9kOXFKRGo1VWk1VTVfVDh2MlJoTkJfZ0thUmtLZ3BlZGVBSERscE9pWTNvN0xYazhETlJsag?oc=5",
+    "fuente": "La Política Online",
+    "fecha": "2026-11-27T21:44:45+00:00"
    },
    {
     "title": "Dengue: se confirmó que el vector está presente en dieciocho barrios de la ciudad de Santa Fe - El Litoral",
@@ -445,52 +499,10 @@
     "fecha": "2026-11-27T20:46:51+00:00"
    },
    {
-    "title": "Preocupa en el Gobierno la suba de fondos para las universidades en el Presupuesto y apuestan a alguna señal de la Justicia - Clarin.com",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQN3NnVVVXdW1jenpEZUpYNkxmVUpxNF9wYmtNYVAyUGxZZWUtb3pSRFNxaWhZemR6VXJtVWxLMGJwWXdOaHVfYXZRbnJSOWRyeDZXa2drNUtlVUJYS0VWV0lPNWhGVnpzd0VQX0JNSndCeVpFS0E0eFpzWDlnMG55V1pvSzNJVG80dnNvdUt1V3BTMEhfanExTDBBSEN6clcxWGRjSWhVeE5zZ3dPV2JOdjVrQy1WdDZSbnE5TW9SWDBPNE96ckQ0TE52Z1UwcXFpMXc?oc=5",
-    "fuente": "Clarin.com",
-    "fecha": "2026-11-27T18:49:09+00:00"
-   },
-   {
-    "title": "La Justicia entregó al gobernador Vidal la administración de dos estancias de Lázaro Báez en Santa Cruz - Infobae",
-    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVGREaEhObml4MW5VV1N2WklfeUp0QTcwd2ZkWVY1QmpHb1FmekNHQlZFQ1c0WkpLams2NWI4cHpDVDRlelZJLTZ1U3FsczJoMW1JcC1HbGN5MXlxOXlQVXJiOXBjLUg3UzhNVFUyUXl4Y1M4OGRYTUt0Y2xKUGhUbFJUZUNGQ0lsb0JRbnZuVUlyUUN5R04xcmkwYnNpNWQteldFRGktUHVoczZRbFJCTmhNR091RGFXdE1VQ0o1SUNqZFBCcmd2UEUyZ2swNHZ6N2xDVTdJY2d3aFZJa1BLemZCbjXSAf8BQVVfeXFMUGUteHhYR3Jnc3BOSFRwZy04bXBsWlJDdmNQYWVMM3BNOGdLRm5LMDhScnRFc05XVUdkT3E2dTV5VnZOcG93Z1NRU2ZHNm5hY0ZwNGRJN3FKLUx5dFBnMVdPUFl0WFVNZG5SRGVKOWp5b1N1NjFIRGs0cHFKbndxU2tpY1FGVVBaSEVOUGhndm5yVXZvN1JadTNnaWZpOThxcUZEZjhTcjFzVGR5LXFxN2xZbUNZbHRFSjc3b1o4OTBiakZzcnVqRDNKTWtEWHJZVy1vZndCWVZyUGR1VFhpc1BSamZhbnpCSW1wbXhuS2tVVWJ2XzFnVEVuV09XVWlr?oc=5",
-    "fuente": "Infobae",
-    "fecha": "2026-11-27T17:56:00+00:00"
-   },
-   {
-    "title": "La Justicia ordenó medidas para determinar cómo se manejaron las reservas de oro del Banco Central - Ambito",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaTFCY3l6WG82Y3RLV0cwMy1fT1lxdDlTQ3U5QzAyd3VvYjBRRGx4Y1Z5UTduU19pUDN2UHNCOS1IRks2RHF6bGRFQUtmWjlXZDA2WWlyOVRjdHZLTUtkaWdfQklVWFpleHlkN1paenNEQjI2eGt3d0llNTMyeldKOW83RE1jUjR0XzI0VXQ5Mzl1X1VWeHV1U1l1LWJzOHVoVC0tRk9YbGpESXhvYnFJUF9lTDF3OXdTV3o4c3FLWFVCWkExMUl5U1d5VdIB0AFBVV95cUxPOFJUTTVWNXhzaTV5dTZyNC12d0wwRm9SdS1teVZxRHNCdGJfSFZNLUNrTGhpeHVtM1NwT3hseXhRLWtCdjYxVnZmY1M0Zkl4LXlrQzNUM0haeDhOLUtHQmRjZVhYVnFZczFTempZbVJzdTBJYVcyaWo3b1pJYmVObThwcmVKMU5GTElQX3RMVDZlb25XX0V0aUVVSjBrcDFzaVhERDkyRmQ0RDVvUjdPNHlDNmowbVZfRmRkR2dPZWhBSTZQVW1OTnU1dFBsZGQ3?oc=5",
-    "fuente": "Ambito",
-    "fecha": "2026-11-27T16:33:00+00:00"
-   },
-   {
-    "title": "Maia Reficco armó un look coquette muy sexy para cantar con María Becerra: minivestido con moño y bucaneras - TN",
-    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQXNtTlJ1azB1a1NqTFIzU3MyMHg3WXN5eWZZNTRsZFhVOFFQV29QQmRKakIzeWdiNWhob3NLMmJJajdxVmlwN3ZqRUVSZVVZbWlCZERWa1d5MDZqZ3BTY3JSUkt4R1kxSHB3LV9RNzc3Y3ZvSnBEUHFpOFAwNWo1WWlBY2ttYXNqNVhEdzdnNXpyU3NNektfajZuTHByc0F3RWRiTTRNT3lOUV85cWNra1MzSktJZEFHSTBualBiUGNZXzNuRXNTNzB0cFVPa3hIVXZvRmhlMjRERWR5cXJfam9FOEs0dXNwTWp0QdIBgAJBVV95cUxQUmR3bUJJN3d1SWtWNlBKcHRZUkk1cEVNWFBYd0dHakdXQzZmUlMyN2VueG80VkZhd0tWUzg1R2JkYWVqbll0QlNrS3lrZWlpQzY5WGE5T1NRY3ZMTV9zbHZlakdoeVlnclduM1AtcThUWkJmNlczNUxDa0pjQ2lnWGZrbHR2bWg2WGx3bGJ3LVplWi02RVYtZnJnZkRhczkxNWw1X1l6T2xIOVJJOW9hSTRRYU9ZaXZTUUxoLWxBRVhLanF1NnlsU1JzM3FNbWlVMGl6Z241anVZR0RRZHNkV3V6RG04azMzeHdPTXBBMVFva1NjV1pVNkZHUXM0YUZl?oc=5",
-    "fuente": "TN",
-    "fecha": "2026-11-27T16:18:22+00:00"
-   },
-   {
-    "title": "Deuda en las familias: hay cada vez más entidades que dan crédito \"a sola firma\" y el BCRA salió a poner reglas más duras - Clarin.com",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbHFmNnZOTGFra3BuVEF2bVd5cDRjMW5lZUE2V1hJQUhwaEhkaGJFeXk1NGh5c2thSGs0N2pzLTNlcHFrSS1YNnBpVjgzWVZQc2lGNlFPTlNQM0RzVDFDZU5SUnBoTkxPeW53Z2REdmVSU2R3RHc3WU9laFRlZVNsWU9mUTZSSXRLYWNlTmZacVo0bGk2SDVEc05JNUJqODhNSUdzRW5BSHYzVXRLRmF3VFN0cjFuS1pxMDFRcnVyOG81Mm9qZjJ2dU5tMA?oc=5",
-    "fuente": "Clarin.com",
-    "fecha": "2026-11-27T16:05:01+00:00"
-   },
-   {
-    "title": "Día Mundial de Respuesta al VIH, Tres Arroyos se suma a la propuesta de concientización - LU24 – Radio Tres Arroyos",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRWJzRkV2TWxTQ1ZBMDA4MzJRN1ViQ0xfMVRCTnhZbFE4ZjFPTG1FZFZvSWJYUG9NWU00VlJ4VERkbTE0VTBQZnN2RHMwejZKNWx2X25ZLWdIODgyTjJJYzdjOFlPbWdtejNMd0ZIUGczUjdwVGQwenF2Ynd4THc5dUYya0tWZzR5Vi0tM1VabE1sYmhWVzdUdkdMempvaEI0YVpub0J6Yzk0YS1lQmpWN3RB?oc=5",
-    "fuente": "LU24 – Radio Tres Arroyos",
-    "fecha": "2026-11-27T15:40:55+00:00"
-   },
-   {
-    "title": "Cinco artistas locales para escuchar en el Primavera Sound Buenos Aires - Página|12",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWVJZT1I0d2hEQnA4ZUZ1NXVEdjRVWTB3LUxEc19ReXV3S1ZYQWJmZVV3em5UZnN1dDZkbTJGWkhiZGZka3hUbEFsVldSeVZyNlJjX1RNcXJWRVVJNi1OWWdQcEdQaTU0ZmJaWHBUU1gwLVZDMlF2akhKNXB6S09YekdZNXNkdXdaSmNJMVRfczdPcFd2eEplRGNYeFdhVDgwRGIzUHU2ZnF6TVQyOVlhOQ?oc=5",
-    "fuente": "Página|12",
-    "fecha": "2026-11-27T12:11:00+00:00"
-   },
-   {
-    "title": "Salud actualiza los requisitos para la dirección técnica de establecimientos de productos biomédicos - Argentina.gob.ar",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYVk0SmZZSXcxWHNKaTA2RWM5cGRyQnMyV2QtaEJ1VktTdktMTDVUYjBCcGtkRExPNFhoVTFVLUhnRmRNc2ExQWNucnVwZ1ZzZGcxdFlNYS1nSENDYWxqR1JvczFFeENFRGducXkyblB1dDhoOE81QUJCUmxTS29PYTlHYnZDQ3NiZUUtRlV2MElkTFpDVDk1aGQ1akZjdkw2N0szMFBUSm5fSlEyaTFQOGJLbGFwelBYYS1jejE1a0FXbmFNV2c?oc=5",
-    "fuente": "Argentina.gob.ar",
-    "fecha": "2026-11-27T11:20:56+00:00"
+    "title": "Qué pasará con los sponsors en el fútbol tras la aprobación de la Ley de Prevención de la Ludopatía - Lmneuquen.com",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORV9QUlNQLXBzaC1hdl9UWjRuQ0wwck5CYkdISFJ4cFNxamhVVW5xTVFwM1BkWmFUS2tNc1BtaXNIVjhNVk5wN0trdWVYRUt4M0tYbDVjZGNRekZoallrb3dNdThoNGlsZzhfemF0cVJ6NjJyQ0pBREJnQjB5UGVnZXZldjVZNEpWenZtWGdXRVg4UkdwTThMVFRBOHlGaEpfNHFJckMzM0M1VG9feEtqaXJtMEI4VlpDXy1BNUtyVdIBxAFBVV95cUxNNVc5NzdHU0owaFE5R2FLXzJJUmNzVkRVS0k0MGQwaTM3a2pJS08wemlwUU9EWlVZcXhSYlE3UGwxdUo0bngzaFZjQ25ZbjlncjhQb0lCemJDVmxQQjJTOHY0TzBFWTIwM2JNSlRLOVVydWhLWnVfVjEwdVdEVDJfazBuZDBuNnhmMWEwSWYxWmVBakk4aWdOdFA4c3IwaU9WZFJiZkZodlFIZGpELU9wTG1pbUhrOU9TcTV0WXFCYmdUTDRY?oc=5",
+    "fuente": "Lmneuquen.com",
+    "fecha": "2026-11-27T18:47:23+00:00"
    }
   ]
  }
