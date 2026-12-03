@@ -840,23 +840,41 @@ const PLAY='<path d="M8 5v14l11-7z"/>', PAUSA='<path d="M6 5h4v14H6zM14 5h4v14h-
 audio.volume=0.9;
 document.getElementById("vol").oninput=e=>audio.volume=e.target.value;
 function ui(sonando,msg){ player.classList.toggle("sonando",sonando); ico.innerHTML=sonando?PAUSA:PLAY; pp.setAttribute("aria-label",sonando?"Pausar":"Reproducir"); estado.textContent=msg; }
-let conectando=false;
+let conectando=false, quiereSonar=false, reintentos=0, timerRe=null, timerTrabado=null;
 function conectar(i){
-  if(i>=STREAM_URLS.length){ conectando=false; audio.removeAttribute("src"); ui(false,"La radio no está transmitiendo online en este momento. Probá de nuevo en un rato o sintonizá 103.5 FM."); return; }
+  if(!quiereSonar){ conectando=false; return; }
+  if(i>=STREAM_URLS.length){ conectando=false;
+    if(reintentos===0){ quiereSonar=false; audio.removeAttribute("src"); ui(false,"La radio no está transmitiendo online en este momento. Probá de nuevo en un rato o sintonizá 103.5 FM."); }
+    else reconectar();
+    return; }
   const u=STREAM_URLS[i];
   audio.src=u+(u.includes("?")?"&":"?")+"t="+Date.now();
-  audio.play().then(()=>{conectando=false; ui(true,"En vivo · "+(alAire()||RELLENO).nombre);})
-             .catch(()=>conectar(i+1));
+  audio.play().then(()=>{conectando=false; reintentos=0; ui(true,"En vivo · "+(alAire()||RELLENO).nombre);})
+             .catch(err=>{ if(err&&err.name==="NotAllowedError"){ conectando=false; quiereSonar=false; ui(false,"Tocá play para escuchar en vivo"); return; } conectar(i+1); });
+}
+// Si la señal se corta, vuelve a conectar sola (cada vez espera un poco más, hasta 15 segundos)
+function reconectar(){
+  if(!quiereSonar) return;
+  clearTimeout(timerRe); clearTimeout(timerTrabado);
+  reintentos++; conectando=true;
+  ui(false,"Se cortó la señal, reconectando…");
+  const espera=Math.min(2000*Math.pow(1.6,reintentos-1),15000);
+  timerRe=setTimeout(()=>conectar(0),espera);
 }
 function alternar(){
   if(!STREAM_URLS.length){ ui(false,"La transmisión online estará disponible muy pronto. Mientras, sintonizá 103.5 FM."); return; }
-  if(!audio.paused){ audio.pause(); audio.removeAttribute("src"); audio.load(); ui(false,"En pausa"); return; }
+  if(quiereSonar){ quiereSonar=false; conectando=false; reintentos=0; clearTimeout(timerRe); clearTimeout(timerTrabado); audio.pause(); audio.removeAttribute("src"); audio.load(); ui(false,"En pausa"); return; }
   if(conectando) return;
-  conectando=true; ui(false,"Conectando…"); conectar(0);
+  quiereSonar=true; reintentos=0; conectando=true; ui(false,"Conectando…"); conectar(0);
 }
 pp.onclick=alternar;
-document.querySelectorAll("[data-play]").forEach(b=>b.addEventListener("click",e=>{e.preventDefault(); if(audio.paused) alternar();}));
-audio.addEventListener("error",()=>{ if(!conectando && audio.getAttribute("src")) ui(false,"Se cortó la transmisión. Tocá play para reconectar."); });
+document.querySelectorAll("[data-play]").forEach(b=>b.addEventListener("click",e=>{e.preventDefault(); if(!quiereSonar) alternar();}));
+audio.addEventListener("error",()=>{ if(quiereSonar && !conectando && audio.getAttribute("src")) reconectar(); });
+audio.addEventListener("ended",()=>{ if(quiereSonar) reconectar(); });
+// Si se queda "cargando" más de 10 segundos, también reconecta
+audio.addEventListener("waiting",()=>{ if(!quiereSonar||conectando) return; clearTimeout(timerTrabado); timerTrabado=setTimeout(()=>{ if(quiereSonar&&!conectando) reconectar(); },10000); });
+audio.addEventListener("playing",()=>{ clearTimeout(timerTrabado); if(quiereSonar){ reintentos=0; conectando=false; ui(true,"En vivo · "+(alAire()||RELLENO).nombre); } });
+addEventListener("online",()=>{ if(quiereSonar){ reintentos=0; reconectar(); } });
 </script>
 
 </body>
