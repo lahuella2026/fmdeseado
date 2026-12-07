@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T21:51:10.721773+00:00",
+ "actualizado": "2026-12-07T03:26:52.983151+00:00",
  "fuentes": {
   "Puerto Deseado": [
    {
@@ -7,6 +7,12 @@
     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRnZIU3lJVjVKY0VkalIxRl9TSjFTRUduYUhKc3RKNnNFb1VONlY2YkNVQl9PN3VUdUx1ZXlrZ3NwcDUxR0dwekZiTDZoTGFzWFlUZnQ0S1BPeUdScXkxTm1GOUJoZUtuNEY0OGl6Mk1ZMEY3OFdaVzFUWFlmcFZjRG40TGxIeEFKNGRQOTNsZk1jc0Y1aHhlR19qODBFcHRhRzBFTWVmVXFDd2l0T1dIRjdlV0o4TDdicHFuekRPNGMwUQ?oc=5",
     "fuente": "Winfo Santa Cruz",
     "fecha": "2026-12-06T13:41:50+00:00"
+   },
+   {
+    "title": "Se profundiza la interna sindical en las pesqueras de Santa Cruz: SITFAL busca sumar afiliados y el STIA denuncia irregularidades - DeGremiales.com",
+    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPUlBUYU4xXzA3U04zOUJwSGFuekF3THVfQ2JKcXBWZXNBM2dLMFVmNUpBUGg5bHB6WTB0TURnQk1tWjh1cW92VWtZRWZ1enlVam5xOFpZMXpfSDllU0k3UERpMERISzMxUDVaUnpMNV92N1R3anF4a2FjcTBtYXRPTGVOZFFZdkFQTzVqbXdDejQ4cEdYS2FIZ3hMTG5YT25jSkNnZFRzZXFkWDI2YXRHblV0aWFvZ2FJOHljckJqalN4U2xpb0V0UXBnQl84MHFLM2hjUU9ZQkZ0bmhUbkFtWkQxZzRfOFJqS0NNWVlqXzNmd2s?oc=5",
+    "fuente": "DeGremiales.com",
+    "fecha": "2026-12-06T10:16:44+00:00"
    },
    {
     "title": "Dos dotaciones de bomberos combatieron el incendio en una casa - Tiempo Sur",
@@ -57,10 +63,22 @@
     "fecha": "2026-12-04T20:49:54+00:00"
    },
    {
+    "title": "El CFP prorrogó pagos hasta enero de 2027 y asignó merluza común - Data Portuaria",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS2RVOVBzRTlzbVZSVW83a29Cc3lUMVdpeUpwWlhHQlVlVUVFT2NHS3pxSE9zQmliWk1wZHVLdzhYMWN0TzhhSm5mZjVxQTFoZTFtVy1mdDZEV0lvdlpCQlJTcmdub0RtOXFfUzMzYVJ5aE9CMklkcVBuUjVlcE9OUmtJNl91ekNnc2hVWEF0MTdEQlVtMG5XbXpnZ2NHUWQzNmNxVlpNWmZpdEZCMTVGRWZLbGg?oc=5",
+    "fuente": "Data Portuaria",
+    "fecha": "2026-12-04T20:26:26+00:00"
+   },
+   {
     "title": "La EPE incorporó 32 vehículos para el mantenimiento eléctrico en Santa Fe - Data Portuaria",
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORVFTaVNKLUZROGVwMmdPZ25KOUNxUkhNSWduOUp0YkRlQWNKSGQ0VWZmeTVaU2E0d09KQUFTYTBsd3U2dlZhSkN1Mkhlc0xMZ2VvZ252YjdHU3l0QUo4cHVZcTlUQnJVODdMWVoycTFtMi1PSlE1VzJvaEY1V1JHckJWUUJPZG9TYzVkUFVuQVpUUGo3ckNtRTlic0dibHRlZDU0QXowcjkyNElwcGpiZWZ3WWNGQWtHTk8yQVM0UFhuUU01TGRCTWpLOA?oc=5",
     "fuente": "Data Portuaria",
     "fecha": "2026-12-04T19:58:59+00:00"
+   },
+   {
+    "title": "PTP Group recibió 20.000 toneladas de carbonato de sodio de China - Data Portuaria",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPY2hsbDBDWHFnbURGdjJQSUxnTDR3MjBrRWlQN01SeDVfWTVUNUFnRjkzY051aEc3U0tLSHltMGdpc2ZuSWhrTmVLYzhnUHlDcnowNG9qTlVKRUY0REFuTHRQRUg0aGRFdl9VMlA5YjF0Q1ZYNjk4VGxoU2JyMzJJWjVsZnNNNUJfTWlld2sxbl90WEdsdVRLbVAteFFvSzlBMVh4OHV1VjhJLWlZZmFTdFJB?oc=5",
+    "fuente": "Data Portuaria",
+    "fecha": "2026-12-04T19:43:58+00:00"
    },
    {
     "title": "Vidal impulsa más logística portuaria y nuevas inversiones minera - Tiempo Sur",
@@ -97,401 +115,9 @@
     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOcmRsU3dxTExTcUpEUGZGemd5UFpUaEVFaHpvdi1UMksxbk8wZjMtVFI1eDl2ZzZRSHQzaVc3RUM1OVBjRTU4OFRUWjhvTTN0REVpQmtyT0plS1hZM3hoMGNuRzZzcDJpZ2w1Nm1pbmktazVlYUVSZ0NCNHZMcWJGRENwVlIyanJ1UWVhMXYzOWVJcUVXWmVYQ3ZNakd1ZnBPZkt6dVZNdEJQOUFtc3dLNjF5X2VmaGxld1lmZERpSWJWa1ppbzZWcnhVNXpoWUVhQ2NnZzhBblpYZVRDd3c4SHl4OVIzMTI0NC1wQ2hQbHE1bTA?oc=5",
     "fuente": "Diario Nuevo Día",
     "fecha": "2026-12-04T10:57:11+00:00"
-   },
-   {
-    "title": "Santa Cruz acelera el pago del fondo anticrisis para 340 trabajadores portuarios - La Vanguardia Noticias - Caleta Olivia",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbVF6LU0tOXluNndxLXpDMnhwSGhEUk5oY1RGaF9XbEZlaVdpXzhLSEZJbWxuWTFUaHZxVXZPcWNsVndRdFh1UExsMlB3RUhmUWpTQVNTUWJPNjRtOHctTjEtQ3Q1b2Fsc3hPUmNmR0J6a09QZGdkeXF4cnR0b2xNRHVQUnVBLUR5Mk9PSnJfOHM5MUVZaENFZllxb3NfOTA0MzRYeF9KSGp0ZmU3eUFWUHc3c3VHMmF0Q25KVFp0TXA2SlNLZ09kaWlJQmY?oc=5",
-    "fuente": "La Vanguardia Noticias - Caleta Olivia",
-    "fecha": "2026-12-04T02:03:16+00:00"
-   },
-   {
-    "title": "Ormeño: \"Hay muchas cosas que faltan promocionar en nuestra localidad\" - Tiempo Sur",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTlhMMTAxM2xQZms5bzctU19FVTNlaVBFZkRadDVvYmtzaThuaDZSNXNJcGM0cUR1ZzV2VS1kQ3NaamZTeDJzNWdyZzJOTWVHZUdiSnU5NEF0TDlob2VNVG94Q2dUUV9wbGl2RnY0TmtCajA4elhsRFFCRlFPcEE3eWJ2d19oSWJZVHhtNkJkdFlUd1VabVhhT1FXdS1Dal9QWURYR21CT1FIc1ZDYzZtWElsR2o?oc=5",
-    "fuente": "Tiempo Sur",
-    "fecha": "2026-12-04T00:20:00+00:00"
-   },
-   {
-    "title": "La reforma del cabotaje obtuvo dictamen en Diputados con 65 firmas - Data Portuaria",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTXNhelgtcjk2LVk0cWxzOGZibWF0NnA2RUd1VEhXeEZPYTVWTVppUURTYlJkeG82aTZoeWxLSDNrdEZiU3VJTTVRc3FuTVBTeU56dFgzY2hpOE9CT2lnakN1RDF1ZTI4LVNtbWN0bGhneVZnTXdMZFNrYWNPTVpJNmxxdGI3d1dhY0YwQ2hIa0hpUFkyRHJUVUFtb05RYmw2TFRoMjZocW9kSUN5SGtSUkI1OA?oc=5",
-    "fuente": "Data Portuaria",
-    "fecha": "2026-12-03T23:39:33+00:00"
-   },
-   {
-    "title": "Fondo anticrisis: 340 trabajadores portuarios de Santa Cruz esperan cobrar la asistencia la próxima semana - Diario Nuevo Día",
-    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNU3VCZXNuMTgyeVpTRzFSalVyMTlVQXVtY2EtRmtxSjEwRl9PakMxbThzR2lINElyNk9jbExuNkRYaXRnZ3MxcU9XSXNldzluTkg0ZWVaSDRuWDFydGgtWUJTYlMzUm9FbGF0TFVMdTdSWFAtNXUtbUZxWjg4cHJycldjam5EclVhRUlOU19oSjF6TFhCaVRVOTExalNlVVZsRVVVWXNrSjhzZ1h2SGVWTGZ0SkJhenhYLTRlWV8xVklldHVadnVVZmphQTVCZkdVdFM5OVpBSzRERzhDenRmSThOSjZ4cllFekE?oc=5",
-    "fuente": "Diario Nuevo Día",
-    "fecha": "2026-12-03T22:33:01+00:00"
-   },
-   {
-    "title": "El Consorcio de Mar del Plata busca captar cargas regionales para exportación - Data Portuaria",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQTNDdDJRUGxhal92Yl9lY24tdVVUeU5UV0k2ZDVBU0RZZ09QcGplcEpxVV9HdUZPWW1NOVpDTmg5Zkd0U29pamVqckIzUXRUNEsyVHlzN0p6NjRmQVpEN29RS3B1T3RPbGhmNGktcDl1cV96eWFxRnJLUGhuY3YyVy1ZcGt3Q2gtblJlemlVcjR2WW12RmtjQi1UeVBlemktbjhxZlNQVDVYUktRS1dYVmFCZmQ1OUMwbmRId0JFcU1QZw?oc=5",
-    "fuente": "Data Portuaria",
-    "fecha": "2026-12-03T22:27:35+00:00"
    }
   ],
-  "Santa Cruz": [
-   {
-    "title": "Puerto Santa Cruz se prepara para una nueva jornada de Viva Barrio - noticias.santacruz.gob.ar",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV3hmclhFaFJ2cEF0UVF3NTRNLVktcXZlQXhhTnJCYmU1Z180MUtxZjYta3lMTmlXbXJ6cXRhdDBIWnBPT19UWWRIYXVHOVhuWGQ5NzZwdjBIWkVFeWV2VUN1VlNCMUJFOV83S2UxM3llejk2bGkxek55a0E2aWlGd1BqMkNQNGdFdlNnajlsMExUbmVoVHM5am5FRjVEaGlOSmpNc0NXdHJOZzM2UG5ib0dHY20tSnF2aFdtN3NHSTU?oc=5",
-    "fuente": "noticias.santacruz.gob.ar",
-    "fecha": "2026-12-06T21:31:09+00:00"
-   },
-   {
-    "title": "Tiene 52.000 hectáreas: qué planea hacer Santa Cruz con una de las estancias más lujosas de Lázaro Báez - Diario Nuevo Día",
-    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbDJmMjFhM0FoQVVJYkYxVUF6NDNjbm8xY1RhNEtiUm1FQi1jNU81eWhWRHBmdVlVS1Zhek1ZRGk1UzJzaV8wblBPTkw3VE1fcTUzc1h2X0pNNzByc0NXVFhCeGhtUHY2ZUNmRjBXU213bnZBZUJrQkRnQklaTDRLQllwbUVlRk9naHJmNmplVHc1U1MtYXpITlJLYXRRLVItZWhSZzVSdXd2ejZ1UHJqZE91anlPQ3Q1UE9HVGE2cGxZb1BRYTk0a0Jra24yTEZCcHdkQ0JHT0E3ajE2SGJTWHFqQ2cxR0k?oc=5",
-    "fuente": "Diario Nuevo Día",
-    "fecha": "2026-12-06T21:21:59+00:00"
-   },
-   {
-    "title": "Recuperación petrolera en Santa Cruz: aumentó la producción y frenó el declino a partir de las políticas del gobernador Claudio Vidal - C5N",
-    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZEpvM2hiZHhJTC00WnE3VEIwQzBUalNaUkx6LTRQY2kwbnY3TEFNVm1LWEt5d1JvUDBsbzJCeC1OSEJ2OE5ZTnVhMmlLa0lKOXg2dXAtRFpISzg3aWtWaXRvUURYVGxQVDh4UVE0Z0N6TDhqTlQwYXJZRTFyOXNnTGFHYW0xV2d1QjY3YTV6SzNtT1JWbGlabk9LRWdmWTZxMGF2cHRJWklCdXBOeUI2TUxYMVJaTlV0bUNWMzNhREhHTThsVVNjZXE1dWEzcTNaM1RuaW51eTFSTl95cURVY2RaR2h1YW45ZzJMTl9SUldPLWPSAfgBQVVfeXFMTlo4Umx1a2RtZ1YydWh2Ti1uczdTN245U25pV3EwTklLcklSSjJYTnVlc3BCdWRtalVUbVpoQ1pPZGM4Sk9yQ1padUdWREE1cHh2NDZTOGtCM29ZQk1uS0FFYjFRT0xPbmdfaVFfM2VDX0loS0VLRV9MQl9NQlRfTHZiZEVDZ1lJTjV4YVEwd1dPSUJXalVmTloyakNocm5wek11eW1YWmZyb21QVjhLQWhBVjZiTzJ6NzBBcktQWHAxeGFKS1hFcF9QVlNub3N5Slo5NUkwUXlvZllXcXA0dm95WDNHeGJLQmxLWDZIWUdqME9DOWZnU3k?oc=5",
-    "fuente": "C5N",
-    "fecha": "2026-12-06T19:31:00+00:00"
-   },
-   {
-    "title": "Santa Cruz podrá emitir títulos públicos por hasta 350 mil millones de pesos - Minuto Neuquén",
-    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbW0xNkV1aU9xUmtNOThPWTBiMzV5WUhhRFc2VjVpNzB0eDQtSklRcF81bFJpRlB3YmZWdDBzaTU3LXFZaTZqUmdVbThyY19lam1Wb1hoZXFmanFyNXdfUi0wYVh2SDBYdnVmYVVzYmdWNXBycWxWVmVYV0F5VUlzTVBMRWRjUmlkcnVxVGpvaTZDWHRRZ2JVQkJVRXI3UFNFRHZhd0EySnFvQ2xleWdBdnBtYXYwMmJudk9VYXIyM2pmSkR0eWlXWEN3UzRtMUxiVVQ2X2VPdmZWOW1iSzZWOFlUVkI?oc=5",
-    "fuente": "Minuto Neuquén",
-    "fecha": "2026-12-06T19:06:00+00:00"
-   },
-   {
-    "title": "Claudio Vidal impulsa la recuperación petrolera en Santa Cruz: producción estable - MinutoUno",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSGNkaGZxMkJTUUNIUnBGTlpqTUFTdlJ2ankzT1M4Q1doNUN1ZkdfQUx4aVZ6cHZfdS0yWTZQNzI3YU9OUWZfQ2ZHYW9tVEsxSURuMEJLVktORE1sX2J3alV2TU55UmFDYUtXcTFTZFRqRndRSmdtNVppTEcyQUU3SEFmMEoxSnp2WDFKejBnYkRvTUQwMEQtZGpqdDhFRGlRbDE5VmVhS2pITkRlNFI1eksyV3VEV2Y1TTFUUHdB0gG-AUFVX3lxTE9IY2RoZnEyQlNRQ0hScEZOWmpNQVN2UnZqeTNPUzhDV2g1Q3VmR19BTHhpVnpwdl91LTJZNlA3MjdhT05RZl9DZkdhb21USzFJRG4wQktWS05ETWxfYndqVXZNTnlSYUNhS1dxMVNkVGpGd1FKZ201WmlMRzJBRTdIQWYwSjFKenZYMUp6MGdiRG9NRDAwRC1kamp0OEVEaVFsMTlWZWFLakhORGU0UjV6SzJXdURXZjVNMVRQd0E?oc=5",
-    "fuente": "MinutoUno",
-    "fecha": "2026-12-06T18:54:00+00:00"
-   },
-   {
-    "title": "Recuperación petrolera: Santa Cruz aumentó su producción - Tiempo Sur",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTzdYTlBkaGdKTUZnOENWeUJfTXItWWhmZWM0TkF0V2tnN0xLMUh5OUVnaW9NemJSY0JuUmJGNXpWN0dZUFR5RXI0RjVscGRzZnY1SHpoVlBidTZDMm9YRmcybWpfeVZyMTN1VnJNZjdTNmVtVUtjNlpuSnRqRmhSUmtfd0k3UHF3ZFZqb3hwRFFIMGtVYnRtOA?oc=5",
-    "fuente": "Tiempo Sur",
-    "fecha": "2026-12-06T18:52:00+00:00"
-   },
-   {
-    "title": "Intensifican en Santa Cruz la búsqueda de una turista bonaerense desaparecida en El Calafate - Flipr.news",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWkZMekZhalNMN1B1Y3haRHdZUEhQbjBkMThQWW96bmRmWDRYYzVLb3VCMGFOLWR6VkRLR3BWOGRfVkpoNTgwYnluaWJDQVlrNUVpa0EtUUJGb2g4LU1KT2xxeXhaRzJ2Y3g4VE0yVHN5NjF6TGN1bUxVMWN2c2VhbXBOS2wycExyWERZb3lYZ1ZmbW5QbVhSZG5UVF8zTUZGQWJsdTdNZ3p6bG0zbktHN09ZMkdLNjFUQzFSN1kxOEdQV3JBSVhlMDc0cWFPZkhRYk9oMmFIeFJrZk5jdnM0dVViRQ?oc=5",
-    "fuente": "Flipr.news",
-    "fecha": "2026-12-06T18:26:46+00:00"
-   },
-   {
-    "title": "Desesperada búsqueda en El Calafate: suman un helicóptero por turista - » Cholila Online",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWDAwUkhZTTJjdVhkclpINnRCblNnUzVIdmVKQUszWEd2WVpZWnBFdFd2MVR1RjFIU2NDUENDYm81Vk5zekFjazVteDY2TGRmTU9YVDhsWDZSNTBjN0dIVlhlODFFaWlnc3dUOUd0dHdoZmtwdW5uUjFndWY4U1FWak9LM3o5aEl4Tll4eC03T1dGZlNqY2c?oc=5",
-    "fuente": "» Cholila Online",
-    "fecha": "2026-12-06T18:19:19+00:00"
-   },
-   {
-    "title": "Buscan en el cerro Calafate a una turista desaparecida hace seis días - OPI Santa Cruz",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc19wM1BxVVVHbFZQVmRHQjlrZjg0S213RFlmczdwZVlMSUtpUFg5ZW1yeTFuZU40bzFhNGhIenMwYVR6aVdaX3E4bFJXWmoxekdfZVBhVENMb3NPNVluYXoxaXBOb1ZmSllITmpJelh1dXYxSElWZU0zRVVrb3NXLTNOY1BaOHRjb1V6bmkyaWw0bnM1dWpQa21HTGk0Tmd3MmV0enhtemt5MmdDYS1MNW1BRdIBuwFBVV95cUxNZDRBaGJIZWhCeGRfZVM4V29LWmJyZjBxWVN3MUxsemtROV9sRWZaeW9PWmlyQm5odTA1SVA3c3dRRUlYeWlGRUZvcjAwMVRYYnBzX0JLbS1OYnIxb2UwZWRHYVRwSC1PUFg5TDcyMTZkcVNMTkg0ZURnVjFRd3pPaVA2Z3V3Nm9BbnNhaWdwNGFfLVFCNjkxR2ppd3RsTnpfcEJrOGhLbWNhdWtIT1c3OTNVNWo0OTdBcmg0?oc=5",
-    "fuente": "OPI Santa Cruz",
-    "fecha": "2026-12-06T17:16:50+00:00"
-   },
-   {
-    "title": "ATE Santa Cruz rechazó la conciliación obligatoria y anunció un paro - OPI Santa Cruz",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcG5QMlY5bW5uN1ZOVjdqQmJSV0YxRENMQ3EwdXU3TVRzNExyb1FPczM5bmFGSmMxSmdpZ3dYNWNwRXU5RGN6VDJtaXFZeFlER3YtUzVGS2RYRl81WkdlSU5EM09FTEd0U29PYkRDUDdzVUVyRW0wSXJXSFQwcjJ6LWFzMVNTcGZpa2htV1lvcE4tYVI4MDVCT0c1Snp3UWFvRjZscnZibnh1YmFsNXBGeUR30gG6AUFVX3lxTE4wRy0xY0RtNHNELTVyTi1LQ1hBMDg2ZTJ1MFE3X3M3RmFRTmhqSnpPdUlxNTlqN1drMnpqZzhCSV8zSHE3N2dLUEF2MmhnWGVzVkN0V01ZdFo2cVRWWkN3M1hfVE1OQlZOSWZqa2UxdGxLaWJGeGJnT3J6S2NHNG9zLTlSRlNubW5WMklQOEtXQVVVcmYyclBXay1DVi1lN05rYlNLaGViNmNqWnJhZklqdlNxSGRRYnZvdw?oc=5",
-    "fuente": "OPI Santa Cruz",
-    "fecha": "2026-12-06T16:56:05+00:00"
-   },
-   {
-    "title": "Las Pastillas del Domingo: Billetera mata verdad; En Santa Cruz se puede; Así me gusta; Si me ayudás, te ayudo y Son rebusques, nada extraño… - OPI Santa Cruz",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY1Jvam0zaFZueEtEbC1xZm0yWnRNdFBwMlZzNjNHUUYteGxtNEhySk1adGwtdmZYQ0lnMy1ZbUpGRHE2WTdJNWZVYmxZQnVYM1lIMzN2aUtuanVZUjBYT0h5YlNNYlUyVmUxRHhneEQ5SVUzSHBNQ2drWFA1UTB4V0J3c212ZVBkVGVCYURWU1k4YkdScjd1dlFCcmJpXzFIVUJNc1h5OV9XMnhWN3U5X25LQ3rSAbwBQVVfeXFMTWhUeDkwSWZDQXRVOVh6V3c5eEw5M2hHa1FubHVYNkZCRHdMWmhVZVhLcGJ4Qnk0OVluVUFfTjlSVDg2bkFKRS1vTkpGV2dRMVlvUnYxRUFMQzVpdFZheVMyVnNRaF9SYlBvc01fX2pQZk5lRThRMlhwVzFfekpNVGU3eUNFVGYxYkE5LW90d0xBVEN6d2hJakRiZ3B0U0RndmZmVWJwdnA4OE9EYkM4VUJqUjNlUlJfZ1FKRlA?oc=5",
-    "fuente": "OPI Santa Cruz",
-    "fecha": "2026-12-06T16:46:08+00:00"
-   },
-   {
-    "title": "Continúa la desesperada búsqueda de la turista de 30 años desaparecida en El Calafate - Cadena 3 Argentina",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVTgwRHE3UkUwQVRlb2o1QU1kTktYc19NS2FfRHVCTGx2Z2RZQ0lZNXR2aTN3NWhvdHo4ZExRYnE1Y1N1SW44c2ZsSGhnZ0htLXJMWjBzVXhhY0FkUVRvTDZleHdERF95NWtWMmVBdUxHUmowZFZNOTk0TDgxZHIzV0NHRERRQ2Z6NGRxMUdHYnFDRWdva0Rvc2k2eW5ScjB0YTlJNHJ2VmtnYno1ODc4Zk9WTmF2NkpueE9YdXh6U21xMV9MNHBqZXYzanlJMDE2TDV0YllkWnVxbXJtOGfSAd4BQVVfeXFMUFU4MERxN1JFMEFUZW9qNUFNZE5LWHNfTUthX0R1QkxsdmdkWUNJWTV0dmkzdzVob3R6OGRMUWJxNWNTdUluOHNmbEhoZ2dIbS1yTFowc1V4YWNBZFFUb0w2ZXh3RERfeTVrVjJlQXVMR1JqMGRWTTk5NEw4MWRyM1dDR0REUUNmejRkcTFHR2JxQ0Vnb2tEb3NpNnluUnIwdGE5STRydlZrZ2J6NTg3OGZPVk5hdjZKbnhPWHV4elNtcTFfTDRwamV2M2p5STAxNkw1dGJZZFp1cW1ybThn?oc=5",
-    "fuente": "Cadena 3 Argentina",
-    "fecha": "2026-12-06T16:19:48+00:00"
-   },
-   {
-    "title": "Vialidad Provincial trabaja para asegurar el estado óptimo de los espacios que rodean al emplazamiento de Nuestra Señora de Guer Aike - Santa Cruz",
-    "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOaWdkY0dZNWUtRmRlY3pGUjFGd0YxTENhcklscjNpckZzanZlclY5MzcydDdBbDVGNUFZNzJfY0RsdF9iX2FwUElkRVY1bklqS2RGQlBBWUtlTFdvWUdvX2xZNE5vRWNENC1jWEtQaW9LWnY2cEJMY2d6OXZ1RHhxNVBaU1JQZndJR3BrdzdfZ0JBbXZaQmNjUmo5VnlDVFdJVS1HeUpTRmQ2d3g3V1YtTVk4LVRaZG9KQ1pmTXdKT2dZM0NNazVUOFBxLVNZU1dvZkhMRE9QZXY3SjlFcXR2Z1NKOVdUQ2tTbHVaSUd1OGJxZlJ1UlR6ZGlKYi1tWW5LTjVvR05BaUp6U0QxYkxsNlhwX2R2SmJxWGc?oc=5",
-    "fuente": "Santa Cruz",
-    "fecha": "2026-12-06T16:05:48+00:00"
-   },
-   {
-    "title": "Santa Cruz patentó 1.841 vehículos menos que un año atrás - Diario Nuevo Día",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUG9lQnA0RHo2Yks1Q3Nmb3cyd0tOZmdqXzMxb19fTTNPZlcwR0l6dm0yWmF4emd2dTZxYUphMDh0cDZoeHpDaVJwemR3ekdKRUN0MTU2dUpjWGxSQ1VvVjhXcFFlUzJiN2NtUkl1a0JYOTlvYnVTVDRqakhaV2I1QkxKWGJNRXhQWVAtUTRXUjJfc1c2ck1BWDBybk9CRVBadGJVZlNSQnd4LTQ?oc=5",
-    "fuente": "Diario Nuevo Día",
-    "fecha": "2026-12-06T15:58:55+00:00"
-   },
-   {
-    "title": "Trabajo mantuvo reuniones mineras por el cumplimiento de la Ley 90/10 - Tiempo Sur",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVjBWYnZCakxUNzh6VHUtaW50ajB3ODc3RFU0QzZaNWY3bFVKXzdHX3R4aGZEY2dIQlNnWXZqcU5ORU1XQ0diWlJrU0lyR0tFTmVZR05GZUtzN0ZsNjMwUHotclZaaml2RVdJY2xfTWladTNjc0tON2V4dUhJclhlemNibHlBYXBHY3ZhYXJUQ3JLemVUdm1NSWNvdWtCVmJHV0d6dHNxTE5FQ0U?oc=5",
-    "fuente": "Tiempo Sur",
-    "fecha": "2026-12-06T14:56:00+00:00"
-   },
-   {
-    "title": "Grasso: \"La juventud no es el futuro, es el presente\" - Tiempo Sur",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQalNWblMtLURmZ3k1bUtTYzA3VnMxZ0h3aWl6YllzcmJpMVRZbGJyWkpoRmtnM2ZMVkw5bXdNeE1ScmhYeS1FOU44eWR4cTdLTVVhYU9CTTd2ZmpkT0ZabjRSUXFiNXUtdmhnRHJHVmdmRzJIRUFJSlFSZDVTckh5WnZRUEpXMm5Ccl8yVldsdHJBWVo2SVE?oc=5",
-    "fuente": "Tiempo Sur",
-    "fecha": "2026-12-06T14:49:00+00:00"
-   },
-   {
-    "title": "Se realizará una charla sobre jornada sobre nutrición y salud integral de la mujer - Santa Cruz",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPazB1d29SWkoyV2tYajRBZFlwNTI1RkF1QTh0czAzZWZMZTB1NUUxb1lrN2VCUUtlSUdfTlNyS3RmVDBNMWdwWlJwWkxSclhMTXFkRnJrNDQ4VWlYa1dJR1JCMTc3TFBDWG5XbzJrS2V5QXBNWG9wcF81Q3V1RWhrQS1SQ3FZVmNIR29KNzYyeTBUcjJaQXRwQXlybWpFZlZHYW40b2cyRm5CY2xpTnZYdmlEd2ZNT1MzUGYwN2MyaktjTWpKcS1nRkdjNmExYzRpdklZ?oc=5",
-    "fuente": "Santa Cruz",
-    "fecha": "2026-12-06T14:47:08+00:00"
-   },
-   {
-    "title": "Lotería de Santa Cruz realizará el cierre anual del Telebingo en el barrio Belgrano de Río Gallegos - Diario Nuevo Día",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQ295NGdrWWtzTGkzNnJ5TlFBcUxSYUphdGNmbEZVbG1XYXMyQ0haRzRIOGJwZkl5RVh4WDdJMHh2dHpxX0F5azNVSTZhMG1maHNMMkp4YjhFRlcyQkE5RE42QzhRZGdWVHllekJVeE9YdklEU1hBNHNzQlF4YWJZZ1UtbVd2eHo0QmFiZ1BLYkV5YnRBQVlqQ21BZUEwOUpicEN4aUJoSGVEaFA1ZTU2N0NZQTlOaGlya1pQanlnbVFXeG5uc2lsbVVOZVJGTUlabjlEY2taTG04N3haQUh3NFZndw?oc=5",
-    "fuente": "Diario Nuevo Día",
-    "fecha": "2026-12-06T14:05:18+00:00"
-   },
-   {
-    "title": "Doce efectivos de Santa Cruz completaron el III Curso de Primer Interventor en Operaciones Motorizadas - Santa Cruz",
-    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPa0dSMFo1NnNUOWs3WGo1Mk5Ha0xpSXFBcmZVRDNVQ25zSVZTakZQbWhuaFVQd3NWSy1vMl85T3RIYnRkWFNxVlNpUHNkVlFULS1UVVhETWw0WUJfbUdiUVZFZzdNOXk0YnRRclRDYklOZmQya1pyb1RRRnJHNW91OWJuc3RkQ1NXQ3NEOVJoaThWOUhXLWttSFBNc1lrdmhQdmM2SmlEaXNSSWVING91dFZNdmV6NnJHZjRHc1JiMXBmOGNzNVNtSWdUUDlBbHQzRXJtcWpTZ3VjYUdUQ3QyMndRUDg2MTdQLVlQNUpR?oc=5",
-    "fuente": "Santa Cruz",
-    "fecha": "2026-12-06T13:45:19+00:00"
-   },
-   {
-    "title": "15° aniversario del Centro de Interpretación “Estuario del río Gallegos” - Tiempo Sur",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLWY3bzJCeW92ZDA3d3pUbEpiV1JaenhleTJ4d19PcVB3NGxzSkNTTWFURHdxUGZYWUwyaEdsTllpUzh2aTA0ZGVkY09MOEJsTUZYZHpfeDFmWFpncm9hUUdKM3dZanpPcDRlTk5mUG9OWmtGdnRmTUN3M3pwSUdOSmhQc3drNTNyRHNkalo4WF9FaG45enVJTnZJcU84QkpNbmQwZGFJSkRMV0hQQWhMSlBPbUJZdDN0?oc=5",
-    "fuente": "Tiempo Sur",
-    "fecha": "2026-12-06T13:35:00+00:00"
-   },
-   {
-    "title": "Desesperada búsqueda de una turista desaparecida tras subir al cerro Calafate - Diario La Provincia San Juan",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaHd6aEtEYjJ1ZDF4YUF3cHRFRVl5RlBEZmhRSjh5OWNZY1A4X0wzcVVPeUltQlpHUHducWJEWlBZZmh6bHlUWUl2NERvdWlZNnhqZDctQmNjNW1xaXE5bDZ4Um5oenJuYzhVWk8wcFMyUmdRaksxdkt4ZFRTQ1NUWkVWV3RsNzN5WTF2WVpDMFhhZjZwYmhxc2Y3TUNvQ3lqSTA2UlRVU3djY0tiYndYZU8zTW03TlpJZEV6bUlrZzlYaG_SAcMBQVVfeXFMTmh3emhLRGIydWQxeGFBd3B0RUVZeUZQRGZoUUo4eTljWWNQOF9MM3FVT3lJbUJaR1B3bnFiRFpQWWZoemx5VFlJdjREb3VpWTZ4amQ3LUJjYzVtcWlxOWw2eFJuaHpybmM4VVpPMHBTMlJnUWpLMXZLeGRUU0NTVFpFVld0bDczeVkxdllaQzBYYWY2cGJocXNmN01Db0N5akkwNlJUVVN3Y2NLYmJ3WGVPM01tN05aSWRFem1Ja2c5WGhv?oc=5",
-    "fuente": "Diario La Provincia San Juan",
-    "fecha": "2026-12-06T13:27:51+00:00"
-   },
-   {
-    "title": "40 horas de formación técnica para personal de la Zona Sur - Tiempo Sur",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbDBXRGlNbWJDclNIa1REa0t1QjJRMEpWcVNPQlB6Nkx2X1RWZXZzcDhQWmtiOWI2QmdrTmFYNUZaQTBJZmo3VmJQdlQ2ckNtTEFULXJGNjNNLXI1SDZGak9LYmUwbTdtRTFXT0hoNktGUXVIZzBTZ0NidkpwckgyRzBzbkJzaFY4VWgxUGVsRzhFdjJFX1JDSGQzOURCdDBWdUE?oc=5",
-    "fuente": "Tiempo Sur",
-    "fecha": "2026-12-06T13:13:00+00:00"
-   },
-   {
-    "title": "Intensifican en Santa Cruz la búsqueda de una turista bonaerense desaparecida en El Calafate - Filo News",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMXI0RldGTDA5SXhhMGk1M1pxejYyazBKMDdmUVh6RHJuOGdWNjh4ZXc5UHJEZlVXaHJEWTdjcXJpUm5iOUtLSnFfWFFNS21tcVZ4Y1d3R19mZEZUbjNLQnVqR2xNY1BUYTJTM0E4RnlMYzEtWGViRG5welNFVE1iUjdEc0plUlJkdkZwejYxSFNBQm1YcjZWaERFUU9sVG42ZjEtM0FWWUpSLTVwZU9ZVzROcEdzZVlTVTFTY3Y2MFNNeG1odl9GQmstTTRWZw?oc=5",
-    "fuente": "Filo News",
-    "fecha": "2026-12-06T12:49:39+00:00"
-   },
-   {
-    "title": "Rastrean en El Calafate a una turista de 30 años con perros y drones - LA17",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcU9OUDN4ZVpETlBQRl9QWkVQUHFNSWk5ME5lYUwzT1BFb09NT0lZTkhBVzBzM2lwbWpwVkZ6bjBwaVlCRm5PMXNYSXZ0RXRvdE84YW5zTUVnM2lrZVB0T19xMFhoY3hKZ1Bnd1JEdlFCaXA5bDV4M0lPTENUTXluamJSaWM2M29ycDN4cGt3V2dpYlZmeXh4clJNM1hOaHJiTWJkRw?oc=5",
-    "fuente": "LA17",
-    "fecha": "2026-12-06T11:40:00+00:00"
-   },
-   {
-    "title": "Buscan intensamente a una turista desaparecida en El Calafate - Notife",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNem5GRzdReHg4TXUwR2o0TjJuOTFUYXB3cVRVRjRaWmoxWEhpTVgyQzdzZUZ0QXZaRFBVN0N0aURoV3ppcDJ2MDJjUHdyenhVYThSRmJ6NHhUVE8yaUFFNE5QRkFQM2ZtWGhCYlFMVmliUG1kX213c2VEMUFMS3piamVCQjhsenI4c2pPcA?oc=5",
-    "fuente": "Notife",
-    "fecha": "2026-12-06T10:47:33+00:00"
-   },
-   {
-    "title": "Las obras en el presupuesto 2027 de Santa Cruz - La Tecla Patagonia",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLUlZZjNOWWFWYi1EUFhDSjEyWHVHUzdpS0REWnYwd1Fvamc2WkVxeG52QkVuNENMTUNzaHpsUlJYM0wtU2psODA4RkoyQWVYOUk1a1k5ZzBKTk1fRGI5WHZXMnBJY3NaLTJpNXMtcmdJVEs5RV9KTDZrSzZHTThuZDA3dmJWMERzYlBjY0NHM3VUWnM?oc=5",
-    "fuente": "La Tecla Patagonia",
-    "fecha": "2026-12-06T10:42:12+00:00"
-   },
-   {
-    "title": "Mejores precios de gasolina en Santa Cruz de Tenerife este domingo - Canarias7",
-    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOU16V0F5MjhZMmhwR1RvSjI0YjNMcnFqWGRnamg4TVZ0Z3hUOEhPVmJZUFdUdnpSM0psRmEwQXNpb010VlJNU3B2M1JvSVFoVkFncUpnaTdubEtPMXlib01qQnFHVW10SlgydUZLWlBSOEdibHNfSWVoaWZocmwwWG1jZERNYTRjaTNFam9Mc2o2UExyeGpxN19uQU9qcjdCZ1REcW9jQnktcEczdXI3cTloeTF4R0laWG93RmR4YmZtRHRwUnBHRHdubnd0TEJLZnVLY3ZJeVZtcTNIWjN2cW9yYlrSAeoBQVVfeXFMUFdNbmhWT0JwUXQ3NGNFeE84aFVYSWtibkJWWnB3cHhzenloSF82eFA3M1NvOXdrUThIUTlsbEFiTnJvVEdXTDR4eUZKUEdXMjBnbWJUTlhzay04SXA1U09CQ0tEOVFoOFR1TklmOG5FMG80UFRsRlB6aXAweDE5VGF0cHJuTHF0bFJGS0t3amxFazk4b0JVTkZnYlBUZ2NvWFN5eHFLaG5ob0YweTVWUXhfSUhFTzFiRkR6ekg2dEtWTXE1bUlJcUJlM2RaSUczSGs3cy1qVmwtZjlRa1FxeTlFcnd5Q3lEc2JB?oc=5",
-    "fuente": "Canarias7",
-    "fecha": "2026-12-06T07:14:08+00:00"
-   },
-   {
-    "title": "Lago San Martín: brigadistas del CAP lograron frenar el avance del fuego en tres sectores del incendio - Santa Cruz",
-    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOUDZ1Q3kzdVhKWlNLTnhRc1Nham8tRFdFSXpOQ3pfZmpDUTk2SlNlVGRlNHFFQy00YVFzMkFwV2lZVUJWaXpaYkROaHhuNWw0T2dJZTl0UUZvQ2dPTjNydVlvSGVfdGhJYzBIRmpxR2VwM19xdTE3bE5DMG5iM0tFZWJ0czVhZGdlVlFmczl5cDVBZFpiQ1c0ZXFVdVZXWWh6bFI0S04wRy1tcWFyVnZ5NFlSM0JNanRhTEtWN3J4aDNIRDdhd3JUb2pZc0JtTDF3Y2ppa0ZMaE4xcThmT2RJYXFDZERINUN4WlZpTktVRQ?oc=5",
-    "fuente": "Santa Cruz",
-    "fecha": "2026-12-06T01:18:28+00:00"
-   },
-   {
-    "title": "Tres calafateños representan a Santa Cruz en el Argentino de Newcom - Ahora Calafate",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZTRWbndycjhPTkY1MnlDTFhPMWhteHJOMmpoUEFaQnM5Q3J0ZUJRTXdMU2lTZFh4U0g5eVh2eWlRUG0tc0ZOUkdkYThXUmhQeG9BdnVNTTNEcUwwQ2FGc2lfRDE0d21SZk4xSlVxVDdDZVNzVElXOWxhSUJtVGQwR212VjNBU1Qtc1ktREV2aTluT01oLTRERThKRUtfN1lTbFAzTG9HOVFyUdIBqgFBVV95cUxNZTRWbndycjhPTkY1MnlDTFhPMWhteHJOMmpoUEFaQnM5Q3J0ZUJRTXdMU2lTZFh4U0g5eVh2eWlRUG0tc0ZOUkdkYThXUmhQeG9BdnVNTTNEcUwwQ2FGc2lfRDE0d21SZk4xSlVxVDdDZVNzVElXOWxhSUJtVGQwR212VjNBU1Qtc1ktREV2aTluT01oLTRERThKRUtfN1lTbFAzTG9HOVFyUQ?oc=5",
-    "fuente": "Ahora Calafate",
-    "fecha": "2026-12-06T01:14:00+00:00"
-   },
-   {
-    "title": "El Calafate: más de 15 horas de búsqueda sin rastros de Romina - Diario Nuevo Día",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNGVacEZNWGFmZ1FPcE9mN2k0N2djX2djQ3hKeTNqamJRUGplYm94WjZUR0N5N24xb2JwMGZHWGYyampySXYtOFJscVBiTEg2aXBKNkEyQkpDaUIwR1V5dHYtWXFGa1NpNThnc3prQlFNWTd6c1JJaVlidUcyREFxVThFTE9VVW5RUHlpT2FLSkw0Sk5OLTlCcjEzUXpUd2VJQWVLY2MxWk5tRHJ6ZmhndA?oc=5",
-    "fuente": "Diario Nuevo Día",
-    "fecha": "2026-12-06T00:12:37+00:00"
-   }
-  ],
-  "País": [
-   {
-    "title": "River vs. Independiente EN VIVO por la semifinal del Torneo Clausura: formaciones, horario y cómo ver - Olé",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORHY3VDc4dlBIcXB0Y3g4OHJDLUxRcWtVcnNvZzlmUW9UTmxnRDhVWEtubWlaQW8zMVFxWWtpSHZqMU5yNTV5Uld3WjJwUkZLb1pYMzliZy1OczF4R203S19McmNGOHBDaTBCbWxrSTlIN0I1ZTBOcVVoWlF0bTBLOWtUdjVLVDRNVGVON0hJZmtJRU5DeVlXbVpxTkNWZ2dpNTFNUEpJTjhySXhOVVd3SGZTbndaajdvTkpOUzJTSDZCZDJFaWdrRUVpdU4tQkFzaU5nLTl30gHbAUFVX3lxTE9SRmUxZnBDQ3JwN3Z6V1oyMG5uVG1FNTQ3V0x6WlNfd0l4aEZrYWhRWHc5MXMxZVNmRkVPcHpfQVh5Yl9QYUI4d19OTjFGVUQ3Ti1lMnVvNFJSajFHZjBSUGduTi1BRkFFamNlU3V3dnhyZmxPSkxSUEdGRVU5aTNrTnNlNS1HVXFUWUlfVDhWdU5FUnBUdGE4Y21uMm45X0ZlbktSRW8yRWhTSVZXaEJlSDZ3SjQ5Zl9UNkhZTHJNem8tdmtOeUpUZWdwOHRwczFNRVA2SlE0cXFvYw?oc=5",
-    "fuente": "Olé",
-    "fecha": "2026-12-06T21:12:15+00:00"
-   },
-   {
-    "title": "Milei renovó sus críticas a Lula: dijo que perjudica al Mercosur y cuestionó su reunión con el presidente de Irán - La Nación",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcEhnNzE5dWdRSHl4QW5STXQ3b3dENHBTZUtVT1gzTENLSXo5cDZSSlJSQnhmZlhxdUl4ZHBURE9jVjgzVUJwZy1BLU1waXMzUmZtenNwZndGTFJTSDFZTVRRdVNlQjNiNUlUbEE2UkFKajRYRU1fc0d1WVI2dWJDVEFmUHltTjlERHZ3QldlckgtTjlpXzRKWmVaQ3RCLXllZTgxbVRDZXYwSm5JMFM2X0trOG5kelg3NUlvVHFVejlremU1RGdlYmNyMHZDU2M4bkZ2aUFkVXMtMVE?oc=5",
-    "fuente": "La Nación",
-    "fecha": "2026-12-06T21:05:00+00:00"
-   },
-   {
-    "title": "Cuál fue la evolución de los ingresos en los primeros 30 meses de gestión de Milei y cómo se compara con los 3 gobiernos anteriores - Infobae",
-    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNbE1pZVBOcE9YZDd1d1VlbEpwalR2S0c4SGxwWXhyazRPdFNxSDlHWmZUTzV6eWF0WWlwSFJieDNXd196X0otX1pBYzhkbHRPU0t5cUtiVHFseHhzRWdqZGdFSl9tbzVzOFRMZ05NMUFGWW1QbUJNWDVqRkJ2RXg3VVNTeEpXQVM5LTUwdDduTWpVd1hzcGg4bzNQWUxHT0phXzd5MEI3Ni1aX2JrM0tfdTZBbFI3TVpDLW1LS2p2MlNvR3FaUHRhX3ZkeGN0aWxLU0hIT045ODRvMVl0NnZxRHR3dDhzRkJOUnJ4Z0hkV1ZpUEUwcFFJMzllSnB0cG_SAZoCQVVfeXFMTUY3eGtBYk5qMDNlamdtSHF0S0ZhVENwVkJBVTNBZzA1SEpfdUFnWEEtUVYwMGxlUk5Hdm95WlMxUE1sRDdobkVlX2ZvRTRMb20zYUtiQlZ4UkJyR1J6SnlsRXBWRVlpMW5ISE1Ma1pOM0Fna2kyVTM3WFFrMFdPazc2MFlDTnNFNkJDMk04TE5FWG10Y2FHUzBZS2MxTC1Zc19LSk5KQUFyNlVoU0d1QVNoN2l1Vml2VW5FMG95UWg2cWlDTTNvdnl6NmJWZkFJTVBkRVQ5SWd5TUtUanFJelFtU2RJR0J6MXZza2tWaEdqb0NfYVhUczhSMVFFYmRENHhnMWxLNGlaN3hHWGdKc1BwV0dVNzVER0h3?oc=5",
-    "fuente": "Infobae",
-    "fecha": "2026-12-06T19:50:00+00:00"
-   },
-   {
-    "title": "Martín Lousteau: “Es importante que Cristina Kirchner participe de diálogos para pensar el 2027; su opinión vale para mucha gente” - La Nación",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWlk4aGo2Sk81Y2U3TFhxSjdLRkdpeDctcS14azlzUW5pU2ZzUS05M1VmanNST3RvOWtpUWZaN1hIbFd3anpfZW55dFk5c3J5NmJ6QVd2VTdyb2dIdHpmRk5PaU5Da3ZhdWZfanhxX2k3b01vR1pyRmprQlhIZ1Q4ZUNnRG1MQk1mZHhZN0IxVFVqd3U3SE5vcXAtRXVjTFVzcTI0UXRqYlRORkdfSUIySnFnQWgwenZsOXFfRjJOM0p3OUUwNXFuS2xuSFVOWElIUU1CcUNxT2JOSWpCT3V3?oc=5",
-    "fuente": "La Nación",
-    "fecha": "2026-12-06T19:38:00+00:00"
-   },
-   {
-    "title": "“Lo haces hace cinco años”: el insólito error de edición en TN que dejó expuesto a un conductor en pleno programa - Diario El Día de La Plata",
-    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQdlNiUHN2TUhJa1BZWWRtUVJvWWxmcHV4ajhRRG95cTFHTjNocW15eUlmVFdicnVuZVFOZnNfdHBmNnIzOVpDUTZzZC1tSVQtQmREdVlrOENmb0MyUDlfaVo2dzhsM2VrWGNRYXpIaXR4Y0RoQXh4R3c1QUdCQ1BRV2xmM1ZVVTl6UGlBYk1oY2lZYUNCcVhxQ0NudGo4cjBWb2hPeG16dkd4V0phRHpqeXN1N05KWlpId3huQ05VRDROc044N2RJSTJYc1lOajZMc1V2UG5CVEI1R1BXOVNQMExya2pKRV92S081bHZITGkyRHllQ3F6dQ?oc=5",
-    "fuente": "Diario El Día de La Plata",
-    "fecha": "2026-12-06T19:16:00+00:00"
-   },
-   {
-    "title": "La formación de Rosario Central vs. Boca, por el Torneo Clausura - TyC Sports",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPck5kekNMczU1YWVuaDhubmVGMWVUYkJBVVFoNGNkQjdEbW1xUlM2NHRJZ2FLajdRMTlPLW5iNmtIVC1aY2p3M2xjdV9kSFpSOXE5YTJVZUdaQWV5TTd6MWQ4TkdMVGw5MVZtaDVKZmdRR2RncEo3dzd6cFVoWjJSU01XQ09FSEdlX0FaU0JDT3hRVXpqRGxwUkRNTFBxdlVoS21YejhraUVCM1FwVHF3azJKbURWa0FIenc3b2JXd29fc200UF8wVw?oc=5",
-    "fuente": "TyC Sports",
-    "fecha": "2026-12-06T19:12:15+00:00"
-   },
-   {
-    "title": "Real Madrid tropezó en San Mamés, le echaron a un jugador a los 33 minutos y Mourinho explotó: \"No existe mucho respeto por el club\" - Clarin.com",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaDBHbzFwd01OeXFVY3dtZURPR0N2U0dYNWJXUC1ULTBvdHBBcG5mcUpLTTcxaXlSN3VxVUxkN1hUT1d2Z1l0dUhodW9xckhVNHpUeUpZN1lCQWEtQVlBckZHMzVVWUM3V19xelQ1YVB4ejl1eXpXNXRDbzFtUUdweW94WndxVXBsWnZnTnFLSnUtSHlsRVhjSE5DQU1RSkFNb2ZQdVRIZGQ4ODBqTzJURUw5WDJ6elRFdDgzQjY4NHpqUXhCdmc3Q0dCMkdmQUtIU0pubDk5V3o0UDg?oc=5",
-    "fuente": "Clarin.com",
-    "fecha": "2026-12-06T18:57:43+00:00"
-   },
-   {
-    "title": "Gadi Eisenkot le anunció al presidente de Israel que está en condiciones de formar gobierno y pone fin al mandato de Netanyahu - Clarin.com",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMzJaWVFldjRHbHdEZG5DTl85b3dyQW9idnJpU05wZUxvWXBZVmZ1UXZBVmFKUENmN2wzeVA1TDdWbWFEeldYVTZfQUdRY0F4OEdpbUNwTUp2WDZ2MXlZaDh4SjlIQlNHQ3RXNTdPMl9pVkhWZi1fQ1JEM1VHLXkzR21XZ1lsQ3N2Q2pYQWVVSDhiR1VORDFCWjRTY0c0WU9BVGJaQ3RUZTdzTTdNOUNCR21UbVFWRkF0OTgzeHQ2NzB5TmdFZ09oNjlEYw?oc=5",
-    "fuente": "Clarin.com",
-    "fecha": "2026-12-06T17:17:38+00:00"
-   },
-   {
-    "title": "Videos: un dron impactó contra un rascacielos en la capital de Arabia Saudita - Diario El Sol Mendoza",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaHc5VTF4Tm9PSG1QcDVkWmpGaVpTV1VTNDVTT2VydExyNEtXTFFReEpjZG1MM1NmenUzdkRmMkQwd1FkdW5pNWhwT0VvaEhidkRsd1F4YVdxbkk4WUxoeE5mZTNCdmlMV0xLRlNrTko1d1g2X2VyejhHZTd3WHEyTVdfSUNLTEh1TkRsR1FBU29Wd2Q3TGZobHNpZkd4N29xUWxjM3dGWGFQQnU0OVVv?oc=5",
-    "fuente": "Diario El Sol Mendoza",
-    "fecha": "2026-12-06T16:59:45+00:00"
-   },
-   {
-    "title": "Barril criollo: así funcionó el instrumento que frenó a Vaca Muerta y cuya eliminación las petroleras comparan con el RIGI - Infobae",
-    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNNVBrcnZaSk9GNUlIYjMwOF9feWFsTU1nMkY2N0ozb3JwQm5iTHNxN3Y5Rml2SDhnRnAxeGh2aDVnZElrR0pzSnBQb1JHQzcybDFQZnhxaEoyRkVhclVOc2dZWTFmQVpxU0phSkRYaWxEcFFHYzF2Mm9KXy1ESWJWaUpOVWZ2Z1hIZkF6dEgzbDc4VXRjMHYyLWw5NWxjcnpLOG5NbzR4NjBNcnFFMmd1YjdFTFNGeF9IR3BFVUx5Z05NTlJ4YldrLUxidjdrclRCOWZEVk5kV1BUMUFkVUIyYXYwZnZmZjhxTTRmTUpadThldXIzZkwxTndn0gGUAkFVX3lxTE5Wd3JtZk5tN3p2YmRGVmtCTUtQbmJjNlFacmRQRTh2UHhLQkk3WkZ0bEVQWlZNbEtneDloQ212UUVtQzh5bzNGSVBzYVEyTXRKM2dVZkxnVUxHZlU1N0Exd1lVSVlPTU9QNFVUSXZiVXdTXzNEQ2E0MzY4OTZFeERjODJFMHNEVFNiVXRKdGVSVmVQVFlQV0VNS2owME9wdXN2cFZmTHR3NUFvRnZ6QXBtdnRWSklhNDc1Mzh5dldXalJYNHhTTTcxWWF3RWxUOUxVYVhVdEhfSW1qU0o3SHVCTVBiZ3RyVHR5REVYcnk0Nm1zTUh2TjJzZy05VmwzMUdPeE9KWldITjV6TUphN0NEMERPNw?oc=5",
-    "fuente": "Infobae",
-    "fecha": "2026-12-06T16:13:00+00:00"
-   },
-   {
-    "title": "Resumen: Milei lanzó su campaña para 2027 - Hoy las semifinales del Torneo Clausura - Colapinto terminó undécimo - Filo News",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPc0Q3Y3pLOGRhcnRDQjRaY1JxZlN2Z2NkaFFaUm02d0VlWWNoNENnSnBUd3YzQzAzSi1lS1lvMFM3T2tlU1MtTTYzaGtDaVRfd21BY3ctVVpTQU5hcVdXMEZWRkFlM0xCUldTREt0V3ZtQTA2eFBETkxpNGlveEtMRlNKUExpbVNrRU9hU0xNYjZmMkIzMGJUQkZMMGVQSWpkZ0V2MlBDLS0tdXJIOFBzTFRrdWMwLU14YWxjb3I0VGY1OTQ3b2JHX3ZhZnptRXZoMlk5Ukd4cHVGNEtxZ2NjT0J3?oc=5",
-    "fuente": "Filo News",
-    "fecha": "2026-12-06T16:12:43+00:00"
-   },
-   {
-    "title": "Los Pumas 7s, oro en Ciudad del Cabo contra Sudáfrica - Página|12",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaTdVMklIQTFiWEQtNEtfRVdlN3dObmVyenVDTTVyZjB3WTdzXzVtNkJfcmZwbXpBbjN1ZWlpUnlXcmZRSWN4c0wySXJOdnFnLUZiLUdkaS10TFloTldSemtLeFAtcG5XMnBqaVFXRDdiMEw2UUJmT01lNHFoZDhQYUZpbHk1YVE1RXRsNGJBVERFeGdpMnlJ?oc=5",
-    "fuente": "Página|12",
-    "fecha": "2026-12-06T16:03:25+00:00"
-   },
-   {
-    "title": "La transformación de Oriana Sabatini que desató comparaciones con Catherine Fulop - Infobae",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNXZqNi0xcGY0XzdPWHlQVERQR0V6cGFRN004WVFWUG8zYzE3MXNTU1ltQjV2ZjlFNm1McENObEFnR0djSjBUUmhNNUtkTHc2Y1VSNmdpUGhpVkxVYWRobjhuWjhnZ1hnb2h3bXgxUTJIZ0hjUGl4Q3ZWTTJHdDlkcHFEVFJEWU1lbUJFdlVpR1dIWmNyYl9tNndjYWNnSGVpOXRoYW5oR0FPVFFvc3k1OEFDX3FzeWxUUFB6aGNJcm4wMjNR0gHfAUFVX3lxTFBaMThkY2JWUVNkSUZaM3dwV1g2dkZLb0EwZlhjNlprYUxuM21CT3hQTVROclMyVEZja2Zmc0dDSXRVeE1qMVl2eXMtRDVlSjVLTVBZVHkwbXo0SlptTVNqSDRVc1pDRzE0LWV4bHM3UWpTaThNbk5mLVQ0T2VxU0c2U1JPcWNLWVhBZ0x0ZlBEWDI1SmpKV0FaWjNEMEVsWU1JaVpjbGJEUHBsTHhzelpsUFVKanFWVmFFNjEzTW9ObnBYM2tXMXlXV1pZanFxSHlJUDUwaG95c0MzUDZKbUU?oc=5",
-    "fuente": "Infobae",
-    "fecha": "2026-12-06T15:47:00+00:00"
-   },
-   {
-    "title": "Crece la incidencia de un tipo de cáncer de mama poco estudiado - La Nación",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZVhVRGprcDE3S0N6c01mSkljZEVRQ0ltWFp3SFlfUjNrN09ZRDJWR0lKcThDMjZlQXk4MWs0Ui1hVlpiTjR2bXd3TEgyMVhYeEVqWl9XcjNfa1JrZWU3QmhrMk5vY01VQmtmU2ZXZFg5QUMwRURxdG96RDdwUXA5N1RRY2UzamV0VEY2cVRYbTJmNjJEbGEzVzNjN0I5ckFuNm44c1NLMHNlbUVnbW02YmxvVQ?oc=5",
-    "fuente": "La Nación",
-    "fecha": "2026-12-06T14:54:00+00:00"
-   },
-   {
-    "title": "Israel anunció que mató Nafez Sabih, jefe militar de Hamas - Página|12",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbklxcGxmMWF4d1dHRnNNbWYwUFloR0oxTVpnU1B6Y05NamhqV196SnNQd0k4Qnk2Y1FaSC1MMlF5RTNsb1lnRUc1MXEtakFqOFNzYWFWajVKX0dvS3M3cHV0a2xmLXF1blZjem85djduQi05U1Zha1I3TzhLaU9xUzhicmxkM21VV1ZHbmxUdGpja3BkWWlDT1JEVDBvZw?oc=5",
-    "fuente": "Página|12",
-    "fecha": "2026-12-06T14:51:41+00:00"
-   },
-   {
-    "title": "Franco Colapinto en la Fórmula 1 por el GP de Abu Dabi: la carrera, minuto a minuto - Página|12",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUzh0aEpEQl9RWF83T3JrYS12LU9peXhMV0EwNkJMUlFTOGszcTNfZWZqbktrVDNscGJ3REhFRzNwTUstX3pZNGotcHdaaFk5MnRBRWZPNU1qSm1TaWIwZU55LXF5cmV6QWFRZDJUZVM4S01RM2FiNDE4RTk5VlNhZy1nVkk2dEY1NDBPSGFvQ291MzY1Y3pqcTJYMXZxYUxGTGNiVVFINlNmV1hvTTMxS21mUWp6ckFTdFNBTUlB?oc=5",
-    "fuente": "Página|12",
-    "fecha": "2026-12-06T14:43:21+00:00"
-   },
-   {
-    "title": "“Que vaya en el 2031”: la contundente frase de Waldo Wolff sobre las chances de que De Andreis compita con Jorge Macri en la Ciudad - Clarin.com",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNEhPeVpCRVBaN2pPQ2RCNmVUMm1QVHNyUHAwQVJ1b0JLTkdOcWs3T1ppdkV2SDlOODU5eGRkekpwV04xZW5BR1lFNDZPdmQtdlc1MnNpdWJDLUtoWHFWTGswaFFMenEwX0JXS29ESml5UVV1blhMRzViNDMyZ1JKcVNaUUo3ZkdsbWJRbTJLMUlXNktSZUdOam02VjFQNXJTZWxhanU5M21HNjZKbm9SOXdIQXFsMmMwMFc4MXYtNUlaVlk2cV9rc2pyVUc?oc=5",
-    "fuente": "Clarin.com",
-    "fecha": "2026-12-06T14:34:29+00:00"
-   },
-   {
-    "title": "Moto Tag 2: mejoras, diferencias, ¡sorteo! y descuento del localizador - Sir Chandler",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYjNnVGNKYnpSZ3hxenRObHVnWGxvb25FMUpBVjJtcmRDN01ob3dLOURTbklOUWZhNGE2bzYxRW9kLWQ4LXlKRThkTDZ0SWxueVFjbkd2Q2hTNUxLdllIaHNybDNoeVVmNHhoYnR3aU9GbTcxX21LU0VSTjNHN2R2TTFYNk9kS0F5bDZoVGIyeTdPZWJpSVVXazZERmRfbUl1VnNYbkljR3Q?oc=5",
-    "fuente": "Sir Chandler",
-    "fecha": "2026-12-06T14:11:37+00:00"
-   },
-   {
-    "title": "Las ventas minoristas pyme cayeron 1,2% anual en noviembre y acumulan una caída del 1,9% en los primeros once meses - Infobae",
-    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPSG5Ea2RxYkZzQk83N3FKd0NXbTFOOG9BMHMta0Z1Q2t4ekRjNG0zTlQ3ZV9tUkI5VVFUWFlOa2dTaVloSEtsYmMyXzRYN2V0TWZBTlM2OEJpQnZTRVZFLTBKc2RmMjlRSWd6SDZ1ZXpjODNoRG5fNlJxWlR5UVV0MHlOYVRSaWNCTUdUajZIMWlERVVGNzM0Q3RLM3N5NTN1T2NNX2NQSzgwMGE1OUVJSVZUVWVtVjhPejF2SUpVbVQ3em1LRmlEZGEtc1Y2SDNqSEdDYXpuUXoxM3JTVEowd1BadWttTlhSNmNzMdIBhwJBVV95cUxQeUQ1WDFUcDd1Y2xZdkNpOFNPYkJRRWRCOXhHc1Uyekh1OVNCYmxTRlVwUkQyXzZsOUh1aGZaZ1Frb0Nrb2J0X3Z0V1lmNW1FNHI5b1R1dDFOQUMyenJzLUFuZ28xc2RBcGVIbFloYnZkYnRoWmh6S3V4TVBZOXFoS2Jaa180WlNxeTFoc1FCcUFweWt4UUd5LUJzQXJ6VVpCMDk4OW9CS0pTZDZob3N0UXMwWUNhTkZFU19kb0dqUXM4SlBBSzc4RjUyRUVhRjF4TEtmd2duOHhwQkNPdE1kSkNaRFZWNDN1S3EtNGtXbFloRm9ndVdhSDJsM3hWd0FXZ3ZINDFjYw?oc=5",
-    "fuente": "Infobae",
-    "fecha": "2026-12-06T13:39:00+00:00"
-   },
-   {
-    "title": "Un surfista murió atacado por un tiburón en Australia: es el quinto caso mortal del año - Clarin.com",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeUQ1VFZfcEZ4T0JQbnFhb3Q4TGRIYXBNSUlEelMwWjg5Skxqb3YxVVk0QS1tWUx5amk3ejNOQ0Q4ZFJQaWpRSnpkWjltc2ZYd1ZBdXRQbW5mUnZmS3lIdGZBbExEZGxKR1hzbjdIUzdIVXk3c1paRjhMYkJRNXpTNWxsR3NvR21ZZnRWU1J0ZVBrN3BMQ2tqNmY2ckc5Z0dLUVEwMW9GM1ppY0xUU1J1dUZVYmlKRXlvS3fSAb8BQVVfeXFMTkVRMUt6Xy1LVFQ2XzR4bVptRHB6VjBOZWY0UERiQUJIMTlJa1ViQTN0SWNFcVA2U0FwSEo0MXNNNWl4aXNrVVBQSmZCdkg4RUx5WWdDUjVBVHNMWTNXVFVFdzM5U0NRSGY0a2w0bVpOc29Ra0EtdnBBZTRDOFVLODRQdDV1TFZ6UnN2MjRiSlphRUJ4cXViRmRHVDB5cG0yMzBSUlJ3U0pwMVFIQks4blViRGVETnNlMEVwdGFCa0E?oc=5",
-    "fuente": "Clarin.com",
-    "fecha": "2026-12-06T12:23:12+00:00"
-   },
-   {
-    "title": "Dólar 2027: los gurúes de la city ya lo ven por encima de los $2.000 en el año electoral - Ambito",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWVlWUmVYV1cyMTIzYkJmaFp6TW5zTWxyUGh2YU9kSVlTRXhmVU1SRmdkY2dISzZ1bS1xek9uR05hcUJLNDA1T0JTaFhZbmtNSXk1eENJb1hPTlBvbkViUi1qbXN6Rk8zc3JHMGxBUTd2UzF4cE1Jbm9nb0pGaDdtamxQWmJJMDZvV2l0enBNNmNJUnlkVmh3cjZtTmdmNTd2ZnUzMUIzdkpFdWtlQ2thNlE3UdIBuAFBVV95cUxOak5BV0JuRmVmSVJjWnFZOXh4ZjgySWdISG52aUR1VkctZ0h5Z0NQTy1DMjRFRGNwbGJkYVd1ZE9qU05GUG15NngzT21pUjVJM1ZUVXJlQUk4bU14X2VPZ0F3MHVnMTIxcVJxbExxZ1FfbG1POU90RkgzRkZGRFIxdHBIUEc0UDhFREVOR3pGM0tqQ25idXo0TEswdk9hdjhiZGppcXgtQy1YU3I2Qm5GOFZCV1R6U1pE?oc=5",
-    "fuente": "Ambito",
-    "fecha": "2026-12-06T12:08:00+00:00"
-   },
-   {
-    "title": "Nueva variante de Covid en Argentina: qué síntomas provoca, qué se sabe de los contagios - El Litoral",
-    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOcDR6VW8yakEzclFzRDgzdm4xSFJ0U0hkQnE4NzFhWkNDOFg4QkZhQkIwdlR6U0c1Y3VaUnAwd2hzX3FaQ1Qxc2ZoQ3d3RndIRWtiaHdxN29rSnJDZVlvekpkNlVKQ3JIUXRsNlNLNVZ4cjJMQUhCd09McVJ1UUdYYi1JQ1FEUE0yUi00VVBMUU1BN3BMS3NEbzJvMkJ1bk5fRWVvVkpoLXZVZXhNdmRWUGkzLWdLRjFZLVBUNEpUOTZ1Mzk0LUE2anJ1Y25aU2ExSXBXOElGOEVDbGNPV3FncDRhVDRaRFc3emhsT3JObURhRzBKWGx3?oc=5",
-    "fuente": "El Litoral",
-    "fecha": "2026-12-06T12:05:15+00:00"
-   },
-   {
-    "title": "Argentina vs Uruguay: los antecedentes con finales rioplatenses que podrían reeditar Boca y Nacional - TyC Sports",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZ29UUU1fM211a21OTmdPc0FfMjNCMG9PV002a3lzY2pKWWZCcU9XTE9iWkd6S2pfcnh2NXRXV3NFbUdQVU5YUFFhcHQ2bG1tNU5zOFlJMlV0MGQtSEdrZkt6M3YyakpGRWZpZTBkS015SGU2MFdvX3R2dVdlV0tlVjdLa2VwWEZWVkhqd1h6WDJqU28xMUVwN0FpYnVKTG9scS1iaE5PejY3ZW4zZDloczNXckZXTTJzMXNpUVFiRnBjVjVQUGdWVDBPX2xYX3JWRWo2SDRmam1tM0I2dnZRajhR?oc=5",
-    "fuente": "TyC Sports",
-    "fecha": "2026-12-06T11:19:25+00:00"
-   },
-   {
-    "title": "El senador Chuck Schumer se retirará en 2028, poniendo fin a una carrera de casi medio siglo - Infobae",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcUtMVEtCZDVldWprYmFkajNmOEw3TUZja3I3V0xycjZqbHk4aWlJcG1YeUg0S2RkMENVWmRYN01DSnRGbklZd2ktQWJJeXZieFZkbGFPaHpXblhya0NsX2hZUGt0QmFHakZObHU4akdOLXdQck9xRVhRLWo0MkVSc3g5cW1kLVJXbUJCU1JQdHc1Y3NXdUlMX2xLSURMa1pDTXA1Q3BWeVJRWmEyd1FuLURpU3hGZExrQ1hTdTlJcVFYenZaNzM4ZWpvMlF0TnFzT0IyV281QV9pVEHSAfYBQVVfeXFMT1ljUFBtODhkUGtTd0lRYUVobzFlOWdPTllIaHhJWUxHUk1MQWlYcUZBZTJtb1kwT3libGhmdGRUeHdlalJYTVV2dmFHcHlHUmFGMFd5TUJzczNYQTh4clV3emNqcm9tUDVfMXBXdWRmZUo4cEN4bWc2SnNKRmN5eDVrRlpScVduN2JlMWs0bGRHMUJOXzVXNloxbGRHeWpWX204VEtyMGJJYkdVTmVJenBIY0xkYThRaTRsdnJGQzRjdUFlQlNWV2VQUzh5VHV0Y0hpeUw2RVA0RUlzSWJVZDRuY0JrYVpPdjRFTkpiWHFBMXhMRnB3?oc=5",
-    "fuente": "Infobae",
-    "fecha": "2026-12-06T11:17:00+00:00"
-   },
-   {
-    "title": "Videos: Damas Gratis y Ke Personajes llenaron de cumbia la Fiesta de la Cerveza - Diario El Sol Mendoza",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS1JUelZtTlpYSFgtUzFXN25IU1d2cHF5eURjeUFtSUk4RmtvS2JvTWM5SF9YVDByWmR5ZlIzYTBvVjRTcnd4aFZJMW9pNHd2OWlVaWZ4RUljVGMtVUFvenNUbFF4YnNmSEJ5SnhHZlZIR0c5bDlZalZNWWROZ3pmeGV2dXYxaTUtZHBhREljMWZ6d2N5Qk1sWUxBTHpTUXVCdWNrSnZBOFFRV0JiV3hVSDZCNFBSVFlt?oc=5",
-    "fuente": "Diario El Sol Mendoza",
-    "fecha": "2026-12-06T11:06:55+00:00"
-   },
-   {
-    "title": "La empresa “dueña” de las mansiones de Pilar le facturó casi $2200 millones a la AFA en cuatro años - La Nación",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWGJ5ODBHQk9tSnViRXlnRFVSU2xxSkZJX2pkd2JGckJ6WkdCN3cwTmc0bjljdlpoR2p2bzBHaXNKWEM2WEFvaktjaW1PdU1Faml1Q3FpdnNjT2R0OUtrT0R5VU1YcmtudFdiN1dZY1E0NzF4cUtXd29RTkdXZ0w1ZmpJaV95S2Fzb1V0MW9QNVh5UHg0SjF2YVFPVDZZNVRmU0hWdW9RNV94Q1pQd0QwRzlGUURndW1EVkdqSkstVHd0TXFwa19qU0JpQ2NCYkR6ZjlhOTU5blZ6UWp2SHFZ?oc=5",
-    "fuente": "La Nación",
-    "fecha": "2026-12-06T10:46:00+00:00"
-   },
-   {
-    "title": "Cinco celulares chinos salen a competir con los iPhone y los Galaxy - Diario El Día de La Plata",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONllyalh4R2RwbEZoVzYtczJkRHUtRUlvUkc3bmpmTmduVUxTcmxPRmw4dUJlbkc5ei1tcDNTb2cxNVFpSUhCYTFJRzByZjJFNHhNREhqR0hqbnZSV0lXaHNxTzBjNzdJbmdQb3Y2WFUyUnNoM0plUjhaRnMwSy1QX2lEOW9IbmlDSTljeENmR20wWmpRU2dybHFZdm5nTFV1MDVYTnoyQndOZjhwNnlRUkxpeFNRSlRoZkVXNUplX1JhU1UxNWF4VXdjbThWWF9IVUZmOGgzbw?oc=5",
-    "fuente": "Diario El Día de La Plata",
-    "fecha": "2026-12-06T04:57:25+00:00"
-   },
-   {
-    "title": "Milo J convirtió al Kempes en una fiesta musical con invitados y un escenario 360° - Cba24n",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTEE4TUNjNERSZFBOV1Itc1B5Q05jZWh5cUk4Z2Z5X3A5Q2FOQ0xhSW42SzV5MU9EczZiZ0xGSU1hTFFyTlZZWk5vR21mNktoRE1vTHc3M001emExSkVfUXZ6bXJuOENmNFRwNmoyTWhJWUZRUmpMYnJMMWdLNHVKQUlOcndqZ3NOTW9ZUGZYam05OGtaS21WNV9FNTI2WkpOUXdlRGFZODZfQzNyVmpxUjlycGpua1hrRzBvR0o1Z3k1Szg1Z3B4REJULU1ja0M5Tnk3X1ZzbDRlc1otX2JSNQ?oc=5",
-    "fuente": "Cba24n",
-    "fecha": "2026-12-06T04:03:56+00:00"
-   },
-   {
-    "title": "¿Entró la Argentina en un sudden stop de capitales? - La Nación",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ3NEZFF2WXlWNENtVl84cHcxcEN4M3puLXVrdEhaOC1YZ2RDd3NvaUZPR1Zldjc4RmhLakJZWjE2MUJpbWxBT3NvWkljNUV4Z2VmX01zYUg2b1cyRmJpMmlVRFdraWR4NlFBaUV2MjFUWHhCVnFaa1hUY3JKWjhuVlhRNlJBMVl1NnBSLVFpOEdYV1JFVFJQS181LXRield1?oc=5",
-    "fuente": "La Nación",
-    "fecha": "2026-12-06T03:01:00+00:00"
-   },
-   {
-    "title": "Dengue en Santa Fe: detectaron la presencia del mosquito transmisor en 21 barrios, aunque no hay casos posi... - Rosario3",
-    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQYjY4cE91SW0xNEJ5NUY5VjNSc1ZmWUo5c3NHY0NtNG5wdEhEZTZxU20xS1Z3OGFKSHNMdzVha3QtdzdxQkNsNklCamEwdHJ3QVY3bDlRRHRmdVBxVTBhLWtPdHN4NWdRdTlBXy1LVXc5QVMxTWtNa1J3MEVkWmlyWVRTZGZ2MHQ3NEtmUmJJRm8yMjlWb0tqOFc3QzZSRUZDRVN4OWxNTlJibXhaQW9sc2RyR2VvR2I1WnhKM1lUNHBWWkFQZ01SMTBxOWVMZTBQR3BpLVpBak05SmViTUI2bzZsMk9UNXZ5RVZCNXV0OHFwVnR0VXExY1FQYkdPOVlfWUVZ0gGDAkFVX3lxTFBiNjhwT3VJbTE0Qnk1RjlWM1JzVmZZSjlzc0djQ200bnB0SERlNnFTbTFLVnc4YUpIc0x3NWFrdC13N3FCQ2w2SUJqYTB0cndBVjdsOVFEdGZ1UHFVMGEta090c3g1Z1F1OUFfLUtVdzlBUzFNa01rUncwRWRaaXJZVFNkZnYwdDc0S2ZSYklGbzIyOVZvS2o4VzdDNlJFRkNFU3g5bE1OUmJteFpBb2xzZHJHZW9HYjVaeEozWVQ0cFZaQVBnTVIxMHE5ZUxlMFBHcGktWkFqTTlKZWJNQjZvNmwyT1Q1dnlFVkI1dXQ4cXBWdHRVcTFjUVBiR085WV9ZRVk?oc=5",
-    "fuente": "Rosario3",
-    "fecha": "2026-12-06T00:47:00+00:00"
-   }
-  ]
+  "Santa Cruz": [],
+  "País": []
  }
 }
