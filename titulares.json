@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T01:24:02.128713+00:00",
+ "actualizado": "2026-12-25T08:57:50.565967+00:00",
  "fuentes": {
   "Puerto Deseado": [
    {
@@ -25,6 +25,12 @@
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRjVTYjh0MnNJZkUwazdSMi1oLWR3YkV4bV9IWTFiaUkxbkdDNlZQTmU2akMtcTV4WWNuZTc3SzBZRG5TZG9rOUZqUTdlTnhFQlNEdmlGQ0c5a2dJcTdZaFczRVdSdG9rRkJ1WWVHS2JpZnllU1BLbXU5YzhQLXh2TXpTR1VFYjhYOHQzZlhwS0JjOUprM0JsUElXM1ZSZzdwNG5xRjc3RDNDZHNFdHp5eTVzMTEzN0hSU3NtRENB?oc=5",
     "fuente": "La Tecla Patagonia",
     "fecha": "2026-12-24T11:22:01+00:00"
+   },
+   {
+    "title": "Marcelo De la Torre será el administrador en nombre de la provincia, de una de las estancias más lujosas que poseía Lázaro Báez - Winfo Santa Cruz",
+    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQYnRnMThKTFZRM003aGRMVDBIRThZZ3hMSUR0bVlOY3lQTjBSanMyWG11TUdqdjJtZG5TT2VEUU5Cc3U0cEtFNEFQcEFNMmdFampnV0p2SzJnU24ybGtEdlhtYS1LMnNLeU9DWjBiMThNMlNsZnhtRUpKWFY1ZXVicFhsRlFIMGViQ2NqbXcxTi1zM3h2dWoxTUkyYWdMcHgwQ1Q5bVE0MTR4MERfeGhFTEpDd1lyOUU5UldtVlJObThaSkN1c1VLb2FmTnE1eE9LWktJMENlbHItRFhleklQSUdLNWU3ZGZwVWlYVy0xcEdta3lR?oc=5",
+    "fuente": "Winfo Santa Cruz",
+    "fecha": "2026-12-24T10:59:09+00:00"
    },
    {
     "title": "Vidal recibió a intendentes y comisionados de fomento y confirmó asistencia financiera para pagar aguinaldos y salarios - Ahora Calafate",
@@ -135,10 +141,22 @@
     "fecha": "2026-12-23T13:41:33+00:00"
    },
    {
+    "title": "Río Gallegos: bomberos sofocaron un incendio en una vivienda y evitaron su propagación a un edificio lindante - patagonianexo",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRWp1cjZjZV9sbWxFLXFHemtQTTBDTHBOZk5HNlVleW9Yamp6bFd0WDJtWUdNWm90enRsRGdVM05BVkctS0tfT0RpUnRMZ0NwcXlFT2xvTkVKTXBuWmRDa2tVdWRDVmRIbU4xRzFvaldiLTU3blBaUTgwU3ZDMXBWSTRXWlotTVYzM1BrRnEwSWlGdGI5d3Z2RXMzYTRPcjc2VEg2cjFNdjAwTjNoYnNEUWZQOE82UzFLeW9pcnFMcXp3MEk?oc=5",
+    "fuente": "patagonianexo",
+    "fecha": "2026-12-23T12:56:00+00:00"
+   },
+   {
     "title": "Santa Cruz realizó su primera procuración de órganos mediante asistolia controlada - patagonianexo",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZ0ZPRFJxNW5VNFF4SnVqY2t4a1J0a0xGbTVSRml1bHZLYzZvOWlWVUthRFFZMzcyRGNtcWVGWjdtWkJwZXptQ3J6RzdGVk1Bd2U1aW5zNUltNWtIVHd3cUR1bHMtUUFWVEdIdFlQMnlDNmk0cEVhUXRwZkt5QzJUei1LZzFlbDIyWHZ3WmRxeXlYV1RuODEyZW9nRm93b1BoN1BFM2xjUlJHenVsdklvQjhvYmVSTDI0QW95OHVNY09zTkk?oc=5",
     "fuente": "patagonianexo",
     "fecha": "2026-12-23T12:46:00+00:00"
+   },
+   {
+    "title": "De Río Turbio a China: Roberto Rebollo lleva su talento a los escenarios internacionales - patagonianexo",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNFIxOWJ5MElKRllfSXFLRWVLM3YyaWptUkJDNk5WTVhuQkxjLURuYi1FX2I4am9tSElta0syalYxeUFTYmMtSkRuaUtwUDIxRzF0SjlNRTlLV2ZhWTNBb1BUQm9oZVhwcElmYzhGOERRUE1TU0oyYjNPMVpPV200MGdOYk96Z3c5S0toTGZtaXE5SmphaF9JZ1lOMllTQnlOY1V1bHJEaVcwUlVoSkg2WndCbEpRZFkwQWQ4YjJhUjhVaDA?oc=5",
+    "fuente": "patagonianexo",
+    "fecha": "2026-12-23T12:43:00+00:00"
    },
    {
     "title": "La actividad pesquera creció un 36% en Santa Cruz durante 2026 - patagonianexo",
@@ -163,32 +181,26 @@
     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVU9zaGF1alFZQi1WeG5HeW1HUzVOMGw0bGJORUxOMnVUbXhJSU1UMkdJems5bHhUWHRzWHpIVGVNWkRSdl9KV2tSRnZub3AxTlBOUjNOa0JXV3dNUUN4NFZYSUhWY2h5Z2FpZFRKYXlHUkVxZjJIRlRsUTJ0R3lHTmp3NTFxZXpTdWczeUtIdEc3c0QtOUFLeFgzTFY5STJ2QWhZTTJEa0QtSlBBUjVDeWdZbDhnR0ZKdlM0QmxGV202TXV2M2tfS2VBZ2dDc3Rl0gHQAUFVX3lxTE1VT3NoYXVqUVlCLVZ4bkd5bUdTNU4wbDRsYk5FTE4ydVRteElJTVQyR0l6azlseFRYdHNYekhUZU1aRFJ2X0pXa1JGdm5vcDFOUE5SM05rQldXd01RQ3g0VlhJSFZjaHlnYWlkVEpheUdSRXFmMkhGVGxRMnRHeUdOanc1MXFlelN1ZzN5S0h0RzdzRC05QUt4WDNMVjlJMnZBaFlNMkRrRC1KUEFSNUN5Z1lsOGdHRkp2UzRCbEZXbTZNdXYza19LZUFnZ0NzdGU?oc=5",
     "fuente": "Diario Nuevo Día",
     "fecha": "2026-12-23T10:53:07+00:00"
-   },
-   {
-    "title": "Pago a jubilados en Santa Cruz: el jueves 24 cobran haberes de diciembre - La Vanguardia Noticias - Caleta Olivia",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdnN2WFNOYmdEQkxlWXB1ak5NYkRfekZ0Q29SaFhqQ1I5Q3laVzlPZHRSbE9WdjhrNDI3ay1LRFJJb2x5bmp1VjJIcWlRQ3hXZkkwN214Z3VRSF9IVnJ6NDF2dDlKcWJYSXdQMmUzdUwyYWpTX3VJQzVkTFZwV1o2YVVaVVZnNFJkalB5MjE4eHNrSzc1WnRqT000YXNGOUtUQmFDeU8zUldlTTJ6OWhIOXVISzZFRHQydnZHUUM2V1Jwdw?oc=5",
-    "fuente": "La Vanguardia Noticias - Caleta Olivia",
-    "fecha": "2026-12-22T18:34:43+00:00"
-   },
-   {
-    "title": "Santa Cruz begins conditioning 64 kilometers of the Puerto Deseado–Las Heras railway branch - Data Portuaria",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWDVuSnFzVHlwSTFuNXpQbl9SQzUtT3plb2NJMlVlZTVkMlUtdHZST0tLTksyVmJQcUQtSEI0MW8tYnd6YlhQV0JRbWd4ZnVheUNRWHFid2RmOGlkcG44XzBoLXhiTWhEMjFpWFpGblZqVDRqTlNrYzhGdjFQRXl4d3NxalFZNUUyQW5KNWVlSUtyTUViVVRucEg4SUhINlZDUjRvMjY2V3VqSEMzVFBiSHJxWE41MHRSa2NpNVNnUkhVWXJsV0NmeDdmMkdRaE5lbXhoUkR3?oc=5",
-    "fuente": "Data Portuaria",
-    "fecha": "2026-12-22T17:22:38+00:00"
-   },
-   {
-    "title": "Santa Cruz inicia el acondicionamiento de 64 kilómetros del ramal Puerto Deseado–Las Heras - Data Portuaria",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSlk1bDlKSTdBMUlIWkFUdDdsbVI0RVZqeGpBNHdOaUIzOXNpd0M5TF9RZk5rSHhWeDIyNEhLQ29TWFhzWXNKLVJHaWZiSXI0bzFGeVdueElYd1MwQ0xzRk5nUFhDQWI4YkNUak9ROVJNRXJ6REtZU29BZWN0cEpfbVFMOEhmT2M5amlHb1F2SG1LUG9yUkRPdS1pZEFOQnRSVmFzUGczLUgzN3RxYXF4a053TE1MQmtOY2VQMjFtQ3kwdmxBakRXVVpicHdnLUFLc3RaQzdR?oc=5",
-    "fuente": "Data Portuaria",
-    "fecha": "2026-12-22T17:19:20+00:00"
    }
   ],
   "Santa Cruz": [
    {
-    "title": "La Provincia destina $100 millones a El Chaltén para pagar aguinaldos - Ahora Calafate",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ2JMQVJzSTJnUVA5Zmh2NEduaFFxbnN4ZC11LWZKU01sMjZRSDBPXzBmeEsxa0pZUldZVy05X2hnRXZMS2I0X1R0YjZHR1UxTmdfaHBheEd2T1dfcEhIcEtNUWhUQmQzRnpxTURaZXVEOS1ueVdCVWJvVUdZOUhpRHRsMEpHZTRBU291TmVPN0ltLXltdzZCYjc4WDFhTm1CS3VDWDZGSnN5SkM2RGxQUFc4RdIBqwFBVV95cUxQT2UyZTROVFlCaFZrVGRIM1p6aC0zeU5IRmplQUNhZmdtWnFoRmJBS0FRU0MyaWJLaFJJNXduWTlvSnI1aUN3TjE2OWNmME55UWw0RTZrVGVoT202SXIwbjYzekpLNThkOTF1WEhYdDc2bHFJTEQ4ai1pZzhDWHJ5YmZCcnJmYjhwZTF6T3RsNE51QWs4TzZGc09UdWc1b3M5NXA0Z3p4NlltbzA?oc=5",
-    "fuente": "Ahora Calafate",
-    "fecha": "2026-12-24T23:01:44+00:00"
+    "title": "Claudio Vidal compartió la cena de Nochebuena con vecinos del barrio San Benito - patagonianexo",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZjAzU1AtWlNORDJKd2ZzME9KYTdhbW1ES1R0VTBGdlZxSUNoLWlaSVlnQUJvaVVUbXpZTjFnZ0NzVm1CQl9iUWk5cXlHVWphSE5udUJvRTRpLVh3U2ZiT25yakktWEdPU1BWampOM0RyLV9qSEo3SVV4Z0xwLXhzbG1sWXZBTUk1Nmh4ZUxGSG9uNEVGTFZIMmxVYmVmVFYxUWVkaUVUU01iS1I3YVdNYldCSFpRWkt3dk9FdDg3SG5IUQ?oc=5",
+    "fuente": "patagonianexo",
+    "fecha": "2026-12-25T03:52:00+00:00"
+   },
+   {
+    "title": "Vidal: “La solidaridad también es una forma de celebrar la Navidad” - Santa Cruz",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRHdWSjdvbndVUjlRSFBXYVJ4aU55WG9vdjZhaDZRN2FTcWtsTm1VU2ZtYkoteFdnMzYxSEF1NmhJT3VSM1E4N2pzdWpXeFRMUTJEdk5paV9IS1BCbl9BejVEdC1KTkhMS3JRNi1uLWxlbDNQQmtqOEZ6amNJVXJQOE9ya0FTX0pUZ3lCQnRYbEVjdm5ESlZKaTRwMU90cm5xazlBeFZrck5mVWhfOFhPYjlaa3Nna1Qwd25EaWZn?oc=5",
+    "fuente": "Santa Cruz",
+    "fecha": "2026-12-25T02:05:16+00:00"
+   },
+   {
+    "title": "OCA al límite: sueldos impagos, servicios paralizados y 30 trabajadores de Santa Cruz en alerta - Diario Nuevo Día",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQenRyRHVGbXBvTWhHNzF2UjZNaWVDR3ZubTd5UnlQVlhwdFA3ZnV4ODFMRTZEVmNXcmNvMU5OdlZ3YkJnU2ROUkplOHFvdFdlbFRpbkF5UG0zcThsbVhQZVVIem1HSFhUMUJ1SDRXc2lFSUNwRlJleFJNSGJLb1IzVjRtY2pCUGVBOTFacU1Uc2JwaFEyUWEtRXpudTlybTIxTktVMFIxOVdsZW84eWxXWGZzUjdrZjBteUkwUHF2UzdFc3VyNWdFR2Z1UWt1bzZDamx5RzhjWm9KODDSAdsBQVVfeXFMUHp0ckR1Rm1wb01oRzcxdlI2TWllQ0d2bm03eVJ5UFZYcHRQN2Z1eDgxTEU2RFZjV3JjbzFOTnZWd2JCZ1NkTlJKZThxb3RXZWxUaW5BeVBtM3E4bG1YUGVVSHptR0hYVDFCdUg0V3NpRUlDcEZSZXhSTUhiS29SM1Y0bWNqQlBlQTkxWnFNVHNicGhRMlFhLUV6bnU5cm0yMU5LVTBSMTlXbGVvOHlsV1hmc1I3a2YwbXlJMFBxdlM3RXN1cjVnRUdmdVFrdW82Q2pseUc4Y1pvSjgw?oc=5",
+    "fuente": "Diario Nuevo Día",
+    "fecha": "2026-12-24T21:48:52+00:00"
    },
    {
     "title": "Quince comunas de Santa Cruz reciben fondos para pagar los aguinaldos - OPI Santa Cruz",
@@ -197,16 +209,34 @@
     "fecha": "2026-12-24T21:06:58+00:00"
    },
    {
+    "title": "Despidos, cierres y paros: los conflictos laborales que marcaron a Santa Cruz en 2026 - Diario Nuevo Día",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSXdPalhRNm5fTEVoeTR4Rzk1N0NYd2ZCRHNxN0hOWG9lUWJGdWRiVnZLa3VrZHpHV2VKVm9QdGJBQ0hTT2VQTFNDQjVhWjRuVGZzeWF0QV9aX0xGaExpdDlLZkJhV0RqOFpja0FOclNzNkpPN2RKelQ5STZsemRkeURmMWFCNXlSdzB1Y1k3UXRyZklfSk53SFVXUGllQllfaWsyb0xkdENXbTZCeUpJVnh4cGF1VXNBVmNOc3VBRG1BeGtwM3ZhSkVYMDlMUdIBzgFBVV95cUxQSXdPalhRNm5fTEVoeTR4Rzk1N0NYd2ZCRHNxN0hOWG9lUWJGdWRiVnZLa3VrZHpHV2VKVm9QdGJBQ0hTT2VQTFNDQjVhWjRuVGZzeWF0QV9aX0xGaExpdDlLZkJhV0RqOFpja0FOclNzNkpPN2RKelQ5STZsemRkeURmMWFCNXlSdzB1Y1k3UXRyZklfSk53SFVXUGllQllfaWsyb0xkdENXbTZCeUpJVnh4cGF1VXNBVmNOc3VBRG1BeGtwM3ZhSkVYMDlMUQ?oc=5",
+    "fuente": "Diario Nuevo Día",
+    "fecha": "2026-12-24T20:27:19+00:00"
+   },
+   {
     "title": "El Consejo Agrario refuerza los controles de las cuadrillas de esquila que ingresan a Santa Cruz - Santa Cruz",
     "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPSERqVXI4aTM5b0N2cUJWY2hlaWNzS0g1OUZOTW8xeExfVkpZc053eXRfRk1CMXRUa1B0SF9WT19ocnc2SU9vcGxSQWJPT3FPNVVfcHdnV0EzemJRajhTVkI4NHJpZjRJcy14LTVlLVpNMzhMcWdIYlFjNEJkN2ZqRnJiMDhSTTV6Q1ZmUTJNSkVXSlZMX0VfbzlTNlBOdkZhc0JuTG5sM1lialllTGhiQTk3YVJLdnpSeVM2SVhzbFVVMTQzZnI3UWx5bnp2YWt4VE4wV2Zkbk81ampjX3A1RXVWYjUwWUY1Q3BOTzV6TzhLSG11LTRRaVJ1Q2plME92b1pOY2h1TlNlMVZLRzdrUQ?oc=5",
     "fuente": "Santa Cruz",
     "fecha": "2026-12-24T20:20:06+00:00"
    },
    {
+    "title": "La Provincia destina $100 millones a El Chaltén para pagar aguinaldos - Ahora Calafate",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ2JMQVJzSTJnUVA5Zmh2NEduaFFxbnN4ZC11LWZKU01sMjZRSDBPXzBmeEsxa0pZUldZVy05X2hnRXZMS2I0X1R0YjZHR1UxTmdfaHBheEd2T1dfcEhIcEtNUWhUQmQzRnpxTURaZXVEOS1ueVdCVWJvVUdZOUhpRHRsMEpHZTRBU291TmVPN0ltLXltdzZCYjc4WDFhTm1CS3VDWDZGSnN5SkM2RGxQUFc4RdIBqwFBVV95cUxQT2UyZTROVFlCaFZrVGRIM1p6aC0zeU5IRmplQUNhZmdtWnFoRmJBS0FRU0MyaWJLaFJJNXduWTlvSnI1aUN3TjE2OWNmME55UWw0RTZrVGVoT202SXIwbjYzekpLNThkOTF1WEhYdDc2bHFJTEQ4ai1pZzhDWHJ5YmZCcnJmYjhwZTF6T3RsNE51QWs4TzZGc09UdWc1b3M5NXA0Z3p4NlltbzA?oc=5",
+    "fuente": "Ahora Calafate",
+    "fecha": "2026-12-24T19:43:00+00:00"
+   },
+   {
     "title": "Ordenan el cese de actividades en un yacimiento operado por Clear tras detectar graves irregularidades - patagonianexo",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcmNQZkFKMFplaUdtakhhVUt6SWVfdjRjZmxDNUV6ckFmemEza1RoenFoQXNtdGt0MU1TVzhLSFRXQ1RUSEY3SWFYX1RqZHItakp1UHlNcE1kb2JJdHFPZ182WHVoanlzZVV5cC1wbzV5YzB1eFV0YzBIN3lQbktuN2dhMTQ4MS1IaEtGYlRVMUpWUEIzaTZaQXVxQ1E5Y0pVdmN5NVBUVWU3amNWWTF4TUlna3BSbU1DdHN5N0ZFLUFseWs?oc=5",
     "fuente": "patagonianexo",
     "fecha": "2026-12-24T18:19:00+00:00"
+   },
+   {
+    "title": "El Gobierno de Santa Cruz destina $450 millones a Pico Truncado y El Chaltén - Flipr.news",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWFRwUkhRNXZoN09QcUxXQnRRbHYtT2JoUVFxS2RVMHhBU2VybEdLb20tX0RaZ3Y0Z2JueUFPeHRHVFB4b1djQkFTd0FwMGQzS1VaQVZuOW5Ucm1oSkNFX0ZzTWFESzEtOWVVV3F2QW9pQXBZTGNCU2lndFgyNnVkSUY1aDlKeWFZdzdwSG9HaTBabERHRGR2akdmQ2xtcEM0VjFqRGZMcGtpZ0JpajVQVUdhOGxZSDlvbHc?oc=5",
+    "fuente": "Flipr.news",
+    "fecha": "2026-12-24T18:17:04+00:00"
    },
    {
     "title": "Volcó un auto en Santa Cruz y dos personas fueron trasladadas al hospital - ADNSUR",
@@ -311,12 +341,6 @@
     "fecha": "2026-12-24T12:07:51+00:00"
    },
    {
-    "title": "Vidal salió al rescate de los municipios para garantizar aguinaldos y salarios - La Tecla Patagonia",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRjVTYjh0MnNJZkUwazdSMi1oLWR3YkV4bV9IWTFiaUkxbkdDNlZQTmU2akMtcTV4WWNuZTc3SzBZRG5TZG9rOUZqUTdlTnhFQlNEdmlGQ0c5a2dJcTdZaFczRVdSdG9rRkJ1WWVHS2JpZnllU1BLbXU5YzhQLXh2TXpTR1VFYjhYOHQzZlhwS0JjOUprM0JsUElXM1ZSZzdwNG5xRjc3RDNDZHNFdHp5eTVzMTEzN0hSU3NtRENB?oc=5",
-    "fuente": "La Tecla Patagonia",
-    "fecha": "2026-12-24T11:22:01+00:00"
-   },
-   {
     "title": "Marcelo De la Torre será el administrador en nombre de la provincia, de una de las estancias más lujosas que poseía Lázaro Báez - Winfo Santa Cruz",
     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQYnRnMThKTFZRM003aGRMVDBIRThZZ3hMSUR0bVlOY3lQTjBSanMyWG11TUdqdjJtZG5TT2VEUU5Cc3U0cEtFNEFQcEFNMmdFampnV0p2SzJnU24ybGtEdlhtYS1LMnNLeU9DWjBiMThNMlNsZnhtRUpKWFY1ZXVicFhsRlFIMGViQ2NqbXcxTi1zM3h2dWoxTUkyYWdMcHgwQ1Q5bVE0MTR4MERfeGhFTEpDd1lyOUU5UldtVlJObThaSkN1c1VLb2FmTnE1eE9LWktJMENlbHItRFhleklQSUdLNWU3ZGZwVWlYVy0xcEdta3lR?oc=5",
     "fuente": "Winfo Santa Cruz",
@@ -339,56 +363,92 @@
     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQcnJNT2ktWTJVNW5xSkZ5VHdsVkJjaXVUOE1BTnNBQzFwUzFyaXB1T1pSbDV3eDJLNmVxQWI2VDNScWVlUElSY214UEo2ZnVCTDA4Q0tfZ3JRb253OUpVMzBhNE9rRmRRNHUxMC1qTzRSNFBlc1NvUk5wR3pxM3BGVXhjYVFkV3RFNXRFNGZMV3Rxd2pjYk55LVZsT3dVYVk2QUZyWGZqUzM4d0FlQ2dTcnRBVDduODd6MG9ubF9wUmlMc19Nc2xWR29ESnBpcFM0NUE1clpRdjdVMUJXZEgtZHVfNGd2bDlSTElrb0hBcmpvLVXSAfMBQVVfeXFMUHJyTU9pLVkyVTVucUpGeVR3bFZCY2l1VDhNQU5zQUMxcFMxcmlwdU9aUmw1d3gySzZlcUFiNlQzUnFlZVBJUmNteFBKNmZ1QkwwOENLX2dyUW9udzlKVTMwYTRPa0ZkUTR1MTAtak80UjRQZXNTb1JOcEd6cTNwRlV4Y2FRZFd0RTV0RTRmTFd0cXdqY2JOeS1WbE93VWFZNkFGclhmalMzOHdBZUNnU3J0QVQ3bjg3ejBvbmxfcFJpTHNfTXNsVkdvREpwaXBTNDVBNXJaUXY3VTFCV2RILWR1XzRndmw5UkxJa29IQXJqby1V?oc=5",
     "fuente": "Diario Nuevo Día",
     "fecha": "2026-12-24T02:06:26+00:00"
-   },
-   {
-    "title": "Vidal recibió a intendentes y comisionados de fomento y confirmó asistencia financiera para pagar aguinaldos y salarios - Ahora Calafate",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVUJDTnFGaTBlWmJIX3h0MTFFYW1Cck40NktIdlhkc0IzSFpNM0lDRFRjWndNaGRYN2tyLUdIWE9zaFRMdmFPT1BBbHIxakxzUXlyYnF5aTROUDFUcnJtM25iRDg0c3ZDWjY1ZWxBbnhreXdpVm5fMUNVSUp0OG82X2Y2RUMzZGlQcTF2RUtpSVRCbXU1Q2E1RGFvRnVYeFpLRkt6djJMdkgxUUlhRXhqejE3cU80TG03bVJDOWIwYXlqXzTSAbsBQVVfeXFMTkZhTHRBNU5zZmhETG9tNHBhZGpNbWo2ZkdzLVVDMW9LZjhzcWpYVnpWSVQ5YUFlX1c2Y3prSlNQQ1BZbTNVeEE3ZnZqVzVLZVVpVEdNX002NkhBREc5LWNpUkZhZ0k3eXM4c09WaGNZX0doUHVtMmU5MFZHamlXX2wtRElpQmVNb0F1WWdGQTRWSFBRbEFyRERyb2h0a0pCS2ZjSlUzZFRTRE5UVEJnOXhSSW1tNUxVQm5jOA?oc=5",
-    "fuente": "Ahora Calafate",
-    "fecha": "2026-12-24T01:33:00+00:00"
-   },
-   {
-    "title": "Antonio Carambia respaldó al SIPGER y pidió reactivar los yacimientos para recuperar el empleo en Santa Cruz - Diario Nuevo Día",
-    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQR1ZaRTQ3ak9LSm5NdUN2VEtaMkRKX29VM25wMHJUN3F3a0M2NHZqVXlyLWo5TGZfemhHY3hJZFNCZTBPazdVODMwZ2k0R0hxbF9uaU9SNmprNlV2OFlZQkhoX25qc1Y5OWZadFJwUnJpUTNyeFlpUnhsSmREbUx5UEtpal9ERm9GR2c5dGNlMkZrQktOWHZ5Z3ZtZEt4ejJIRmx6NXFya0ZBSUVHSDRKTHBkd1pfZkczV1NUZjZqWWJlY2VHT1BHZU1Yb3A3aUw3V3NRcEVoYUZKbGlnME1CSWN5TnQ0T18wTlU4M0RUONIB7wFBVV95cUxQR1ZaRTQ3ak9LSm5NdUN2VEtaMkRKX29VM25wMHJUN3F3a0M2NHZqVXlyLWo5TGZfemhHY3hJZFNCZTBPazdVODMwZ2k0R0hxbF9uaU9SNmprNlV2OFlZQkhoX25qc1Y5OWZadFJwUnJpUTNyeFlpUnhsSmREbUx5UEtpal9ERm9GR2c5dGNlMkZrQktOWHZ5Z3ZtZEt4ejJIRmx6NXFya0ZBSUVHSDRKTHBkd1pfZkczV1NUZjZqWWJlY2VHT1BHZU1Yb3A3aUw3V3NRcEVoYUZKbGlnME1CSWN5TnQ0T18wTlU4M0RUOA?oc=5",
-    "fuente": "Diario Nuevo Día",
-    "fecha": "2026-12-24T01:29:18+00:00"
-   },
-   {
-    "title": "De cara al 2027: Santa Cruz ya tiene 17 partidos políticos en condiciones de participar en las elecciones - Diario Nuevo Día",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdU9Db1JsUnI5LVdLdkxRX1VqQmEzRV9tSldYODJOb1M3SDFLb29aUFp4TWdIT3Y4SVZFZEpYdF9jNExDWWN0Yk96NEN2eGxkUUhSYlJIa0o1c0xtT09INGpfZEs4T2I3bWdsMF85VTZIRy1WY2kwYUlzV0c2RUpFOTU4aUluUThHTGcxdEcyRjFXd3RpX1owY2FvQXVjbkt1cHA0bHlfWFZzaEU1aTZUMENBZnVhTDV2OWREUW1kNGluX3poQkp4bDZSWW1XWExIRjh0cmtqUldhWjZxTjA5aVRMVQ?oc=5",
-    "fuente": "Diario Nuevo Día",
-    "fecha": "2026-12-24T01:26:02+00:00"
-   },
-   {
-    "title": "Minería y petróleo: Santa Cruz informó que supera el 82% de empleo local, pero todavía no alcanza el 90/10 - Diario Nuevo Día",
-    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOazQ3c3dtYnc2NVB0bXFfZmljT1lWWTV1cnZxcjIxNmY5REphX0F3cmk0aE5LRmU4OTJGUW1tQUw2X1k5OXFycmFnaXhyQ0YzZllTUGtvcDNQRGREcDd2b0Y4cXNTd2FtSklfUVlzVzVnakFUY3FZYVd2alBNNjl5UU1EZ0V4YlYtVVp0a0t0RmN2MzEzNXJuNjZmWC02TDFBcUxMbDluajFHRUhydDVoWVFUeG03NDhBYzV2X1p4b29oY3hCNDZRSFVUaGphRWdRRXE3R1FyVEsxVjJ0MkVBRVVpUnppeFVW0gHoAUFVX3lxTE5rNDdzd21idzY1UHRtcV9maWNPWVZZNXVydnFyMjE2ZjlESmFfQXdyaTRoTktGZTg5MkZRbW1BTDZfWTk5cXJyYWdpeHJDRjNmWVNQa29wM1BEZERwN3ZvRjhxc1N3YW1KSV9RWXNXNWdqQVRjcVlhV3ZqUE02OXlRTURnRXhiVi1VWnRrS3RGY3YzMTM1cm42NmZYLTZMMUFxTExsOW5qMUdFSHJ0NWhZUVR4bTc0OEFjNXZfWnhvb2hjeEI0NlFIVVRoamFFZ1FFcTdHUXJUSzFWMnQyRUFFVWlSeml4VVY?oc=5",
-    "fuente": "Diario Nuevo Día",
-    "fecha": "2026-12-24T01:04:59+00:00"
    }
   ],
   "País": [
    {
-    "title": "Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuperemos las Malvinas”, dijo el Presidente - La Nación",
+    "title": "Notable aceleración de la creciente en Puerto Reconquista. Este viernes está llegando a 6 metros!!! Fotos y videos. - ReconquistaHOY",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZVJ0UjlOQlRrbV9OZ1NuaEZxUmVmUGYzOU1xOXhMSmJzWml4N1AyWTFTN3R4MXNBTzV4YThTejRwZk80a1JCV0RDUEMwZ3BxdVNkR3NCQWNxTndHSEJwQWRRWHdtanRadU9iQzEwM3Vfb09IQVNwNVVkSy1KdnVtSDRLdU1pdnBzMm80MDZXN0JiWHdoRlZ3SlBoSGtoR2Nxam1FdDZBeUNzQmdjbVM5WXR1U2RyeDRtTk9oUDJ0YTB1TF9rN0p2SW1IYw?oc=5",
+    "fuente": "ReconquistaHOY",
+    "fecha": "2026-12-25T06:57:34+00:00"
+   },
+   {
+    "title": "Impactante show de drones en Hong Kong y Emiratos Árabes: así se celebró la Navidad en el mundo - La Nación",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWEdTajF0bkdyS1g4U2FMVk5qZlY1Zjh6ajFYcG9WQkctcnFTZC1wR1Rhd25kVlpUSFJxWnc4RUw5SGRwbzV0eWY4QXlzeXVUZU1GMDEzTVhKMHk4elpsdkl5d2w2elBMRVlzdVNYZ1JkYzQ1R2oxWWZHclVXT3FZcnNCT0Z2aWV0RURSWHA4V0dQdi15Y2F1NmM3Q3FHVDFqbV9SWm4teEZLM1ByMENJdmhnOXBsV091d2M4UUwzbmdxOGc1MXJacWtWeWhwOGtUWXBlUXlUSWo?oc=5",
+    "fuente": "La Nación",
+    "fecha": "2026-12-25T05:29:00+00:00"
+   },
+   {
+    "title": "Los espectaculares shows de drones para celebrar la llegada de la Navidad en el mundo: Dubai y Hong Kong, impactantes - Clarín",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOV9CVlA3a0lPVUV6VzRvT1FqNnFjcGRLWGtEeWtrSnZyU2ZXUWMyWXJ6eDZKdGswa2ZOSWNMTlhzNDloakhkSVJPcUZTZXVtY2ZfTHVZcWdaZ1piNDRNT1FrTTZMTFE0dG1IRWZuQ254V0ZMWFJRMmZvRnpDejBXaUVTNlJIemNUSlM1dFNsMjd4VmFVT0JJUHJ3NGFsU2lrbkZMcHUyOGR4Q2M0UmVDblRZMDF3RWwwVER3eUVWdUNtZlVobVlyVDhFZE9Ddw?oc=5",
+    "fuente": "Clarín",
+    "fecha": "2026-12-25T04:46:42+00:00"
+   },
+   {
+    "title": "La PFA detuvo a un policía bonaerense que vendía armas ilegalmente e integraba una banda que robaba vehículos - La Nación",
     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVXRENUdkTmhFTkcyemFKVFlUNWpzdXNScWZMU2JBX3hFQXNMZFBPVWdUX1B6alRJb0xDdFl3ZW9TdXFfQUpfWWs1UTlvLUZQVllOSElueDdaOGJlejNfQ2FOeDR0UW9JYVBfUDNNYWpCQktOT2VZTFl6aEFzSmhHZGM1b2xad3Bwem1NdE9MTWVxMjNjdHZtZF9NdWpMNldjSngzQ3RmaU5RZWZUUS1oOWlvVXBiOTRHRWNXelZycFdtdjZjSTNsbE9sdnBuZk9pWnlIZmI2TGV3WTFrNjVJag?oc=5",
     "fuente": "La Nación",
-    "fecha": "2026-12-25T01:15:00+00:00"
+    "fecha": "2026-12-25T02:53:00+00:00"
    },
    {
-    "title": "Faustino Oro rompió el silencio tras la rectificación de los premios Olimpia: qué hará con su distinción - La Nación",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNblM5aUdody1uNWNiTl9KLWxSLWtzNXJvbDVqWk5xSUgxSlJ1dkVRalBCRUduLWVOYW80NGxyU1RtNjhMVzNBQ1BOcEhHeFBKa0c3c2ppb1NzR0g2c2U3bkcyRGFOVU4xNkZqSUNNTGtFWkNwTHREdTVwVkl3UWNSS0VjYXZOX2pva255UTN4TGhyZy03WUxxM081M1czMXEwX0pMbFpyeW9OdjZYcG9qdUxBS0lLOEN6Z2hyTGFXalJVX2FWNVo1YjRwYVI2bDdEVHpKWnZtTmp6UQ?oc=5",
-    "fuente": "La Nación",
-    "fecha": "2026-12-24T22:42:00+00:00"
+    "title": "El truco para enviar un saludo de \"Feliz Navidad\" por WhatsApp a todos tus contactos en pocos segundos - Minutouno",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMWtrbXBVa0JEWWxQbHl5V1FQVkhiSk1YTmtHNkt4NmNDQmppLXFLVXlfSmJjWkVEN0xnQzhVblpuR0VnemlhQ1VtU001TGNpYndqOTF4Z1NwTE9jTzY2U2RwbkZ1QkVpRmtrdnRMUE1NRDRhS2x3VHZMQ2QwX2lmdDJPLWpyeHdmemkzV0NTWnJLN0hOVFdkbVhVVDNWeWxZSHljMjZPbXNwTURSR25vb2dzUVplWHBob0JIUTFZejJBd9IBwgFBVV95cUxQMWtrbXBVa0JEWWxQbHl5V1FQVkhiSk1YTmtHNkt4NmNDQmppLXFLVXlfSmJjWkVEN0xnQzhVblpuR0VnemlhQ1VtU001TGNpYndqOTF4Z1NwTE9jTzY2U2RwbkZ1QkVpRmtrdnRMUE1NRDRhS2x3VHZMQ2QwX2lmdDJPLWpyeHdmemkzV0NTWnJLN0hOVFdkbVhVVDNWeWxZSHljMjZPbXNwTURSR25vb2dzUVplWHBob0JIUTFZejJBdw?oc=5",
+    "fuente": "Minutouno",
+    "fecha": "2026-12-24T23:15:00+00:00"
    },
    {
-    "title": "Dólar: pese a nulas compras del BCRA, el oficial alcanzó los $1.630 y las reservas rozaron los u$s53.000 millones - Ambito",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUHFSTjFyQXFuRDItYURHTXBvSTZNdXJRS1NWNFdLYmpWN2JETWlYZTVZa21yNnB1MERHS0RublM2RmJBZllrbm5pWUVYOVB1N2NSVVhNNFU1SzBIMm4xT3lXVTFCa1VBcjB4VU9sZXAwRHFZRHc0bFc0Y3hieDhCdE5QTXc4aTZBRWRibmFiVXAxUC1oRzkxYjU2ZWptakt1akQ1QVNxb2VLcmVsVXBQVzBmQ2RMaDE1dzh4d2FtZFd2TEtlU0VtcklMV2JkSTd2SWh2ZGRQdkFrckhtbHVN0gHkAUFVX3lxTFA2LXh5cW44QU9fZkxEdS1VS0Z6WVB0NUlKdTE4MnIxMUZXakZsby1Mb1BId2lIX1FyaDhIUnY5UF8tTXNkQkxNeGxkSXFrTFdyNnM2UVBGYzNlWnRyUW1EUlgyQ19BOVZwZWZnM2loOHJBZ0hzUF9ZaUJqd2hMV2xEU3lXRFo0UEdGbml0VzBzRDhvcmNRVkg5LWg2clZPc3F4UDRBR1NsT3pGZXlqUFh0RGVKS3Btc2VpQ3ZXQ0NwVEhaZ2IwLVp3U0N1WVJEdmdtUkk4ZUNYVk5Ob1pmblNhZXpqWQ?oc=5",
-    "fuente": "Ambito",
-    "fecha": "2026-12-24T20:37:42+00:00"
-   },
-   {
-    "title": "Trump amenaza con una posible invasión a Cuba “en las próximas semanas” - Página|12",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWUoyR0xERERvSUxGaGJmN0ZLX09kYUJGdnRzSDBhOUVIQklGWEVYcmtEeWkxYWxSV2hGbU9UbjhXZWRXcTdkRTEtRUhFa25iaWExektMSWRUZ2hpSzZYSDNkMldKUlA5MnQtVHhna3l3ckRrWmhfa1MxT2FqeTlEV0RVcjBCQ2ktUUpvTGtLVW5FZlBPaGNyVTBUbTUyTWJGNWJDc0NVN0d3ZHVRZ2FOUTBGTHNBdlZf?oc=5",
+    "title": "Faustino Oro anunció que donará el Olimpia de Oro al club que lo formó - Página|12",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYWhmY3JpUGF1d19scVFTZHdjV3dTOUFCcm9uX3ZidENMR2dCeGVJQkhNUTlPTXFXcWxBa0wwSVh2dlY3RmVtZ0VTU195YnAzYXdpT3JncVBVTS1xN0VSMUJaNlEtaGlvcVFMbUVxQWx3VEFVei00cno4RDJaTGp0RFZwVl9Va3FOZGxrR0hfY0VUTVNaTW9ZaHFfNnpFUXlfeDItY1lrUUIxdUJka3Vv?oc=5",
     "fuente": "Página|12",
-    "fecha": "2026-12-24T20:27:02+00:00"
+    "fecha": "2026-12-24T23:01:27+00:00"
+   },
+   {
+    "title": "Jake Paul fue noqueado por Cédric Doumbé en la Navidad de Dubái - Olé",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUm5NeXQ5ZkJiYUp5NjJKdUdYUnowdlh3VXF4NkhIUnhYWHpwVjY4dk51X3dOUzQ3NEFheUdmQnR1TWtPN1VHY0JhWnByQ1E5czhjRThkZGR3bkNrNThfb2lrM2Uwc2xHdWRBMllXemp5Wm1hMkNreHVXWURrSG0xLVVDLXA3dUdCelV2U0FpWG1TbXM4LUpSSkNrdzhyWmQ0MnZQd0FFX2RFZkZqQ01QUEwtVlc1SFhQSUtpQWdHQdIBxAFBVV95cUxQRHNzN3lUMTU2cnp1NmJwSVZlVnZuTEhnMnRLUnlwWTJiT01ubWlFdHlEMWhVYkRTZTBpRmVFNkc0RlFHdmV6RUd1Q0lzQnRXLWZSa0xnMEZiazRQWjlvd2FuUjc1MGJMcTJXanBqdkNvWUcyS3VDNTk1ZzN1VFFpeEFMVHp2cUkyLWZncEtQUDJha184UHhCUHVnR0YzTjZvSjZDdkZUYktvUTl1eFRxcHoxZXU1S1g1dktmbF9aeDdmMG11?oc=5",
+    "fuente": "Olé",
+    "fecha": "2026-12-24T23:00:47+00:00"
+   },
+   {
+    "title": "León XIV pidió en la misa de Nochebuena que la paz de la Navidad llegue a todo el mundo - Infobae",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVU1URzltakQxY1hLX3R1cmtkTWVSUFZqcWV4ZmV3amJFZ0hkRGE3c20xaW12TE81Rl9lTk1tZXdkdzlHeTlZMk9xbjdvbDV1S3BibHQyUnpKWGh5SG1xeXprZHVGeGVzZFh1a05pNnFCS3hiTEd3Sjd5WFJ4enFmR1JpbkdrSjk0dkpmbGpwcEk2R1lxRUdOVjViaVV5QjlJV1FaLW5aTW5oOEo4Y2wzd2JuSHd3bUVodkVDSXRlX3UwMEVWaUE1SWwtdlVTR194N2Rz0gHuAUFVX3lxTFAtTkMzcVk5b0tobEQzSDY4aVhsOVZ5dl8wYlRTZFNvaUg4NEFndG9sRG93NU9oWjdKMUlGSW9pc1M1V3NqS1dUUE1WeVRLVGpxRTY5dTMxMDhTMzgwdGQ5dXcwUklQSS1yLVBKaXE5MDZsMlhzUFVacURNcktlZFlFdG5zaHJMczd5ZUZpQzVOUWVaUGlNZDhBa0s4ZnBzN1BfUnFnMVpRNGhMaWUxd2hRbmJUbGdSdGswYVJzNjRlVmUwYU5fOENxZXR3N2xMdlgxbmZPRlB0aVhnMkxlcnBWdERfLXFvUlQ2Y093LUE?oc=5",
+    "fuente": "Infobae",
+    "fecha": "2026-12-24T22:46:00+00:00"
+   },
+   {
+    "title": "Nochebuena bajo alerta naranja en Salta: desde qué hora se esperan tormentas - Qué Pasa Salta",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcm5hNTVSb0ZaS3B4NVM3WDFKNmhpQ1cyTk9qTHpWZkdsOHFvcHE4V0pMNlowZlJibjhSWTV6b3NyU2pMMGFWOVpRSU5JSjVXV2FraEdlQlVOSU5GUDJGekptNjZxclBLU1ZkaUFLRGJmVlQ4Ry01MmllV1ZIVGU1dmdTeTFmQlJZaEU2T2hBd203N1dOOEJxcUJCQUFHYVJVQmREdWJmUjlfaURHcm5YQUpfYUxQbGdmSUVNWHN0WGxPUDhTUUE?oc=5",
+    "fuente": "Qué Pasa Salta",
+    "fecha": "2026-12-24T21:53:12+00:00"
+   },
+   {
+    "title": "Dólar, reservas y riesgo país: así cerraron los mercados en la última jornada antes de Navidad - Diario El Día de La Plata",
+    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNRGItQTlvdmk3SFdpbDNQc0pDeFU0anZZbEMteVFDUS1WM0ZUNHpoTXV1Sk43d3NiQ3Zmd3dER1BYQ3hHNU41ajF2bjVhZ1piTm0xUGtSNUh3VmNDWVFyNk5RemRqM25EcnIzRTVkcG9nT1RCSkxhVVdKUmhyVGVvSnRhN0N1aTl6a3U4OWJpSDBTVEYxMjNfZllxc1EwVFUtVVJJNUpsOENOWXRBTzA2V3FoQVFIbHZGcm5kUzVNS0xBcTJPTFlnZThDOG9WZ0tWb3FLdXpaYlFFQk9icmk0WUtwcEVUQmU4YWxReHhDemp2dXpENHpaSg?oc=5",
+    "fuente": "Diario El Día de La Plata",
+    "fecha": "2026-12-24T21:47:19+00:00"
+   },
+   {
+    "title": "Dólar blue hoy: a cuánto cerró este jueves 24 de diciembre - Ambito",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV1pqRGY5Z0lUS0FiYW9uWEFpanpDQUNrc2dXVWRxZEhITDR4R2dFOW1KTTRxdnVZaVplWHMxT0lkQjVnaUpHZWt4WUpQOF9nNUFGQzAyVDR2VmhDTTJ2QmFwRmExT0RDTkxCNmd6cHJabjMzOXpKOUpMNUY1dlFGTEdkTHhHUU9fNmlSWkg2Xy1mcEJiVlVIcdIBngFBVV95cUxNMm1kbVBDYkh5Tl9zZ19TRVVkV1BLUWVuc19HbFlxdng3eFFoeGx3MzJ1b3N1WEVQcDNHSlNUamdzenFwWm8tcjJ6OEF5ZDJNSzVWSGFEZ1FvcnJ6VVdMa1JVYWMweG9vUm8zTEFxRjZ5NEFCU0Q5TF8wZmdCTXlTQTh6UEtWeTZWYzNXbjNOanhlRS1SSk5RSzdJYi1iQQ?oc=5",
+    "fuente": "Ambito",
+    "fecha": "2026-12-24T21:21:33+00:00"
+   },
+   {
+    "title": "Navidad en Entre Ríos: cuándo podrían llegar las tormentas durante los festejos - Elonce.com",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUjN3X1g5OUQxMHFpT2cwMUpNTEtUcENnYThuc1hHTTNKS3hteW9FWl9OQlc3ekRyMkZuLWJDbEM1WEV6dGFBUVhXNGFvUUVLNngwQkRlWnRoLWhtZ0ctT19TZmUzYU8xVWpKbTNaNFpVRmdaM3F0dHo5QmJ2Y0FDNkNnLWNrMUIzSVlISGdfcTRrSmk2QU9EUktpN0ZIeWFnQm9RaUNHdmFISWVGMTM5OURpd3bSAa4BQVVfeXFMTzVsMWI5OHlNd1c3ZDhmLUt3UjE2UmliU1JrbDhtTklwOExqNXN2SWVsV0VrbjdyX0tGQ3EwMS15aUtYTHBaU0FZSnpxcVJwbXNFbmlJQXk2VlF0UW5za2JrS3d1THVtUFRhQ0NWcHRHZ0FjNklPMmF6WHR1enFWeE5ybDdNNVpBeElfMkRnVEMtNC02SHRaR1VSVjE2Mk1WRnpyOXItc1BMa0tMM3p3?oc=5",
+    "fuente": "Elonce.com",
+    "fecha": "2026-12-24T21:20:08+00:00"
+   },
+   {
+    "title": "VIDEO: Así se ve desde un auto el nuevo recorrido del tramo habilitado en el viaducto que une Cipolletti y Neuquén - Lmneuquen.com",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYTVQUEZST1NsbkxwdmZwa3Vfb0pac1FVX19nT0l3ZnY0TVhaa281OVprQWV0YjJHa1NpTWsxLWNaT1ZWOG9GQWRreUwzWGo1YTNNOXplcml3ZzU3blhiUWEyMUpMOW1mSVRvcDlURXJ2ajdpUERsOVlxUzZsM1B3NjFBRk41b0R3bTliRmpBREx3YzFjdElMMkJOeEtOV1FLRHBMVlZQdFFNYUZzQ0txZy1LSGo1ZnYxN0pkeExCRmU3UktzR05nWXR4MDdFRFNQTWU1NmNn0gHbAUFVX3lxTE5pbkNoUnNHcHdCZDRPZkVSREE2RTFVYWFrbjA0VUZtSzR0dnRnbF9jVlhCVWxLUmREaXFjcW1kTmdyT2NXVHlycm8ya3dNeGl0aThFS3RkbkVTNjc5MWVsN2l6YkxWTVFJczlQZkx1TjBMWTkzeEE4VnJtLWVLMENPWmFtSE8xTjNXd1ROVURqejZGRkNTeF9XRks5MDB5blZsbnVxQTVTckFCN2FlTnd4amcwU3AwdG1ZdkN6YXYtdGduMkpRbmhEY3ZxSS1jZkxldC1HcGRLVEtKZw?oc=5",
+    "fuente": "Lmneuquen.com",
+    "fecha": "2026-12-24T20:50:00+00:00"
+   },
+   {
+    "title": "Tini compartió fotos de la tanda de baile de su casamiento con De Paul: disfraces exóticos y show de Bizarrap - TN",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSmY1M2FsRjZVbk9iSW5oT0t5NXhjNlhxd2NmSEpGWWRvRXZIUXNhalpVVllMM08zVGhiZnVteWdsSUQtOFhOcXJmRlNRU0ZiZXhuVHhiX3RjRGZXME1JbU81a3FVdUVuZWpEVUcyVGk0a1UtMlJ5WlVQNTVnUXQtaFMtMkhUNi03Y3hUb3JfbDNXdldCZ1NuMHZ6cDNVemFURERKVko0UVBPQ0pGWHdpRklKZjNKZm1ORmdPUUNIbWJGUmxFYWs3YUt0TVBhb09OcmNhUmM1ckNxcGFtb3ZTX1p3S2JIZ9IB-gFBVV95cUxOMC0tT0JVa1M3OVdFZkxfdTVlMVFQbGlreVR1YU1wQnpnRkEtSlgxeTNBb1FCWlJ6WldLNkpTMlNGemxJVDFpamo3N1lYVURrX0o4T01Xc0ZOT1pXSTlTZWVPODlFRVhRaFk3dmwzU1lybVEwS1psc0pURGlvZDZPVkNRaFp3UEdSSFpiZ2lpRzROUVdLSzhYb215ZzU3em5WZjhLTFdscDlaR1FRZDYwTWFhNm56VG1td0M4ZlVhNTJ5RnotRTVFVTFDNm5uRGdBbGVXTENMdGNhbF9vNkdmR19TQmwwQm55X2sxdTEzdWZodHg1cTU2dEdR?oc=5",
+    "fuente": "TN",
+    "fecha": "2026-12-24T20:29:39+00:00"
    },
    {
     "title": "La NASA restablece a comunicación con la nave Voyager 1: cómo opera a un día luz de la Tierra - Infobae",
@@ -397,21 +457,9 @@
     "fecha": "2026-12-24T20:27:00+00:00"
    },
    {
-    "title": "Las acciones y los bonos operaron con leves alzas, en una sesión positiva para Wall Street - Infobae",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNW13ek9haUJyRGVuZTR0a3J1UWNCTndkeEY2ZlhWREw5QzlrMExjX3FrVEQ4djFlMWVuTm1Sa2xFNVhLRDcxVDBDcVpva3ZITTFhQktsVHU0S0dXWXByaXJxUkJTMGtleGhYc0dqSlU1b3hTbUx2RW9na2k0SGxKeEVCNDNmQjBIaTdIWDJPRHVxdVlGYjFHaEdYUklFT1dlOFlpQ0lfVlV0MEZCZi1zT2g0Ni1mdHNvUzFEQnBGUkdpY2VEbXFTd1Z3Zw?oc=5",
-    "fuente": "Infobae",
-    "fecha": "2026-12-24T19:39:28+00:00"
-   },
-   {
-    "title": "Javier Milei pasará Nochebuena y Navidad en Olivos, sin actos públicos ni agenda oficial - TN",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQlFSRThmenZnMDlFQ0N3Ym5YTG1RV19CUmZZbkFzZjhNOHg5UUJSTG1VQWpULVoya0NqekRpS096RVFTem1SS1FXaGMtMWJJdUl3QnJtNWpMM1piaVFGZ1RjNFc3RmhrRmZXZlV0TXB1QWxMREhvaHBKVFMwc1ZrQngwVVpWNkZEeEVmQ1pjYVVWaDhpZGUwczhWcFpfWkE5OW1FMHFWRDYtNEZVR2JIb0t6ZG43R2hUYzlZbWZvTnVKYmlN0gHYAUFVX3lxTE9BZ0pZNS02SmRmUVRoM2dqU2ZuUHBXVk5sbGVpSVFBQzJxdTBIQU01b0dnVVcyeFVDTUpuODMzYlptWTBDcXlXUnY4Y2Njb3oxa0JKMlpvdV9BY05NSWxSdlZwZWNYaFBnNUExSU9aUHR6dUVDYUxrQ1otX1pBaGRuWkthUmI5QllZQ0FJTFZIMWM5QlRKbm9LYVZ2bVBIc050WkNsZnpuQmw1NThwTjFLVTYyRGxoQTRSZTVael9VazNyU3ZwQ1Q1Y1RDZWFWUU5CZFpLR2xzNw?oc=5",
-    "fuente": "TN",
-    "fecha": "2026-12-24T19:23:38+00:00"
-   },
-   {
-    "title": "Un estudio estimó el estremecedor número de muertos que dejó el doble terremoto de junio en Venezuela - Clarin.com",
+    "title": "Un estudio estimó el estremecedor número de muertos que dejó el doble terremoto de junio en Venezuela - Clarín",
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTnJaZWd0SDVVaTRyLTJPVjdEX1Q4YS1LNlZTc19ES0VRQWgtQ201ZUM2VVhUNkFyc0FGZHdXSEo4UUoxXzlwc2NRSGhmSmFHckQ4ek55aW9fa0FiYnJPajVlNDRNVXBBdzVmNkZtRnZpelp2WnNSSzdsckx3aUtWZkdONE4tOWlnVWQ3cW1kT0hMclotUjZYY1RyanVQVGhWeEw4WkEybmxMUFdlVDByN1dVX3JQWnpvZmNOb1V2eTEyd2Vu?oc=5",
-    "fuente": "Clarin.com",
+    "fuente": "Clarín",
     "fecha": "2026-12-24T19:17:55+00:00"
    },
    {
@@ -421,16 +469,22 @@
     "fecha": "2026-12-24T19:13:18+00:00"
    },
    {
-    "title": "2027 será el año Karadagian: habrá serie y película animada - Página|12",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOFM3VlhZMGxGcXdyZm9pbDlhYmJDSkF1NDdaNXBFenQ5dUExMDVDZm02UjBKcGYtYVlDeFBvYWZ0blpTaF9oQlVmS3FZZnhacml2S1NPYklvNUNSeGhtM1VRSE56Q2VGXzFjZ3VUVHZjaFZDRm5OS2ZnU3F6MFoyU05KNjhzYWpmZ1VpY280VTVvcWh2VkN2TXhsZWliX1E?oc=5",
-    "fuente": "Página|12",
-    "fecha": "2026-12-24T19:05:54+00:00"
+    "title": "Christina Sandera, la mujer que Clint Eastwood eligió amar lejos de los reflectores durante diez años - Infobae",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYlhtQ1hlY0hIRVE0cXJwTEZnRDd4aHRhYjNkNy1YM0cxaHF5UGplbVRUOHlJWlRKOHpMeDA3YTlBNk1WbEthbm5iRWNQRmpoWm1RNVN1Qkd4MUk1MXJVS2M3TnV4eWJtcXFsRC1rc2F4NUE2Ynpfb3otWVpReUdZbDJzYTVnbHU3MjFKMW1wWlJsbDB0VEhfMzV4blNZMlYtWExQbEczVnc0NnhLZUduNDI1U3hmOHA1VjJuTVlhTWpKcG1mcS05TC10SXpWOHhEbjFWSmljUVdvYjJ6aWNwUzgycGY3Z0XSAYICQVVfeXFMT0ZadlBsQW1nMXJ0SlQ1WWZ4MG8xY0lmVXVraXVJdXVOTE5XckxCaXlUNGxNSEQxSDdZNmVLamV4OUNMcFVwS3VaWHFYcklhaEdQcnRxM3AxYzVvMEFyUG9zSE5SX2VSNTZDdVlaY3Q1bnpzaEZvWVdUSUZEMWdZVWVvM2phT1ViZzVZTWhuaklkMnQ3XzFJSmhIb2F2alRSVlc2bTROVjBtMGpBNHhBcUFOVV9Ea3k3Z1NZWEdFdVM3SjIwNWgwRUpWWXhDOGQwNTVBTjlQMjdvdGhGWkRzYWI5b0FTWDNoaTFZSmpsdzZMb3RHVzRnWEUzWlQ0LTBaeERR?oc=5",
+    "fuente": "Infobae",
+    "fecha": "2026-12-24T18:49:00+00:00"
    },
    {
-    "title": "En un mensaje de Navidad, Andy Burnham reivindicó la autodeterminación de los isleños en Malvinas: “Sus islas seguirán siendo británicas el tiempo que ustedes quieran” - Clarin.com",
-    "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPLXZ5ajVPajJTaGZMSjBVZWVHQ1Q3YjJjeUsybWRMZFR4bDl5UkpHMFFJNUx1ZENUQ3NMT0ZjalZOUlU4U2wxaUI2LVB6REpBVEpkNnh3TTNmem9XdFhsc1lVVzVyNjdpWVhVcGxZeXo1MERUQ0Zmcnl0c2dtbW9ZVVIwUGFmMmZZaGpSM1FmekFNSWkxSlpYb2xSUWhVM1FobXhKa2lkS251M0xKUTcwYzF0NnJEWUJvNnBnV2FxZDN0QTAyUVdnX1VPLVRlOFhvZXZaU3FtUkdsZkhWV2NuOVQ3Tk1XSFhtdG5GQnIxTFBUbDJqSmdkY2JqeUZ2cGZyOTVPQzhDQ243WHV5LU5VVmdGWFpFTVlZ?oc=5",
-    "fuente": "Clarin.com",
-    "fecha": "2026-12-24T18:37:10+00:00"
+    "title": "Chile ordenó la clausura de la mina Los Bronces tras la contaminación del río Mapocho - Diario UNO",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORmZucEdDZzBpSm83Rkl3RkpKUHFLTU9La1NNelJkWEZkX3Z0N0JVV1ZSM3gyZWdxb3hpZkc1eWNqNG9nQjRnSHZLc0hwTVVxd3lMRkhSWlgxT2FxbXJmalVPNW5nQXNWY0t5eEdmTTBranFKMndFNlZwbVFxUjNGM1J2ZHM4Zl9wYjJiUEhNYWZiZWJWczBWdmdSeTdOZUt2djc2Y0Z4d2dsUFNUSHJJRmlyemlKM1FxeThvV1dvUFfSAcYBQVVfeXFMTkZGTk9YSURaSjBFY29YM2FIeDQ2WjNWR3VVMjBuRGxpUlJTZy1xdnR0SHFPZ1cwOURMelV5cjN2d3BLMWRza0dza2RxbFBMb3VfNENzZEp2ajJPMzdOa0RtdWF0TXZ2eWRiQ3JRdUJ3bHNub0JuV1pIUEM3V2VHTlBSd09KZ0xlbXg5QzVTMTRmQVZGdTlMQmItbHVmWnh6am9KSVFvRm1WUG96RU5wR1ctajlaVDVpM0JsYXdPb2s5YmFZdEJn?oc=5",
+    "fuente": "Diario UNO",
+    "fecha": "2026-12-24T18:04:00+00:00"
+   },
+   {
+    "title": "Wanda Nara estalló y abandonó MasterChef Celebrity tras un picante comentario de Damián Betular - A24.com",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOV0cyTkY5cDZhVjNVM19qVDF4dWtoRzU4WDZCMGk0a2FITm5ScEJwclMzMTJpMS1VbW9aZmdSa2JDTXhWZmk1LUNxX1pUdTVCS0JPRVltZmJXV3F4dzNHRzI5TkthTVhvWEtqc2RZQm1XUHpMWVNDSjBFeWZiU2RNUm9HOWIxYlBvNkpyeVQ4OWhneVJnNk52c2lNdl9nd1Jnb3E4alJJUHVnOW5UMjYzR0lnRUF0empFOXc3V3I0WFVzd2FIRUc40gHMAUFVX3lxTE1xS0dHb0RET3g0eW8xOHhhRVpXRzZGSWdYNVlOVjdPXy1vWFpIdVpVTGhCZkZCckpaT1ppVE1NdEpLOWJQQ2p4VnAzNi1iU29wZ0tqLUsweHBQbzZyWWxMcnVhb3FnQUZpQ0FZOEczNnItS3J4LTJsQkhRRHBNSVZUcVhUNUU2ZmE1MTlsc0N0cUh2SDh0ZFg3VjExTHJmNzNNUkNBYkFQNXpVbVVBMGtoTl9YazlINVNWREpnNjJhQVl5VHpHY21WYThocg?oc=5",
+    "fuente": "A24.com",
+    "fecha": "2026-12-24T17:55:22+00:00"
    },
    {
     "title": "El Covid volvió a subir en la Argentina y la positividad llegó al 44,4 % en diciembre - Infobae",
@@ -439,22 +493,10 @@
     "fecha": "2026-12-24T17:48:17+00:00"
    },
    {
-    "title": "Subieron los depósitos en dólares y superaron la barrera de los US$45.000 millones - La Nación",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRVhwSmhSLUl5MThITHhDMzVIdWw2NTVlVWIwZDhnaXZ1SEhmdExKNlhDaTl5STFvZVhQZnkzbjRvamxyQ1RUSmhlaEszU1l3LTJpblBXLVpwZzQxYkFobzExSkV4eEZLdzhoNnVUOW05N2hjWFl6dGFmNVMzd3Q5Q05IS2doai10bm1yOEpEcXVnUDByQm5waTRVMTAwS282dnhzZFNMVmFXOW9PZGVWOUF3X3hLXzRJZWN4QTljaWFBME9oU1BWWXVVdw?oc=5",
-    "fuente": "La Nación",
-    "fecha": "2026-12-24T17:17:00+00:00"
-   },
-   {
-    "title": "Mario Pergolini habló en sus redes luego de la nota de Pedro Rosemblat con Javier Milei: \"Por suerte estoy de vacaciones\" - TN",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxON21oVmg2V08zUGJwdGlBUlM4bktrd1JvVmFvVlZ6NlRIcmdYV2RrVjFGTEptTHZxakNramlkSUlfaEV5M0dGMDJBZU82ZndRTmg1OGtldmo5TjlFWEs4WHRPM1ZoeVZ2eXM3S1E0dUY1QWFyRGUyU0wyTHJiRWFyeVBmVTdTZ1hMQ0lROE0tcEJ4QUVNZ0lrX0NpcnZSeGNCY1FsUGR5c1N4SWlfZFRyS0s3YzV2cnNmUUNpdEhuOC1yTWhIeWZkcy0xQV83eDhvc2t2UDFB0gHqAUFVX3lxTE54QjFCbURyY01ZSE5vQ1JIYmh3MzZjWklEeXlkSUFLa2lQNWhCbk1taG9wbDQyQ1duMWN1bDVlOG1fU0tpOEpHOVFwM1E3dHNPSlczS2txaWtvbW9KNmpqSFZ1UnRBX2k5aENzU1dGaU9PYUxpT01iVzU1a3kyWXRVWW9qNzE4a051Z2xuSHVsZXhRX0JKTzF0WlY0Y1RyM0REanV2U2JnQnhxR3REb3gwdVYteUp4THNadUFxWExnTXZXYmdWT3JBV0RXLVNqV25LOUd0YkR1VFE5c3VuU28wczZnTlk5b2dqZw?oc=5",
-    "fuente": "TN",
-    "fecha": "2026-12-24T17:05:54+00:00"
-   },
-   {
-    "title": "Alivio en el básquet: Leandro Bolmaro recibió el alta tras su impactante caída en la Euroliga - Clarin.com",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRnFQTlZTTHN5azJCNFVxQ1FlSjdFaFFLRkN0eVN3VXJYQ3dZUHV2Yk8yTjNwMzhOSEN6ak5ESFVhWlpLV3JkS3NycUlYZGtuM0NERTg5T1dfaGROVW5UZmY5QmRsWFlxdEVNMXVtc1BDaDNndGhPZE5xUk1NVjVqV0FORUxrZkpfeFBMTjNScmNDaVltajY4WlZDN2I0RG1ULXNGMTZhaFJhTXpoY2VHNFc4MWVzdlJNWkpj?oc=5",
-    "fuente": "Clarin.com",
-    "fecha": "2026-12-24T15:14:41+00:00"
+    "title": "La entrevista de Javier Milei con Pedro Rosemblat explotó en redes y Lali fue el tema más comentado - Ambito",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTHYxZEdUTzBtZG5wZDI2UDROSlhuTnlTbFlVRmtsclgxb1gwVHVhTGZoczBjVDA1NGZTajNuRkNYMllpNVUxTEluckVwVUIwMGJyR3BTNnNSdUpjdU5FLUFJUFhua1ZZZ3REa0VFa3RqMktyUFZlUFVKWUs1R0R3V2pzWUlRS2ticl8yOFYweF9KUGVjcEtVUWRpQkVwcDIzOVM5Sk5iV2NwSmJtOHRDRnY5Y3RTRkc2OXJtdWFFeWdabXpDY3dVWlFB0gHPAUFVX3lxTE9nUUxuM3MyZ3R6cjJxQllkLWRZanVKRHpPVlFHNDlUNm9BaHlxX3NDOWJVck5ORF85WHNHZzFYeFk4LXhpU21ZTTlMbkNaWVBQWmVLUS1VSHpiTmVNZmtOTmtPT1JieUFUV0pBOVBvcm55LThUSTVYcFB2WEN3QnBraFk2SzNlNXZtTjZtT3dXRDd6QTR5QkV6MzNUcEdYdWVFa0FnMi1YWWhCNGxqN055V2NmdEp1dzRRYXhoZlhwTWJFRERlYm9pUXR0Q1RONA?oc=5",
+    "fuente": "Ambito",
+    "fecha": "2026-12-24T16:21:00+00:00"
    },
    {
     "title": "Agua, frío y gas de Vaca Muerta: la carta argentina para entrar en el negocio millonario que desató la IA - La Nación",
@@ -463,34 +505,16 @@
     "fecha": "2026-12-24T15:09:00+00:00"
    },
    {
-    "title": "Jubilados de ANSES: quiénes cobran más de $644.000 en enero de 2027 por el adicional del 40% - Ambito",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRFlDRUNRNlk0d19SSExpaFkxY0VYcUxkejF1dS1OM010WWRPdDVadnY0b0tqUDJTdlNiSndOaFZxdEFfNFg1dTFGWkFubGo4Rk5TTTZDc1V0Y1E0dlJxb1pCQjFJVXQwV1FiUEI2RGI0TExZbGlhQ3RrNnpaNlhpWUd2amVIOEI4aThodEQ3WVdSaWVQRk43ZGl5T2k1SXNuOHNEemNuWk44LWdreU9ZVVNKREk0ZGN5VVY2ZWZuM1lHUdIBxwFBVV95cUxNOEVkT3ZxT2xpRTdhbGh0SDBkelVMWFYxVHc1V0JsX3pVbVB1N3Y1TG5LR0ZLaGVzUUdEQlBsRENaRS1wNnp5X0NqaEc3ZHZnMkMtYzVlNEhLS3BkcnNzM00xM1p0VUphb1hlb3JiNGJfTHJobjVPNHhUeDdlMWR4V0c0MVZpOTRGUU5tak1sSl85MlVzS2JoRkJNUUptX3FoTVV1NEVRVkQ1Rjc2a2NGVElreEcyWWJHVGlDaE9adFVhQkxMZ25v?oc=5",
-    "fuente": "Ambito",
-    "fecha": "2026-12-24T15:00:00+00:00"
-   },
-   {
-    "title": "Dolor en el deporte argentino: murió Georgina Melatini, referente del surf adaptado - La Nueva Provincia",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcDlsZVc3OG1pVjYwQWJYei12TkxLZDlPaE9MbHRFSnlJVm80dHIwZzY3TGljR0x2M1NCMEV5SmotM1l1UzVrMG96d01rX0lVT2NmZE1rclU3X29nNmxlUHEzQUc2em03aEJEaUFYOWFNaXVIUklyLUhKUm9EWFVMOW9ZUWFzQVN5LVdvZ3JWNXFXUi05X3JYMDY2emI1SHFxUVRHZ1RFUXpwYWFINkh1RU0wSXV1OWJzaFJ2OTBVaFYtU0ZLV01Pcw?oc=5",
-    "fuente": "La Nueva Provincia",
-    "fecha": "2026-12-24T14:55:59+00:00"
-   },
-   {
-    "title": "Navidad sin estar pendiente del celular: cómo programar los saludos en WhatsApp - Elonce.com",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSzJjRDZFSUJqUUEzNUlUbjRBZFR1RDFIM3hQM3NKa2VvWURteEx2MHZUcjQtemhWM3FfM0xoT3NTcG1ERTF1Rno5NTY4SnVLZ2V2TV9TWHFjMmdRVWw0LUk4VVkwZ1ZiYWNkQlRaSE1feVVTQXBDakpTRnVwVGpVZDVhMUFBcGh3eDgtZ2JqZXlSUFNiZE1GZG4xM2VhM3NVd09DdFh1S3d6TXQ1N0oxa3cwRk_SAa4BQVVfeXFMTmd6ZFc0N0tMUnBtM19jLUFvdDNfbGJWUVZVTHVOenlnczE0bVBwMVE1QzdlVXlZZkJPUUtqSzhFbkh4UzZ6XzVzR0tzMGhzdGYxMllzWDNTYVRJbjdUN0RIbF80ZHdBb1ZfYjZOcl9ZdlR3ZkZaeG1oQlBYZFoyeXlORkN2bnY1d2dNQXlJTmVGOEMzWll1bEVJcG5WcFU3Njl0TjFya2NaLV9QQXZn?oc=5",
-    "fuente": "Elonce.com",
-    "fecha": "2026-12-24T14:41:44+00:00"
-   },
-   {
     "title": "Kudelka se convirtió en el nuevo entrenador de Talleres - TyC Sports",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZFl1TGNHcFV5c3FjQjVBaGhqMjZGSGpyenNMRkh3aVBzT2ViclRlbERwZXBQNUFpLVNHMV9Cbng4al94ZmY1by1jWERqNmZtLUZjeDFmcEsxWmxTbEFRQy03aDEyUTVTUUxEc0J2bnJpb3haQ0xqblNlSXpla0NXOTNZS3NxelZYcXg0SEVHV1VncXp2T2RFOG9hejZUTklNdHA4ZjZ2WnlrLTk4aTVpM2JqVnFtUTJK?oc=5",
     "fuente": "TyC Sports",
     "fecha": "2026-12-24T14:25:28+00:00"
    },
    {
-    "title": "Se estrena la serie de Harry Potter: cómo leer las siete novelas de J. K. Rowling y las claves de cada libr... - Rosario3",
-    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOSjZCM0ZuYTNlaGFOTnlmTXVMNHRVakVqZFMzNkp3SGQ1WVo4Ym5XdDBuSlBGUUJtN1B2NmQ0ZjZCTTZWYWJTdzBpSU91RTJuS1RfTWNDaUJqU2NZUzlzVHFoamlOVUptWnZZSF9TcnV0R1hMZzhpbXhZbmxyWm9HUWdZODZMOGlpOW95UHAyOHpYdWNjRzV4U3NValUxb3FvbnkwNm1EY25YdndKUDA3amdzTnYyZlE4OU9vc2ZCZXBXY2ZNZE9fNVNURmMwZGlyT0Q2ZlBrN0ZyWENEVnhyVHZjQkw0VThRcHdCdNIB7AFBVV95cUxOSjZCM0ZuYTNlaGFOTnlmTXVMNHRVakVqZFMzNkp3SGQ1WVo4Ym5XdDBuSlBGUUJtN1B2NmQ0ZjZCTTZWYWJTdzBpSU91RTJuS1RfTWNDaUJqU2NZUzlzVHFoamlOVUptWnZZSF9TcnV0R1hMZzhpbXhZbmxyWm9HUWdZODZMOGlpOW95UHAyOHpYdWNjRzV4U3NValUxb3FvbnkwNm1EY25YdndKUDA3amdzTnYyZlE4OU9vc2ZCZXBXY2ZNZE9fNVNURmMwZGlyT0Q2ZlBrN0ZyWENEVnhyVHZjQkw0VThRcHdCdA?oc=5",
-    "fuente": "Rosario3",
-    "fecha": "2026-12-24T14:04:00+00:00"
+    "title": "Ángel de Brito no se queda en LAM: qué pasará con el futuro del programa y cuáles son los planes del conductor - La Nación",
+    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPaDdBRTJyQVJGaTF6VnNWRVhFa0FnMS03TFhSeEJrRlVNb1BDOVJ5MlVyQV9QWk1UMDZ2TFVlUDJoZEQ0eHlHSVhLQno5SjNvWWhpV1JLdzhWTkdyekNMZzlOYXVqcnpYS0tXOWZrQk9GU0RJS05JbjFCZFZBMnQ3NjJxWllkOE5lekl0alNfRXppYmotR3lYN1FpMkZPSW1YZko3c2FtdHVmdjVfRldOcWlDZzFuZFhuek4wYkRrSXhpcDFwNmVtOWhPMnVvUTBYZW1Ub3ViNk0wUjk4T3Q5bHY0bXdfRHppVS1MNWVjUDZ0VU5Jc29Z?oc=5",
+    "fuente": "La Nación",
+    "fecha": "2026-12-24T14:06:00+00:00"
    },
    {
     "title": "Así es el árbol de Navidad que brilla a 2.500 años luz de la Tierra - Infobae",
@@ -499,28 +523,16 @@
     "fecha": "2026-12-24T13:07:00+00:00"
    },
    {
-    "title": "Insfrán tiene que dejar la gobernación después de 32 años y suenan la hija y un hermano como candidatos - Clarin.com",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcUQxV3c5LW02eDIzRzBhZnZTdTRnYWhkVjR4YVZhOXZBM1BhSlZsM0dJNmdmbkFFd29EREJxMUVNeUJzVzFzN1hkY1VWLXhoMDFhb0RTOFRTbWNIVHluVGRXNTFmUkw4a0xwWFZCX0VwSzRjLUpqM2JkVGhaT2xkX3R1WDJfb0wyMVlaRmJqdDIyalExTHpySXNlUF9jcmYzeHR2M1ZHUFdOdjJ4dExrb2k0VXRlMkVRRDFpZ3lYVQ?oc=5",
-    "fuente": "Clarin.com",
-    "fecha": "2026-12-24T12:52:13+00:00"
-   },
-   {
-    "title": "El giro de Milei sobre $LIBRA que contradice su primera versión de los hechos - La Nación",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMEtZV0Izb2tFaXNtdktsX1ozb3BKYXM4dUh3c2ZRVk1RQnptUXE5eUo5djg2aDV5Q1lLWnNsakZMbXU4aDViT1gwemNzd1M0bVI3TllqNTRBaVEyTjlOXzRaSW5SbWt4SW9PbW9XSHR1S3k3cDFhV1RHYi1jRjZQTUtxLV9ESXp6WDZRMWc4akJmX1BCdXVCSHlJY203YWk2N3djam10NGxsemNyNFl4UFJCV2Q3c3JHLXVVVUQwTkl6dk0t?oc=5",
-    "fuente": "La Nación",
-    "fecha": "2026-12-24T12:50:00+00:00"
-   },
-   {
     "title": "Zelenski pide prolongar sin interrupción la tregua con Rusia hasta el 7 de enero, respaldado por la UE - DW.com",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVlVyeVpzeWVjX2JjQ1NKR1UtbWdHYUZWdzZ6NzhzVXpUSE9vUkxMemZuekRFMS1oLXNnS3hUVmhTbk4wTVJlVTJrb3lwakhvSm5Rb01aSW1YWnJrVTY2Nk1ZTmxGWGhubk1ndi1PN1kzbjJYYkN3eWRCbXpCMEdpZFEwRm5MeHR5Z2h1QmxaaEVZQlJHdFYxelBYcGtxWm5TeVHSAaIBQVVfeXFMUDA2YjB6MTJtNDA2ME41RWhDTllXUC10MF91LW9HSkRuV2RlN0N0ZnNqUEdzaHV6Z3dHc3pnUlY1LVM5bTZGMlZ6YlhKek4tclNCdXVuR3h0U0VIRVp2MEd6OW92NHNtNXgwQTFyeWljRW94d05qX3RuS05IeWJULXIwVk51VWdkMkh0S0R5RGtEcDF1VU1uSS1pN3A0SC1nS3d3?oc=5",
     "fuente": "DW.com",
     "fecha": "2026-12-24T12:40:29+00:00"
    },
    {
-    "title": "Se confirmó la causa oficial detrás de la muerte de Clint Eastwood: de qué murió - Ambito",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZXBhR1lrOGxqT2pwVk45NW1NNHpTcDRoX3JwYklYZ29QMjZObkk2UnZ0YlpnWnZkUlVJQW5ZTG5Meld2dE9DUnFCTEVuSGE0SzJ0SWVtWTNURnMyM2JuUUstNmNVLXhRdG9DWWtIY2ZXM0Fzb0M3LWdvNndVMTIxVmh1T052NUttZDVuaVB1QnBHRV93NmNudnJyaXlKQ00zX0EtSnBrd3dOMzhxX0NacVVnTW5Td9IBuwFBVV95cUxQQ1o4TTVCcXJuZWRVUHRCOG5rRTRSQWg0aDhuYlVZdEtyTTRRelA3bVA4ZWtNZGpDaU1BMW5RS013WkdFcGlIWDlHZGJRTzltcWIwdWd6aHF1dTFpMkpfWmlxUjBQa0hvMkFEdV9PQnZjaFlHSS0yQnlXbzd6NWlsQ21rNnpzejNFaEhJU2JLRzNhc0ROdzNhWTJ2ZUJsZ21JdHFvWUJsV05iTXhCa0pZM21oemJ3UHVFV013?oc=5",
-    "fuente": "Ambito",
-    "fecha": "2026-12-24T12:33:00+00:00"
+    "title": "Claves del día: Arcor y Danone redibujan La Serenísima, el campo se endeuda en dólares y Cocos mueve sus fichas - Rosario3",
+    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQQTRuNVZDUHVWbEhUTHVEUUJ5WnBfZzhGRGRrZU9uMUQ4RDVNUU9kcGx3Rk5OV0NjQTdNSWwxWm1WQ3NfTTd6dTVSN0xNSDdZZnF4S04zZWxxN1pMRFBHN0ZBODJwUG5va09TTmQ5bm5KdVRBeTkyN0hRSjJUOW5HbWw0Qmc3RnVveFpCbHJqUndnMHRPclZwRVlWaFBnWW1pY3ZtTTNxT2dfNS1sZkx3QWxFQjdqNHVHYTB5ZDJVbW5JQzRZNFIwcFBuOWRJOGlWN1Q0STc5R2NjMFVtNVJSTEF3RlNCR3E3aTJ2eDQ2QnBMMXBwOTBEeDh5bXBxd28?oc=5",
+    "fuente": "Rosario3",
+    "fecha": "2026-12-24T09:23:00+00:00"
    },
    {
     "title": "Qué ejercicios ayudan a cuidar el corazón y cuánto tiempo recomiendan hacerlos por semana - Infobae",
@@ -533,18 +545,6 @@
     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSEpsRGpHckFIQmE3Ump4RWV3R1J0MHRpSEphN0ZOVzhHTWhmU05OVmhHaU5zdWsyM3hEVm1YMzBEUnVHRThzTkFvb0dIT24wOGxGTVJaSVdUMUptVHIycWJTZ1ZNcGViQ19aY2VTdlh4MFVtV2d0WDdPMWZVWHVLVEplRkRTc0Z6TlRKMzZCS2FndlZHR0UtS3JHSC1FTlFOdnJnVVM0bTd3WHZILWpTa3RrN3UyWXpOMjdTY2dFX3FuWXc2dVIw0gHiAUFVX3lxTFB2czZkUzBOTHVGaWtPa2l3aEtRSk9pbVVlZnFKVmljQzJwT3pPS184OXNHQmFYY2JtUW82X1Y3azZBR25uRTBILXBvcXNZbk81b0dYNFhCSzFOR1Q3QWE3eWdsZmJhWXhjaHU2VUh6U0k5M3pvbDJOc1dmdDlxUXBzT1BudXJQTXZfUTRHNS03UkpGUzJXVXBmZ0lidktXVzZfNHBoS1cxWU42OUhJZVRFNTVxSk9XLXJ0NTdMYUxSUHNYc0YzM2FXNEJiMlJqWUEyT3F3Nkh4b2tGa3hKcTkxaVE?oc=5",
     "fuente": "Infobae",
     "fecha": "2026-12-24T09:00:00+00:00"
-   },
-   {
-    "title": "El fracaso de la sesión en el Senado pone en riesgo la aprobación del acuerdo comercial con EE.UU. - elDiarioAR.com",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLW5JMHRqTUJfV05ZeDRzQmM2NldLaEVMRk5pXzE0QlhfNlhaVkdiYUZuTEtvTXhvOEQ5RFVnM2JXQ2ZNUk5NSVZIZ0RKUi1jN25ENTVOa29vSWxFSVdPQ1JCQU1oVEkzcjBKQW92SkhyaWVZUzk4NUs3dFpUVDBRdG5hUlY0T2VuVnF4MzgxaW5QVnA1dXlpc2psa3lHQUI4TEFNN3R3YUo3RWU2STJTZHR2WDdOSUd0WExvNw?oc=5",
-    "fuente": "elDiarioAR.com",
-    "fecha": "2026-12-24T08:57:38+00:00"
-   },
-   {
-    "title": "Navidad 2026 en fotos: los mejores festejos, luces y desfiles de Papá Noel alrededor del mundo - Clarin.com",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSlhrcVRXYVZwXzBOXzd5LXhVUDlUdG5sR09udUVONVZtMWxlOENHRmhQemdyTC14aDVzWW9QQWFRR21EcW5QRnFBdVdfS1BSWmU1UTd5WGUtdzlUNkgwMnBOZks0ZjRfbHd2S0JCQmVHTDhKSjQxWTZGVmVaMmpYNUJmQUlPcVl3X0JLRGhmaDgwVmxxOEFhZVVVOHc2LXRxelREbi12Skp6YS1EZ1NuWmFRZjVPMTBWa0pjbi1ZT3NiaHRmVHVUQ1VR0gHPAUFVX3lxTE5LTkFNZkxjbnVwNW9BQUVUN015d3hCNTJpUlozTURzb05tUWNmM2xodmlTQms0UnFDdjBybDlpR1VhekhrWUxzU2RnT0l3eVVuU2RVMmNvM0MtTWVYcHRiNFZ1NFJQNHdvR1ZIcHFIWnVIYzRiRTR5VUI1WmZHNVd1ZHBic0FEVzBWVFBqZjFBS0h4MkNaV1o2aGFVWUlCQ0lFb2gzSDBuVDJkSExFdDFJN1VlMEpzN1pqbWd1VXA2ZE1LdHZvVlcya0RsM2JOVQ?oc=5",
-    "fuente": "Clarin.com",
-    "fecha": "2026-12-24T06:49:24+00:00"
    }
   ]
  }
